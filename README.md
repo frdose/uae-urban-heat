@@ -2,8 +2,6 @@
 
 A business intelligence project that shows where heat, people and land cover overlap in UAE cities, so planners can decide where cooling measures would help most. It combines satellite, population and land-cover data in a star-schema warehouse, with Power BI dashboards and machine-learning models on top.
 
-Built for INS 402, Business Intelligence & Data Warehousing (Fall 2026–2027), by Frdose Babiker and Rana Alsattari.
-
 ![Overview page of the Power BI dashboard, with heat and exposure figures, a map of hot cells and residents in hot cells by emirate](dashboards/overview.png)
 
 ## Key findings
