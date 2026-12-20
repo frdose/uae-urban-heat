@@ -1,0 +1,5 @@
+HeatProfile,CellsGreened,VegetationAdded_km2,AvgChange_Celsius,PopulationInHotCells
+P1 Hot dense built-up,555,92.863,-1.567,3523.593
+P2 Hot sparse / open land,188,26.242,-1.093,26688.916
+P3 Cooler green,29,3.4,-0.428,0.0
+P4 Cooler dense built-up,186,14.951,-0.43,0.0

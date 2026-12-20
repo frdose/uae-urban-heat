@@ -1,0 +1,8 @@
+emirate_id,emirate_name,shape_iso,polygon_area_km2,grid_cells
+1,Abu Dhabi,AE-AZ,59720.22,59489
+2,Ajman,AE-AJ,248.23,238
+3,Dubai,AE-DU,3979.25,3943
+4,Fujairah,AE-FU,1682.9,1735
+5,Ras al-Khaimah,AE-RK,2493.31,2526
+6,Sharjah,AE-SH,2404.63,2510
+7,Umm al-Quwain,AE-UQ,739.86,723

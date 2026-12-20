@@ -1,0 +1,673 @@
+Unit,Key,AreaScope,Series,DateKey,ForecastType,Model,ObservedLST_Celsius,ForecastLST_Celsius,Lower95_Celsius,Upper95_Celsius,HotMonthFlag
+Centre,1,,Al Ruways Industrial city,202501,Backtest,Seasonal means + trend,23.884104166666667,24.5033,20.985,28.0215,0
+Centre,1,,Al Ruways Industrial city,202502,Backtest,Seasonal means + trend,25.648506944444446,27.071,23.5527,30.5893,0
+Centre,1,,Al Ruways Industrial city,202503,Backtest,Seasonal means + trend,32.9772,32.3623,28.844,35.8806,0
+Centre,1,,Al Ruways Industrial city,202504,Backtest,Seasonal means + trend,38.485644444444446,37.6594,34.1411,41.1776,0
+Centre,1,,Al Ruways Industrial city,202505,Backtest,Seasonal means + trend,42.920320833333335,40.5037,36.9854,44.022,0
+Centre,1,,Al Ruways Industrial city,202506,Backtest,Seasonal means + trend,41.38175277777778,42.6959,39.1776,46.2141,0
+Centre,1,,Al Ruways Industrial city,202507,Backtest,Seasonal means + trend,40.34147777777778,41.2952,37.777,44.8135,0
+Centre,1,,Al Ruways Industrial city,202508,Backtest,Seasonal means + trend,41.3266875,41.5198,38.0015,45.038,0
+Centre,1,,Al Ruways Industrial city,202509,Backtest,Seasonal means + trend,38.822161111111114,41.237,37.7187,44.7552,0
+Centre,1,,Al Ruways Industrial city,202510,Backtest,Seasonal means + trend,35.662305555555555,38.0138,34.4955,41.532,0
+Centre,1,,Al Ruways Industrial city,202511,Backtest,Seasonal means + trend,30.757997222222222,32.0057,28.4874,35.5239,0
+Centre,1,,Al Ruways Industrial city,202512,Backtest,Seasonal means + trend,24.79267638888889,25.8861,22.3678,29.4043,0
+Centre,1,,Al Ruways Industrial city,202601,Forecast,Seasonal means + trend,,23.4423,19.924,26.9605,0
+Centre,1,,Al Ruways Industrial city,202602,Forecast,Seasonal means + trend,,25.8761,22.3579,29.3944,0
+Centre,1,,Al Ruways Industrial city,202603,Forecast,Seasonal means + trend,,31.507,27.9888,35.0253,0
+Centre,1,,Al Ruways Industrial city,202604,Forecast,Seasonal means + trend,,36.8393,33.321,40.3576,0
+Centre,1,,Al Ruways Industrial city,202605,Forecast,Seasonal means + trend,,39.9487,36.4304,43.4669,0
+Centre,1,,Al Ruways Industrial city,202606,Forecast,Seasonal means + trend,,41.5191,38.0008,45.0373,0
+Centre,1,,Al Ruways Industrial city,202607,Forecast,Seasonal means + trend,,40.1785,36.6602,43.6968,0
+Centre,1,,Al Ruways Industrial city,202608,Forecast,Seasonal means + trend,,40.5298,37.0116,44.0481,0
+Centre,1,,Al Ruways Industrial city,202609,Forecast,Seasonal means + trend,,39.8767,36.3585,43.395,0
+Centre,1,,Al Ruways Industrial city,202610,Forecast,Seasonal means + trend,,36.6641,33.1458,40.1823,0
+Centre,1,,Al Ruways Industrial city,202611,Forecast,Seasonal means + trend,,30.84,27.3217,34.3582,0
+Centre,1,,Al Ruways Industrial city,202612,Forecast,Seasonal means + trend,,24.7461,21.2278,28.2643,0
+Centre,2,,Abu Dhabi,202501,Backtest,Seasonal means + trend,22.758123557692308,23.5694,21.004,26.1347,0
+Centre,2,,Abu Dhabi,202502,Backtest,Seasonal means + trend,24.601869421487603,26.2086,23.6433,28.774,0
+Centre,2,,Abu Dhabi,202503,Backtest,Seasonal means + trend,31.462941379310347,30.6295,28.0642,33.1949,0
+Centre,2,,Abu Dhabi,202504,Backtest,Seasonal means + trend,35.77840990990991,35.0761,32.5107,37.6414,0
+Centre,2,,Abu Dhabi,202505,Backtest,Seasonal means + trend,38.98477060810811,38.1673,35.602,40.7327,0
+Centre,2,,Abu Dhabi,202506,Backtest,Seasonal means + trend,37.801892517006806,39.1404,36.5751,41.7057,0
+Centre,2,,Abu Dhabi,202507,Backtest,Seasonal means + trend,37.17589829931973,37.6926,35.1273,40.2579,0
+Centre,2,,Abu Dhabi,202508,Backtest,Seasonal means + trend,37.22506757679181,37.736,35.1706,40.3013,0
+Centre,2,,Abu Dhabi,202509,Backtest,Seasonal means + trend,35.787217905405406,37.4711,34.9058,40.0365,0
+Centre,2,,Abu Dhabi,202510,Backtest,Seasonal means + trend,33.37143918918919,35.0323,32.4669,37.5976,0
+Centre,2,,Abu Dhabi,202511,Backtest,Seasonal means + trend,28.92243962264151,30.5303,27.965,33.0957,0
+Centre,2,,Abu Dhabi,202512,Backtest,Seasonal means + trend,23.32076605504587,25.7175,23.1521,28.2828,0
+Centre,2,,Abu Dhabi,202601,Forecast,Seasonal means + trend,,22.6486,20.0833,25.2139,0
+Centre,2,,Abu Dhabi,202602,Forecast,Seasonal means + trend,,25.1552,22.5899,27.7206,0
+Centre,2,,Abu Dhabi,202603,Forecast,Seasonal means + trend,,29.9829,27.4175,32.5482,0
+Centre,2,,Abu Dhabi,202604,Forecast,Seasonal means + trend,,34.4076,31.8422,36.9729,0
+Centre,2,,Abu Dhabi,202605,Forecast,Seasonal means + trend,,37.518,34.9527,40.0833,0
+Centre,2,,Abu Dhabi,202606,Forecast,Seasonal means + trend,,38.1317,35.5664,40.6971,0
+Centre,2,,Abu Dhabi,202607,Forecast,Seasonal means + trend,,36.8209,34.2556,39.3862,0
+Centre,2,,Abu Dhabi,202608,Forecast,Seasonal means + trend,,36.8653,34.2999,39.4306,0
+Centre,2,,Abu Dhabi,202609,Forecast,Seasonal means + trend,,36.4049,33.8395,38.9702,0
+Centre,2,,Abu Dhabi,202610,Forecast,Seasonal means + trend,,33.9699,31.4045,36.5352,0
+Centre,2,,Abu Dhabi,202611,Forecast,Seasonal means + trend,,29.4768,26.9114,32.0421,0
+Centre,2,,Abu Dhabi,202612,Forecast,Seasonal means + trend,,24.5324,21.9671,27.0978,0
+Centre,3,,ICAD I,202501,Backtest,Seasonal means + trend,25.533150134048256,26.2562,22.7273,29.7851,0
+Centre,3,,ICAD I,202502,Backtest,Seasonal means + trend,28.180991351351352,29.5507,26.0218,33.0796,0
+Centre,3,,ICAD I,202503,Backtest,Seasonal means + trend,35.624146276595745,34.7333,31.2044,38.2622,0
+Centre,3,,ICAD I,202504,Backtest,Seasonal means + trend,41.2642329787234,40.5561,37.0272,44.085,0
+Centre,3,,ICAD I,202505,Backtest,Seasonal means + trend,44.525815691489356,43.8464,40.3175,47.3753,0
+Centre,3,,ICAD I,202506,Backtest,Seasonal means + trend,43.542020212765955,44.8186,41.2897,48.3475,0
+Centre,3,,ICAD I,202507,Backtest,Seasonal means + trend,41.79541888297872,42.8231,39.2942,46.352,0
+Centre,3,,ICAD I,202508,Backtest,Seasonal means + trend,41.63167226666667,43.197,39.6681,46.7259,0
+Centre,3,,ICAD I,202509,Backtest,Seasonal means + trend,40.15574361702128,42.7027,39.1738,46.2316,0
+Centre,3,,ICAD I,202510,Backtest,Seasonal means + trend,37.21992411347517,39.4174,35.8885,42.9463,0
+Centre,3,,ICAD I,202511,Backtest,Seasonal means + trend,31.746341223404254,33.9976,30.4687,37.5265,0
+Centre,3,,ICAD I,202512,Backtest,Seasonal means + trend,25.755880697050937,28.3269,24.798,31.8559,0
+Centre,3,,ICAD I,202601,Forecast,Seasonal means + trend,,24.9851,21.4562,28.514,0
+Centre,3,,ICAD I,202602,Forecast,Seasonal means + trend,,28.1718,24.6429,31.7007,0
+Centre,3,,ICAD I,202603,Forecast,Seasonal means + trend,,33.7312,30.2023,37.2601,0
+Centre,3,,ICAD I,202604,Forecast,Seasonal means + trend,,39.5236,35.9947,43.0525,0
+Centre,3,,ICAD I,202605,Forecast,Seasonal means + trend,,42.809,39.2801,46.338,0
+Centre,3,,ICAD I,202606,Forecast,Seasonal means + trend,,43.4553,39.9264,46.9842,0
+Centre,3,,ICAD I,202607,Forecast,Seasonal means + trend,,41.5013,37.9724,45.0302,0
+Centre,3,,ICAD I,202608,Forecast,Seasonal means + trend,,41.7856,38.2567,45.3145,0
+Centre,3,,ICAD I,202609,Forecast,Seasonal means + trend,,41.1277,37.5988,44.6566,0
+Centre,3,,ICAD I,202610,Forecast,Seasonal means + trend,,37.9006,34.3717,41.4295,0
+Centre,3,,ICAD I,202611,Forecast,Seasonal means + trend,,32.4718,28.9429,36.0007,0
+Centre,3,,ICAD I,202612,Forecast,Seasonal means + trend,,26.7479,23.219,30.2768,0
+Centre,4,,Al-Buraimi,202501,Backtest,Seasonal means + trend,24.510949999999998,25.0572,20.2948,29.8195,0
+Centre,4,,Al-Buraimi,202502,Backtest,Seasonal means + trend,27.897066666666664,28.9623,24.2,33.7247,0
+Centre,4,,Al-Buraimi,202503,Backtest,Seasonal means + trend,36.2868375,34.5967,29.8344,39.3591,0
+Centre,4,,Al-Buraimi,202504,Backtest,Seasonal means + trend,41.382527777777774,40.6753,35.9129,45.4376,0
+Centre,4,,Al-Buraimi,202505,Backtest,Seasonal means + trend,44.33579583333333,44.4472,39.6849,49.2096,0
+Centre,4,,Al-Buraimi,202506,Backtest,Seasonal means + trend,44.60732083333334,45.6609,40.8985,50.4232,0
+Centre,4,,Al-Buraimi,202507,Backtest,Seasonal means + trend,41.99740833333333,42.7722,38.0099,47.5346,0
+Centre,4,,Al-Buraimi,202508,Backtest,Seasonal means + trend,41.19370833333333,43.2015,38.4392,47.9639,0
+Centre,4,,Al-Buraimi,202509,Backtest,Seasonal means + trend,40.236675,42.5603,37.7979,47.3226,0
+Centre,4,,Al-Buraimi,202510,Backtest,Seasonal means + trend,36.3253,38.9178,34.1554,43.6801,0
+Centre,4,,Al-Buraimi,202511,Backtest,Seasonal means + trend,30.219295833333334,32.5934,27.8311,37.3558,0
+Centre,4,,Al-Buraimi,202512,Backtest,Seasonal means + trend,24.31018333333333,26.9687,22.2064,31.7311,0
+Centre,4,,Al-Buraimi,202601,Forecast,Seasonal means + trend,,23.5653,18.803,28.3277,0
+Centre,4,,Al-Buraimi,202602,Forecast,Seasonal means + trend,,27.384,22.6216,32.1463,0
+Centre,4,,Al-Buraimi,202603,Forecast,Seasonal means + trend,,33.4776,28.7152,38.2399,0
+Centre,4,,Al-Buraimi,202604,Forecast,Seasonal means + trend,,39.3923,34.63,44.1547,0
+Centre,4,,Al-Buraimi,202605,Forecast,Seasonal means + trend,,43.0278,38.2655,47.7902,0
+Centre,4,,Al-Buraimi,202606,Forecast,Seasonal means + trend,,44.0845,39.3221,48.8468,0
+Centre,4,,Al-Buraimi,202607,Forecast,Seasonal means + trend,,41.2423,36.4799,46.0046,0
+Centre,4,,Al-Buraimi,202608,Forecast,Seasonal means + trend,,41.4661,36.7037,46.2284,0
+Centre,4,,Al-Buraimi,202609,Forecast,Seasonal means + trend,,40.7722,36.0098,45.5345,0
+Centre,4,,Al-Buraimi,202610,Forecast,Seasonal means + trend,,37.0849,32.3225,41.8472,0
+Centre,4,,Al-Buraimi,202611,Forecast,Seasonal means + trend,,30.7969,26.0346,35.5593,0
+Centre,4,,Al-Buraimi,202612,Forecast,Seasonal means + trend,,25.1248,20.3625,29.8872,0
+Centre,6,,Bani Yas,202501,Backtest,Seasonal means + trend,24.47627462686567,25.1105,21.027,29.194,0
+Centre,6,,Bani Yas,202502,Backtest,Seasonal means + trend,26.61131911764706,28.6384,24.5549,32.7218,0
+Centre,6,,Bani Yas,202503,Backtest,Seasonal means + trend,35.26197352941176,34.1991,30.1156,38.2826,0
+Centre,6,,Bani Yas,202504,Backtest,Seasonal means + trend,40.586778431372544,40.3917,36.3083,44.4752,0
+Centre,6,,Bani Yas,202505,Backtest,Seasonal means + trend,44.10348823529412,43.8512,39.7678,47.9347,0
+Centre,6,,Bani Yas,202506,Backtest,Seasonal means + trend,43.012420588235294,44.6011,40.5176,48.6845,0
+Centre,6,,Bani Yas,202507,Backtest,Seasonal means + trend,40.92664411764706,41.9158,37.8324,45.9993,0
+Centre,6,,Bani Yas,202508,Backtest,Seasonal means + trend,40.70588529411765,42.4756,38.3922,46.5591,0
+Centre,6,,Bani Yas,202509,Backtest,Seasonal means + trend,38.94177205882353,42.1434,38.0599,46.2268,0
+Centre,6,,Bani Yas,202510,Backtest,Seasonal means + trend,36.25781764705882,38.6961,34.6126,42.7795,0
+Centre,6,,Bani Yas,202511,Backtest,Seasonal means + trend,30.411985294117645,32.8431,28.7596,36.9266,0
+Centre,6,,Bani Yas,202512,Backtest,Seasonal means + trend,24.543505882352942,27.0487,22.9652,31.1321,0
+Centre,6,,Bani Yas,202601,Forecast,Seasonal means + trend,,23.59,19.5066,27.6735,0
+Centre,6,,Bani Yas,202602,Forecast,Seasonal means + trend,,26.8857,22.8023,30.9692,0
+Centre,6,,Bani Yas,202603,Forecast,Seasonal means + trend,,32.9615,28.878,37.0449,0
+Centre,6,,Bani Yas,202604,Forecast,Seasonal means + trend,,39.0095,34.926,43.0929,0
+Centre,6,,Bani Yas,202605,Forecast,Seasonal means + trend,,42.4785,38.395,46.562,0
+Centre,6,,Bani Yas,202606,Forecast,Seasonal means + trend,,42.9215,38.8381,47.005,0
+Centre,6,,Bani Yas,202607,Forecast,Seasonal means + trend,,40.3362,36.2527,44.4197,0
+Centre,6,,Bani Yas,202608,Forecast,Seasonal means + trend,,40.7659,36.6824,44.8494,0
+Centre,6,,Bani Yas,202609,Forecast,Seasonal means + trend,,40.195,36.1115,44.2785,0
+Centre,6,,Bani Yas,202610,Forecast,Seasonal means + trend,,36.8749,32.7915,40.9584,0
+Centre,6,,Bani Yas,202611,Forecast,Seasonal means + trend,,31.0231,26.9397,35.1066,0
+Centre,6,,Bani Yas,202612,Forecast,Seasonal means + trend,,25.2164,21.1329,29.2998,0
+Centre,7,,Al Falah,202501,Backtest,Seasonal means + trend,25.51678229166667,25.7326,21.6186,29.8465,0
+Centre,7,,Al Falah,202502,Backtest,Seasonal means + trend,28.220375520833333,29.5538,25.4398,33.6678,0
+Centre,7,,Al Falah,202503,Backtest,Seasonal means + trend,36.04719895833333,35.0598,30.9458,39.1738,0
+Centre,7,,Al Falah,202504,Backtest,Seasonal means + trend,42.286230555555555,41.8568,37.7429,45.9708,0
+Centre,7,,Al Falah,202505,Backtest,Seasonal means + trend,45.39564791666667,45.3775,41.2635,49.4915,0
+Centre,7,,Al Falah,202506,Backtest,Seasonal means + trend,45.030767708333336,47.1014,42.9874,51.2153,0
+Centre,7,,Al Falah,202507,Backtest,Seasonal means + trend,43.777655208333336,45.9699,41.8559,50.0839,0
+Centre,7,,Al Falah,202508,Backtest,Seasonal means + trend,43.8054640625,46.2604,42.1464,50.3744,0
+Centre,7,,Al Falah,202509,Backtest,Seasonal means + trend,41.430043229166664,44.4585,40.3445,48.5725,0
+Centre,7,,Al Falah,202510,Backtest,Seasonal means + trend,37.575377083333336,40.2557,36.1417,44.3697,0
+Centre,7,,Al Falah,202511,Backtest,Seasonal means + trend,31.1768765625,34.1818,30.0678,38.2957,0
+Centre,7,,Al Falah,202512,Backtest,Seasonal means + trend,25.516084375000002,28.0495,23.9356,32.1635,0
+Centre,7,,Al Falah,202601,Forecast,Seasonal means + trend,,24.2158,20.1018,28.3298,0
+Centre,7,,Al Falah,202602,Forecast,Seasonal means + trend,,27.8508,23.7368,31.9648,0
+Centre,7,,Al Falah,202603,Forecast,Seasonal means + trend,,33.7436,29.6296,37.8576,0
+Centre,7,,Al Falah,202604,Forecast,Seasonal means + trend,,40.4476,36.3337,44.5616,0
+Centre,7,,Al Falah,202605,Forecast,Seasonal means + trend,,43.8997,39.7858,48.0137,0
+Centre,7,,Al Falah,202606,Forecast,Seasonal means + trend,,45.2755,41.1615,49.3895,0
+Centre,7,,Al Falah,202607,Forecast,Seasonal means + trend,,44.1238,40.0098,48.2378,0
+Centre,7,,Al Falah,202608,Forecast,Seasonal means + trend,,44.3705,40.2565,48.4844,0
+Centre,7,,Al Falah,202609,Forecast,Seasonal means + trend,,42.473,38.359,46.587,0
+Centre,7,,Al Falah,202610,Forecast,Seasonal means + trend,,38.3282,34.2142,42.4422,0
+Centre,7,,Al Falah,202611,Forecast,Seasonal means + trend,,32.2002,28.0862,36.3142,0
+Centre,7,,Al Falah,202612,Forecast,Seasonal means + trend,,26.1465,22.0326,30.2605,0
+Centre,8,,Dubai,202501,Backtest,Seasonal means + trend,25.139240224358975,25.1776,21.9882,28.3671,0
+Centre,8,,Dubai,202502,Backtest,Seasonal means + trend,27.63977594896332,28.7032,25.5138,31.8927,0
+Centre,8,,Dubai,202503,Backtest,Seasonal means + trend,34.53479783715013,33.4721,30.2827,36.6616,0
+Centre,8,,Dubai,202504,Backtest,Seasonal means + trend,40.863130322307036,39.0134,35.824,42.2029,0
+Centre,8,,Dubai,202505,Backtest,Seasonal means + trend,43.432145197201024,43.0554,39.8659,46.2448,0
+Centre,8,,Dubai,202506,Backtest,Seasonal means + trend,43.36921870824053,44.2965,41.107,47.4859,0
+Centre,8,,Dubai,202507,Backtest,Seasonal means + trend,42.15833477707007,43.0475,39.8581,46.237,0
+Centre,8,,Dubai,202508,Backtest,Seasonal means + trend,41.23404135169763,43.6301,40.4407,46.8196,0
+Centre,8,,Dubai,202509,Backtest,Seasonal means + trend,39.539255945170545,42.3305,39.141,45.5199,0
+Centre,8,,Dubai,202510,Backtest,Seasonal means + trend,37.05120839694656,38.5768,35.3874,41.7662,0
+Centre,8,,Dubai,202511,Backtest,Seasonal means + trend,31.279916979929915,32.7403,29.5509,35.9297,0
+Centre,8,,Dubai,202512,Backtest,Seasonal means + trend,25.274975609756094,27.4321,24.2427,30.6216,0
+Centre,8,,Dubai,202601,Forecast,Seasonal means + trend,,24.0141,20.8247,27.2036,0
+Centre,8,,Dubai,202602,Forecast,Seasonal means + trend,,27.3689,24.1795,30.5583,0
+Centre,8,,Dubai,202603,Forecast,Seasonal means + trend,,32.4922,29.3027,35.6816,0
+Centre,8,,Dubai,202604,Forecast,Seasonal means + trend,,38.1646,34.9752,41.3541,0
+Centre,8,,Dubai,202605,Forecast,Seasonal means + trend,,41.9611,38.7716,45.1505,0
+Centre,8,,Dubai,202606,Forecast,Seasonal means + trend,,42.9848,39.7954,46.1743,0
+Centre,8,,Dubai,202607,Forecast,Seasonal means + trend,,41.7422,38.5528,44.9317,0
+Centre,8,,Dubai,202608,Forecast,Seasonal means + trend,,42.0737,38.8842,45.2631,0
+Centre,8,,Dubai,202609,Forecast,Seasonal means + trend,,40.7082,37.5187,43.8976,0
+Centre,8,,Dubai,202610,Forecast,Seasonal means + trend,,37.1654,33.976,40.3549,0
+Centre,8,,Dubai,202611,Forecast,Seasonal means + trend,,31.3398,28.1504,34.5292,0
+Centre,8,,Dubai,202612,Forecast,Seasonal means + trend,,25.9155,22.7261,29.105,0
+Centre,9,,Hamriya Free Zone,202501,Backtest,Seasonal means + trend,25.223963636363635,25.2341,22.0864,28.3818,0
+Centre,9,,Hamriya Free Zone,202502,Backtest,Seasonal means + trend,27.203529545454547,28.4786,25.331,31.6263,0
+Centre,9,,Hamriya Free Zone,202503,Backtest,Seasonal means + trend,33.25260227272727,32.0347,28.887,35.1823,0
+Centre,9,,Hamriya Free Zone,202504,Backtest,Seasonal means + trend,38.925327272727266,37.0108,33.8631,40.1585,0
+Centre,9,,Hamriya Free Zone,202505,Backtest,Seasonal means + trend,40.94180681818182,40.1158,36.9681,43.2635,0
+Centre,9,,Hamriya Free Zone,202506,Backtest,Seasonal means + trend,41.288768181818185,41.3832,38.2355,44.5309,0
+Centre,9,,Hamriya Free Zone,202507,Backtest,Seasonal means + trend,39.32793409090909,40.0854,36.9377,43.2331,0
+Centre,9,,Hamriya Free Zone,202508,Backtest,Seasonal means + trend,38.177479545454545,40.9234,37.7757,44.0711,0
+Centre,9,,Hamriya Free Zone,202509,Backtest,Seasonal means + trend,37.71400454545455,40.2586,37.1109,43.4063,0
+Centre,9,,Hamriya Free Zone,202510,Backtest,Seasonal means + trend,36.37384848484849,37.5537,34.406,40.7013,0
+Centre,9,,Hamriya Free Zone,202511,Backtest,Seasonal means + trend,31.35209318181818,32.5156,29.3679,35.6633,0
+Centre,9,,Hamriya Free Zone,202512,Backtest,Seasonal means + trend,24.527558139534882,27.6138,24.4661,30.7614,0
+Centre,9,,Hamriya Free Zone,202601,Forecast,Seasonal means + trend,,24.3615,21.2138,27.5092,0
+Centre,9,,Hamriya Free Zone,202602,Forecast,Seasonal means + trend,,27.3952,24.2475,30.5429,0
+Centre,9,,Hamriya Free Zone,202603,Forecast,Seasonal means + trend,,31.3667,28.219,34.5144,0
+Centre,9,,Hamriya Free Zone,202604,Forecast,Seasonal means + trend,,36.459,33.3113,39.6067,0
+Centre,9,,Hamriya Free Zone,202605,Forecast,Seasonal means + trend,,39.3826,36.2349,42.5302,0
+Centre,9,,Hamriya Free Zone,202606,Forecast,Seasonal means + trend,,40.4966,37.3489,43.6442,0
+Centre,9,,Hamriya Free Zone,202607,Forecast,Seasonal means + trend,,39.0882,35.9406,42.2359,0
+Centre,9,,Hamriya Free Zone,202608,Forecast,Seasonal means + trend,,39.5948,36.4471,42.7425,0
+Centre,9,,Hamriya Free Zone,202609,Forecast,Seasonal means + trend,,38.9636,35.8159,42.1113,0
+Centre,9,,Hamriya Free Zone,202610,Forecast,Seasonal means + trend,,36.4861,33.3384,39.6338,0
+Centre,9,,Hamriya Free Zone,202611,Forecast,Seasonal means + trend,,31.4507,28.3031,34.5984,0
+Centre,9,,Hamriya Free Zone,202612,Forecast,Seasonal means + trend,,26.2285,23.0808,29.3762,0
+Centre,10,,Al Saja'a Industrial,202501,Backtest,Seasonal means + trend,27.129831250000002,26.6764,22.4749,30.8779,0
+Centre,10,,Al Saja'a Industrial,202502,Backtest,Seasonal means + trend,30.293758750000002,31.3499,27.1485,35.5514,0
+Centre,10,,Al Saja'a Industrial,202503,Backtest,Seasonal means + trend,38.60278125,36.8865,32.685,41.088,0
+Centre,10,,Al Saja'a Industrial,202504,Backtest,Seasonal means + trend,45.30432333333333,43.6281,39.4266,47.8296,0
+Centre,10,,Al Saja'a Industrial,202505,Backtest,Seasonal means + trend,47.931098750000004,48.1346,43.9331,52.336,0
+Centre,10,,Al Saja'a Industrial,202506,Backtest,Seasonal means + trend,48.0809425,49.6683,45.4668,53.8698,0
+Centre,10,,Al Saja'a Industrial,202507,Backtest,Seasonal means + trend,45.99179375,47.5236,43.3221,51.7251,0
+Centre,10,,Al Saja'a Industrial,202508,Backtest,Seasonal means + trend,44.5175375,48.2348,44.0333,52.4363,0
+Centre,10,,Al Saja'a Industrial,202509,Backtest,Seasonal means + trend,42.74319,46.624,42.4225,50.8255,0
+Centre,10,,Al Saja'a Industrial,202510,Backtest,Seasonal means + trend,39.848148333333334,42.106,37.9045,46.3075,0
+Centre,10,,Al Saja'a Industrial,202511,Backtest,Seasonal means + trend,33.22020875,35.2685,31.067,39.47,0
+Centre,10,,Al Saja'a Industrial,202512,Backtest,Seasonal means + trend,26.21742625,29.1668,24.9653,33.3683,0
+Centre,10,,Al Saja'a Industrial,202601,Forecast,Seasonal means + trend,,25.1494,20.9479,29.3509,0
+Centre,10,,Al Saja'a Industrial,202602,Forecast,Seasonal means + trend,,29.5714,25.3699,33.7729,0
+Centre,10,,Al Saja'a Industrial,202603,Forecast,Seasonal means + trend,,35.57,31.3685,39.7715,0
+Centre,10,,Al Saja'a Industrial,202604,Forecast,Seasonal means + trend,,42.3049,38.1034,46.5064,0
+Centre,10,,Al Saja'a Industrial,202605,Forecast,Seasonal means + trend,,46.4981,42.2966,50.6996,0
+Centre,10,,Al Saja'a Industrial,202606,Forecast,Seasonal means + trend,,47.8012,43.5997,52.0027,0
+Centre,10,,Al Saja'a Industrial,202607,Forecast,Seasonal means + trend,,45.6657,41.4643,49.8672,0
+Centre,10,,Al Saja'a Industrial,202608,Forecast,Seasonal means + trend,,46.0127,41.8112,50.2142,0
+Centre,10,,Al Saja'a Industrial,202609,Forecast,Seasonal means + trend,,44.3746,40.1732,48.5761,0
+Centre,10,,Al Saja'a Industrial,202610,Forecast,Seasonal means + trend,,40.1272,35.9257,44.3287,0
+Centre,10,,Al Saja'a Industrial,202611,Forecast,Seasonal means + trend,,33.3246,29.1231,37.5261,0
+Centre,10,,Al Saja'a Industrial,202612,Forecast,Seasonal means + trend,,27.0727,22.8712,31.2742,0
+Centre,11,,Ras Al Khaimah,202501,Backtest,Seasonal means + trend,24.574340730337077,24.3673,21.4571,27.2775,0
+Centre,11,,Ras Al Khaimah,202502,Backtest,Seasonal means + trend,26.633993181818184,28.0621,25.1519,30.9722,0
+Centre,11,,Ras Al Khaimah,202503,Backtest,Seasonal means + trend,33.0880552112676,32.1616,29.2515,35.0718,0
+Centre,11,,Ras Al Khaimah,202504,Backtest,Seasonal means + trend,39.570889887640455,37.2747,34.3645,40.1849,0
+Centre,11,,Ras Al Khaimah,202505,Backtest,Seasonal means + trend,41.4358345505618,41.2569,38.3467,44.1671,0
+Centre,11,,Ras Al Khaimah,202506,Backtest,Seasonal means + trend,41.76765393258427,42.052,39.1418,44.9622,0
+Centre,11,,Ras Al Khaimah,202507,Backtest,Seasonal means + trend,39.7179725433526,40.4554,37.5452,43.3656,0
+Centre,11,,Ras Al Khaimah,202508,Backtest,Seasonal means + trend,38.752120281690146,41.2645,38.3543,44.1747,0
+Centre,11,,Ras Al Khaimah,202509,Backtest,Seasonal means + trend,38.62633061797753,40.3348,37.4246,43.245,0
+Centre,11,,Ras Al Khaimah,202510,Backtest,Seasonal means + trend,36.12278651685393,37.1918,34.2816,40.102,0
+Centre,11,,Ras Al Khaimah,202511,Backtest,Seasonal means + trend,30.207205633802815,32.0732,29.163,34.9834,0
+Centre,11,,Ras Al Khaimah,202512,Backtest,Seasonal means + trend,24.31925925925926,27.0071,24.0969,29.9173,0
+Centre,11,,Ras Al Khaimah,202601,Forecast,Seasonal means + trend,,23.4713,20.5611,26.3815,0
+Centre,11,,Ras Al Khaimah,202602,Forecast,Seasonal means + trend,,26.8935,23.9834,29.8037,0
+Centre,11,,Ras Al Khaimah,202603,Forecast,Seasonal means + trend,,31.3855,28.4754,34.2957,0
+Centre,11,,Ras Al Khaimah,202604,Forecast,Seasonal means + trend,,36.7269,33.8167,39.6371,0
+Centre,11,,Ras Al Khaimah,202605,Forecast,Seasonal means + trend,,40.3562,37.446,43.2664,0
+Centre,11,,Ras Al Khaimah,202606,Forecast,Seasonal means + trend,,41.0741,38.1639,43.9843,0
+Centre,11,,Ras Al Khaimah,202607,Forecast,Seasonal means + trend,,39.402,36.4918,42.3122,0
+Centre,11,,Ras Al Khaimah,202608,Forecast,Seasonal means + trend,,39.9153,37.0051,42.8254,0
+Centre,11,,Ras Al Khaimah,202609,Forecast,Seasonal means + trend,,39.1196,36.2094,42.0297,0
+Centre,11,,Ras Al Khaimah,202610,Forecast,Seasonal means + trend,,36.0831,33.173,38.9933,0
+Centre,11,,Ras Al Khaimah,202611,Forecast,Seasonal means + trend,,30.8317,27.9215,33.7419,0
+Centre,11,,Ras Al Khaimah,202612,Forecast,Seasonal means + trend,,25.6286,22.7185,28.5388,0
+Centre,12,,Al Aamerah,202501,Backtest,Seasonal means + trend,26.181602272727275,26.7674,22.2573,31.2774,0
+Centre,12,,Al Aamerah,202502,Backtest,Seasonal means + trend,29.588815909090908,31.1333,26.6233,35.6434,0
+Centre,12,,Al Aamerah,202503,Backtest,Seasonal means + trend,38.05224772727273,37.3,32.7899,41.81,0
+Centre,12,,Al Aamerah,202504,Backtest,Seasonal means + trend,44.19905,44.5659,40.0558,49.076,0
+Centre,12,,Al Aamerah,202505,Backtest,Seasonal means + trend,47.106500000000004,47.9669,43.4568,52.477,0
+Centre,12,,Al Aamerah,202506,Backtest,Seasonal means + trend,47.3083875,49.5336,45.0235,54.0437,0
+Centre,12,,Al Aamerah,202507,Backtest,Seasonal means + trend,45.881902272727274,47.4299,42.9198,51.9399,0
+Centre,12,,Al Aamerah,202508,Backtest,Seasonal means + trend,44.69306363636363,47.4481,42.938,51.9582,0
+Centre,12,,Al Aamerah,202509,Backtest,Seasonal means + trend,42.79072272727273,46.0567,41.5466,50.5668,0
+Centre,12,,Al Aamerah,202510,Backtest,Seasonal means + trend,38.82333181818182,42.0295,37.5195,46.5396,0
+Centre,12,,Al Aamerah,202511,Backtest,Seasonal means + trend,32.31581022727273,35.3617,30.8516,39.8717,0
+Centre,12,,Al Aamerah,202512,Backtest,Seasonal means + trend,25.594390909090908,29.0025,24.4924,33.5126,0
+Centre,12,,Al Aamerah,202601,Forecast,Seasonal means + trend,,24.846,20.336,29.3561,0
+Centre,12,,Al Aamerah,202602,Forecast,Seasonal means + trend,,29.0522,24.5421,33.5623,0
+Centre,12,,Al Aamerah,202603,Forecast,Seasonal means + trend,,35.6016,31.0916,40.1117,0
+Centre,12,,Al Aamerah,202604,Forecast,Seasonal means + trend,,42.6811,38.171,47.1911,0
+Centre,12,,Al Aamerah,202605,Forecast,Seasonal means + trend,,45.9998,41.4897,50.5099,0
+Centre,12,,Al Aamerah,202606,Forecast,Seasonal means + trend,,47.339,42.829,51.8491,0
+Centre,12,,Al Aamerah,202607,Forecast,Seasonal means + trend,,45.3482,40.8381,49.8582,0
+Centre,12,,Al Aamerah,202608,Forecast,Seasonal means + trend,,45.1652,40.6551,49.6753,0
+Centre,12,,Al Aamerah,202609,Forecast,Seasonal means + trend,,43.6887,39.1786,48.1988,0
+Centre,12,,Al Aamerah,202610,Forecast,Seasonal means + trend,,39.6715,35.1614,44.1815,0
+Centre,12,,Al Aamerah,202611,Forecast,Seasonal means + trend,,33.0303,28.5202,37.5404,0
+Centre,12,,Al Aamerah,202612,Forecast,Seasonal means + trend,,26.6108,22.1007,31.1209,0
+Centre,13,,Al Ain,202501,Backtest,Seasonal means + trend,24.924429548387096,25.5922,21.5246,29.6598,0
+Centre,13,,Al Ain,202502,Backtest,Seasonal means + trend,28.171678799019606,29.4301,25.3625,33.4976,0
+Centre,13,,Al Ain,202503,Backtest,Seasonal means + trend,35.91811516990291,35.233,31.1654,39.3005,0
+Centre,13,,Al Ain,202504,Backtest,Seasonal means + trend,42.137292880258904,41.3736,37.306,45.4411,0
+Centre,13,,Al Ain,202505,Backtest,Seasonal means + trend,44.95620254854369,45.1294,41.0618,49.1969,0
+Centre,13,,Al Ain,202506,Backtest,Seasonal means + trend,45.39080461165049,46.5168,42.4492,50.5844,0
+Centre,13,,Al Ain,202507,Backtest,Seasonal means + trend,43.137392718446605,43.9163,39.8487,47.9838,0
+Centre,13,,Al Ain,202508,Backtest,Seasonal means + trend,42.45076359223301,44.3678,40.3003,48.4354,0
+Centre,13,,Al Ain,202509,Backtest,Seasonal means + trend,40.71166589805825,43.2772,39.2096,47.3448,0
+Centre,13,,Al Ain,202510,Backtest,Seasonal means + trend,37.1118425566343,39.5621,35.4946,43.6297,0
+Centre,13,,Al Ain,202511,Backtest,Seasonal means + trend,30.761772572815534,33.1901,29.1225,37.2577,0
+Centre,13,,Al Ain,202512,Backtest,Seasonal means + trend,24.897243467336683,27.4847,23.4172,31.5523,0
+Centre,13,,Al Ain,202601,Forecast,Seasonal means + trend,,24.0832,20.0157,28.1508,0
+Centre,13,,Al Ain,202602,Forecast,Seasonal means + trend,,27.8227,23.7551,31.8902,0
+Centre,13,,Al Ain,202603,Forecast,Seasonal means + trend,,33.9495,29.8819,38.017,0
+Centre,13,,Al Ain,202604,Forecast,Seasonal means + trend,,40.1032,36.0356,44.1707,0
+Centre,13,,Al Ain,202605,Forecast,Seasonal means + trend,,43.7028,39.6353,47.7704,0
+Centre,13,,Al Ain,202606,Forecast,Seasonal means + trend,,44.9315,40.8639,48.999,0
+Centre,13,,Al Ain,202607,Forecast,Seasonal means + trend,,42.3888,38.3212,46.4563,0
+Centre,13,,Al Ain,202608,Forecast,Seasonal means + trend,,42.6506,38.5831,46.7182,0
+Centre,13,,Al Ain,202609,Forecast,Seasonal means + trend,,41.4519,37.3844,45.5195,0
+Centre,13,,Al Ain,202610,Forecast,Seasonal means + trend,,37.7561,33.6885,41.8236,0
+Centre,13,,Al Ain,202611,Forecast,Seasonal means + trend,,31.3877,27.3201,35.4553,0
+Centre,13,,Al Ain,202612,Forecast,Seasonal means + trend,,25.6558,21.5882,29.7234,0
+Centre,14,,Al Dhahir,202501,Backtest,Seasonal means + trend,25.70480952380952,26.0435,21.2476,30.8393,0
+Centre,14,,Al Dhahir,202502,Backtest,Seasonal means + trend,29.140348809523807,29.8058,25.01,34.6016,0
+Centre,14,,Al Dhahir,202503,Backtest,Seasonal means + trend,37.432317857142856,36.0643,31.2685,40.8601,0
+Centre,14,,Al Dhahir,202504,Backtest,Seasonal means + trend,43.514293650793654,42.9356,38.1398,47.7315,0
+Centre,14,,Al Dhahir,202505,Backtest,Seasonal means + trend,47.250527380952384,46.9135,42.1177,51.7094,0
+Centre,14,,Al Dhahir,202506,Backtest,Seasonal means + trend,47.67147619047619,48.7144,43.9186,53.5102,0
+Centre,14,,Al Dhahir,202507,Backtest,Seasonal means + trend,45.76723333333333,46.4066,41.6107,51.2024,0
+Centre,14,,Al Dhahir,202508,Backtest,Seasonal means + trend,44.08304761904762,46.4082,41.6124,51.2041,0
+Centre,14,,Al Dhahir,202509,Backtest,Seasonal means + trend,42.49236190476191,44.7869,39.9911,49.5827,0
+Centre,14,,Al Dhahir,202510,Backtest,Seasonal means + trend,38.79423492063492,41.2251,36.4292,46.0209,0
+Centre,14,,Al Dhahir,202511,Backtest,Seasonal means + trend,30.985659523809524,34.3972,29.6014,39.193,0
+Centre,14,,Al Dhahir,202512,Backtest,Seasonal means + trend,25.342379761904763,28.274,23.4782,33.0699,0
+Centre,14,,Al Dhahir,202601,Forecast,Seasonal means + trend,,24.467,19.6712,29.2628,0
+Centre,14,,Al Dhahir,202602,Forecast,Seasonal means + trend,,28.1749,23.379,32.9707,0
+Centre,14,,Al Dhahir,202603,Forecast,Seasonal means + trend,,34.7723,29.9765,39.5681,0
+Centre,14,,Al Dhahir,202604,Forecast,Seasonal means + trend,,41.5121,36.7162,46.3079,0
+Centre,14,,Al Dhahir,202605,Forecast,Seasonal means + trend,,45.4497,40.6539,50.2455,0
+Centre,14,,Al Dhahir,202606,Forecast,Seasonal means + trend,,47.0206,42.2247,51.8164,0
+Centre,14,,Al Dhahir,202607,Forecast,Seasonal means + trend,,44.78,39.9842,49.5758,0
+Centre,14,,Al Dhahir,202608,Forecast,Seasonal means + trend,,44.5007,39.7049,49.2965,0
+Centre,14,,Al Dhahir,202609,Forecast,Seasonal means + trend,,42.8845,38.0887,47.6803,0
+Centre,14,,Al Dhahir,202610,Forecast,Seasonal means + trend,,39.2999,34.5041,44.0957,0
+Centre,14,,Al Dhahir,202611,Forecast,Seasonal means + trend,,32.3086,27.5128,37.1044,0
+Centre,14,,Al Dhahir,202612,Forecast,Seasonal means + trend,,26.2654,21.4696,31.0613,0
+Centre,15,,Khor Fakkan,202501,Backtest,Seasonal means + trend,23.48094318181818,23.3275,18.6377,28.0173,0
+Centre,15,,Khor Fakkan,202502,Backtest,Seasonal means + trend,25.707661363636362,26.5674,21.8776,31.2572,0
+Centre,15,,Khor Fakkan,202503,Backtest,Seasonal means + trend,33.41792727272727,31.3123,26.6225,36.0021,0
+Centre,15,,Khor Fakkan,202504,Backtest,Seasonal means + trend,39.79013333333333,36.9363,32.2465,41.6261,0
+Centre,15,,Khor Fakkan,202505,Backtest,Seasonal means + trend,41.86601363636364,41.0324,36.3426,45.7222,0
+Centre,15,,Khor Fakkan,202506,Backtest,Seasonal means + trend,40.119474999999994,38.4497,33.7599,43.1395,0
+Centre,15,,Khor Fakkan,202507,Backtest,Seasonal means + trend,32.27153181818182,35.2165,30.5267,39.9064,0
+Centre,15,,Khor Fakkan,202508,Backtest,Seasonal means + trend,31.662858139534883,35.3958,30.706,40.0856,0
+Centre,15,,Khor Fakkan,202509,Backtest,Seasonal means + trend,32.74327954545454,37.8422,33.1524,42.532,0
+Centre,15,,Khor Fakkan,202510,Backtest,Seasonal means + trend,33.13081515151515,34.9835,30.2936,39.6733,0
+Centre,15,,Khor Fakkan,202511,Backtest,Seasonal means + trend,29.878856818181816,29.7565,25.0666,34.4463,0
+Centre,15,,Khor Fakkan,202512,Backtest,Seasonal means + trend,23.676270454545453,25.2829,20.5931,29.9727,0
+Centre,15,,Khor Fakkan,202601,Forecast,Seasonal means + trend,,22.4204,17.7306,27.1102,0
+Centre,15,,Khor Fakkan,202602,Forecast,Seasonal means + trend,,25.4914,20.8016,30.1812,0
+Centre,15,,Khor Fakkan,202603,Forecast,Seasonal means + trend,,30.7306,26.0407,35.4204,0
+Centre,15,,Khor Fakkan,202604,Forecast,Seasonal means + trend,,36.4792,31.7894,41.1691,0
+Centre,15,,Khor Fakkan,202605,Forecast,Seasonal means + trend,,40.2386,35.5488,44.9284,0
+Centre,15,,Khor Fakkan,202606,Forecast,Seasonal means + trend,,37.7953,33.1055,42.4851,0
+Centre,15,,Khor Fakkan,202607,Forecast,Seasonal means + trend,,33.793,29.1032,38.4828,0
+Centre,15,,Khor Fakkan,202608,Forecast,Seasonal means + trend,,33.8409,29.1511,38.5307,0
+Centre,15,,Khor Fakkan,202609,Forecast,Seasonal means + trend,,36.0597,31.3699,40.7495,0
+Centre,15,,Khor Fakkan,202610,Forecast,Seasonal means + trend,,33.742,29.0522,38.4318,0
+Centre,15,,Khor Fakkan,202611,Forecast,Seasonal means + trend,,28.8442,24.1543,33.534,0
+Centre,15,,Khor Fakkan,202612,Forecast,Seasonal means + trend,,24.0824,19.3926,28.7722,0
+Centre,16,,Fujairah,202501,Backtest,Seasonal means + trend,25.756098076923077,25.7252,21.4592,29.9912,0
+Centre,16,,Fujairah,202502,Backtest,Seasonal means + trend,27.784846153846154,29.2226,24.9566,33.4886,0
+Centre,16,,Fujairah,202503,Backtest,Seasonal means + trend,35.09127115384616,33.3592,29.0932,37.6252,0
+Centre,16,,Fujairah,202504,Backtest,Seasonal means + trend,41.609217948717955,39.4541,35.1881,43.7201,0
+Centre,16,,Fujairah,202505,Backtest,Seasonal means + trend,43.55010769230769,43.0694,38.8034,47.3354,0
+Centre,16,,Fujairah,202506,Backtest,Seasonal means + trend,42.34632745098039,41.3228,37.0568,45.5888,0
+Centre,16,,Fujairah,202507,Backtest,Seasonal means + trend,35.41017884615384,38.1294,33.8634,42.3955,0
+Centre,16,,Fujairah,202508,Backtest,Seasonal means + trend,35.0601576923077,38.1915,33.9255,42.4575,0
+Centre,16,,Fujairah,202509,Backtest,Seasonal means + trend,35.55529423076923,40.1452,35.8792,44.4112,0
+Centre,16,,Fujairah,202510,Backtest,Seasonal means + trend,36.29463846153846,37.7642,33.4982,42.0302,0
+Centre,16,,Fujairah,202511,Backtest,Seasonal means + trend,31.297115384615385,32.1983,27.9323,36.4643,0
+Centre,16,,Fujairah,202512,Backtest,Seasonal means + trend,25.468413461538464,27.5542,23.2882,31.8202,0
+Centre,16,,Fujairah,202601,Forecast,Seasonal means + trend,,24.6484,20.3824,28.9144,0
+Centre,16,,Fujairah,202602,Forecast,Seasonal means + trend,,27.901,23.635,32.167,0
+Centre,16,,Fujairah,202603,Forecast,Seasonal means + trend,,32.566,28.2999,36.832,0
+Centre,16,,Fujairah,202604,Forecast,Seasonal means + trend,,38.7313,34.4653,42.9973,0
+Centre,16,,Fujairah,202605,Forecast,Seasonal means + trend,,42.0676,37.8016,46.3336,0
+Centre,16,,Fujairah,202606,Forecast,Seasonal means + trend,,40.4114,36.1454,44.6774,0
+Centre,16,,Fujairah,202607,Forecast,Seasonal means + trend,,36.5943,32.3283,40.8603,0
+Centre,16,,Fujairah,202608,Forecast,Seasonal means + trend,,36.5877,32.3217,40.8537,0
+Centre,16,,Fujairah,202609,Forecast,Seasonal means + trend,,38.2983,34.0323,42.5643,0
+Centre,16,,Fujairah,202610,Forecast,Seasonal means + trend,,36.4373,32.1713,40.7033,0
+Centre,16,,Fujairah,202611,Forecast,Seasonal means + trend,,30.9662,26.7002,35.2322,0
+Centre,16,,Fujairah,202612,Forecast,Seasonal means + trend,,26.1247,21.8587,30.3907,0
+Emirate,1,All land,Abu Dhabi (All land),202501,Backtest,Seasonal means + trend,25.740789454594932,26.9801,22.4613,31.4989,0
+Emirate,1,All land,Abu Dhabi (All land),202502,Backtest,Seasonal means + trend,28.68466498499418,30.8133,26.2945,35.3321,0
+Emirate,1,All land,Abu Dhabi (All land),202503,Backtest,Seasonal means + trend,37.10756804777728,37.1024,32.5836,41.6211,0
+Emirate,1,All land,Abu Dhabi (All land),202504,Backtest,Seasonal means + trend,43.505093110910934,44.1591,39.6403,48.6779,0
+Emirate,1,All land,Abu Dhabi (All land),202505,Backtest,Seasonal means + trend,47.244940907990056,47.44,42.9212,51.9588,0
+Emirate,1,All land,Abu Dhabi (All land),202506,Backtest,Seasonal means + trend,46.56774056631031,48.9755,44.4568,53.4943,0
+Emirate,1,All land,Abu Dhabi (All land),202507,Backtest,Seasonal means + trend,46.16884200245601,47.6443,43.1255,52.1631,0
+Emirate,1,All land,Abu Dhabi (All land),202508,Backtest,Seasonal means + trend,45.821199333310666,48.0896,43.5708,52.6083,0
+Emirate,1,All land,Abu Dhabi (All land),202509,Backtest,Seasonal means + trend,43.28501142091107,47.0125,42.4937,51.5313,0
+Emirate,1,All land,Abu Dhabi (All land),202510,Backtest,Seasonal means + trend,39.24694558783539,42.5398,38.021,47.0586,0
+Emirate,1,All land,Abu Dhabi (All land),202511,Backtest,Seasonal means + trend,32.08411787913428,35.832,31.3132,40.3508,0
+Emirate,1,All land,Abu Dhabi (All land),202512,Backtest,Seasonal means + trend,25.920470759388134,28.9625,24.4437,33.4813,0
+Emirate,1,All land,Abu Dhabi (All land),202601,Forecast,Seasonal means + trend,,24.9512,20.4324,29.47,0
+Emirate,1,All land,Abu Dhabi (All land),202602,Forecast,Seasonal means + trend,,28.6363,24.1175,33.155,0
+Emirate,1,All land,Abu Dhabi (All land),202603,Forecast,Seasonal means + trend,,35.2809,30.7621,39.7997,0
+Emirate,1,All land,Abu Dhabi (All land),202604,Forecast,Seasonal means + trend,,42.2278,37.709,46.7466,0
+Emirate,1,All land,Abu Dhabi (All land),202605,Forecast,Seasonal means + trend,,45.5852,41.0664,50.104,0
+Emirate,1,All land,Abu Dhabi (All land),202606,Forecast,Seasonal means + trend,,46.7519,42.2331,51.2707,0
+Emirate,1,All land,Abu Dhabi (All land),202607,Forecast,Seasonal means + trend,,45.5761,41.0573,50.0949,0
+Emirate,1,All land,Abu Dhabi (All land),202608,Forecast,Seasonal means + trend,,45.8892,41.3704,50.408,0
+Emirate,1,All land,Abu Dhabi (All land),202609,Forecast,Seasonal means + trend,,44.569,40.0502,49.0878,0
+Emirate,1,All land,Abu Dhabi (All land),202610,Forecast,Seasonal means + trend,,40.1687,35.6499,44.6875,0
+Emirate,1,All land,Abu Dhabi (All land),202611,Forecast,Seasonal means + trend,,33.385,28.8662,37.9038,0
+Emirate,1,All land,Abu Dhabi (All land),202612,Forecast,Seasonal means + trend,,26.6332,22.1144,31.152,0
+Emirate,1,Urban,Abu Dhabi (Urban),202501,Backtest,Seasonal means + trend,24.898684811471057,25.5353,21.8574,29.2132,0
+Emirate,1,Urban,Abu Dhabi (Urban),202502,Backtest,Seasonal means + trend,27.691420296523518,29.0205,25.3426,32.6985,0
+Emirate,1,Urban,Abu Dhabi (Urban),202503,Backtest,Seasonal means + trend,35.2688257185332,34.4353,30.7574,38.1132,0
+Emirate,1,Urban,Abu Dhabi (Urban),202504,Backtest,Seasonal means + trend,41.0151243083004,40.3775,36.6996,44.0554,0
+Emirate,1,Urban,Abu Dhabi (Urban),202505,Backtest,Seasonal means + trend,44.124925790513835,43.868,40.1901,47.5459,0
+Emirate,1,Urban,Abu Dhabi (Urban),202506,Backtest,Seasonal means + trend,43.855556379821955,45.1788,41.5009,48.8567,0
+Emirate,1,Urban,Abu Dhabi (Urban),202507,Backtest,Seasonal means + trend,42.123097922848665,43.1557,39.4778,46.8337,0
+Emirate,1,Urban,Abu Dhabi (Urban),202508,Backtest,Seasonal means + trend,41.721305198019806,43.4195,39.7415,47.0974,0
+Emirate,1,Urban,Abu Dhabi (Urban),202509,Backtest,Seasonal means + trend,39.988347529644265,42.4874,38.8095,46.1653,0
+Emirate,1,Urban,Abu Dhabi (Urban),202510,Backtest,Seasonal means + trend,36.68352859025033,39.0112,35.3333,42.6891,0
+Emirate,1,Urban,Abu Dhabi (Urban),202511,Backtest,Seasonal means + trend,30.802394530858002,33.1243,29.4463,36.8022,0
+Emirate,1,Urban,Abu Dhabi (Urban),202512,Backtest,Seasonal means + trend,24.974781357702348,27.5149,23.837,31.1928,0
+Emirate,1,Urban,Abu Dhabi (Urban),202601,Forecast,Seasonal means + trend,,24.148,20.47,27.8259,0
+Emirate,1,Urban,Abu Dhabi (Urban),202602,Forecast,Seasonal means + trend,,27.5178,23.8399,31.1957,0
+Emirate,1,Urban,Abu Dhabi (Urban),202603,Forecast,Seasonal means + trend,,33.293,29.6151,36.9709,0
+Emirate,1,Urban,Abu Dhabi (Urban),202604,Forecast,Seasonal means + trend,,39.2026,35.5246,42.8805,0
+Emirate,1,Urban,Abu Dhabi (Urban),202605,Forecast,Seasonal means + trend,,42.6296,38.9517,46.3075,0
+Emirate,1,Urban,Abu Dhabi (Urban),202606,Forecast,Seasonal means + trend,,43.677,39.9991,47.355,0
+Emirate,1,Urban,Abu Dhabi (Urban),202607,Forecast,Seasonal means + trend,,41.7024,38.0245,45.3803,0
+Emirate,1,Urban,Abu Dhabi (Urban),202608,Forecast,Seasonal means + trend,,41.8552,38.1773,45.5332,0
+Emirate,1,Urban,Abu Dhabi (Urban),202609,Forecast,Seasonal means + trend,,40.7897,37.1117,44.4676,0
+Emirate,1,Urban,Abu Dhabi (Urban),202610,Forecast,Seasonal means + trend,,37.342,33.6641,41.02,0
+Emirate,1,Urban,Abu Dhabi (Urban),202611,Forecast,Seasonal means + trend,,31.4561,27.7781,35.134,0
+Emirate,1,Urban,Abu Dhabi (Urban),202612,Forecast,Seasonal means + trend,,25.8103,22.1324,29.4883,0
+Emirate,2,All land,Ajman (All land),202501,Backtest,Seasonal means + trend,25.26201447368421,24.9544,21.0192,28.8895,0
+Emirate,2,All land,Ajman (All land),202502,Backtest,Seasonal means + trend,28.254305402425576,29.4009,25.4657,33.3361,0
+Emirate,2,All land,Ajman (All land),202503,Backtest,Seasonal means + trend,35.83256447368421,34.6776,30.7425,38.6128,0
+Emirate,2,All land,Ajman (All land),202504,Backtest,Seasonal means + trend,43.1577100877193,40.9441,37.009,44.8793,0
+Emirate,2,All land,Ajman (All land),202505,Backtest,Seasonal means + trend,45.58466480263158,45.349,41.4139,49.2842,0
+Emirate,2,All land,Ajman (All land),202506,Backtest,Seasonal means + trend,45.37278046103184,46.1609,42.2257,50.096,0
+Emirate,2,All land,Ajman (All land),202507,Backtest,Seasonal means + trend,42.441552850877194,43.6947,39.7596,47.6299,0
+Emirate,2,All land,Ajman (All land),202508,Backtest,Seasonal means + trend,41.28744024122807,44.456,40.5209,48.3912,0
+Emirate,2,All land,Ajman (All land),202509,Backtest,Seasonal means + trend,40.49706524122807,43.691,39.7558,47.6261,0
+Emirate,2,All land,Ajman (All land),202510,Backtest,Seasonal means + trend,37.68541944444444,39.5926,35.6574,43.5277,0
+Emirate,2,All land,Ajman (All land),202511,Backtest,Seasonal means + trend,31.34251414473684,33.1662,29.231,37.1013,0
+Emirate,2,All land,Ajman (All land),202512,Backtest,Seasonal means + trend,24.815898666666666,27.5095,23.5743,31.4446,0
+Emirate,2,All land,Ajman (All land),202601,Forecast,Seasonal means + trend,,23.6897,19.7546,27.6249,0
+Emirate,2,All land,Ajman (All land),202602,Forecast,Seasonal means + trend,,27.8939,23.9587,31.829,0
+Emirate,2,All land,Ajman (All land),202603,Forecast,Seasonal means + trend,,33.5542,29.619,37.4894,0
+Emirate,2,All land,Ajman (All land),202604,Forecast,Seasonal means + trend,,39.9971,36.062,43.9323,0
+Emirate,2,All land,Ajman (All land),202605,Forecast,Seasonal means + trend,,44.0724,40.1372,48.0076,0
+Emirate,2,All land,Ajman (All land),202606,Forecast,Seasonal means + trend,,44.7136,40.7784,48.6488,0
+Emirate,2,All land,Ajman (All land),202607,Forecast,Seasonal means + trend,,42.17,38.2348,46.1051,0
+Emirate,2,All land,Ajman (All land),202608,Forecast,Seasonal means + trend,,42.612,38.6769,46.5472,0
+Emirate,2,All land,Ajman (All land),202609,Forecast,Seasonal means + trend,,41.8427,37.9076,45.7779,0
+Emirate,2,All land,Ajman (All land),202610,Forecast,Seasonal means + trend,,37.9588,34.0237,41.894,0
+Emirate,2,All land,Ajman (All land),202611,Forecast,Seasonal means + trend,,31.5463,27.6112,35.4815,0
+Emirate,2,All land,Ajman (All land),202612,Forecast,Seasonal means + trend,,25.7446,21.8095,29.6798,0
+Emirate,2,Urban,Ajman (Urban),202501,Backtest,Seasonal means + trend,25.646913291139242,25.1806,22.0515,28.3097,0
+Emirate,2,Urban,Ajman (Urban),202502,Backtest,Seasonal means + trend,28.154739873417725,29.1494,26.0202,32.2785,0
+Emirate,2,Urban,Ajman (Urban),202503,Backtest,Seasonal means + trend,34.561364556962026,33.8674,30.7382,36.9965,0
+Emirate,2,Urban,Ajman (Urban),202504,Backtest,Seasonal means + trend,41.376956540084386,39.4399,36.3107,42.569,0
+Emirate,2,Urban,Ajman (Urban),202505,Backtest,Seasonal means + trend,43.759992088607596,43.3421,40.2129,46.4712,0
+Emirate,2,Urban,Ajman (Urban),202506,Backtest,Seasonal means + trend,43.65927682539682,44.4635,41.3344,47.5927,0
+Emirate,2,Urban,Ajman (Urban),202507,Backtest,Seasonal means + trend,42.39210632911392,43.4713,40.3422,46.6005,0
+Emirate,2,Urban,Ajman (Urban),202508,Backtest,Seasonal means + trend,41.27369588607595,44.0285,40.8993,47.1576,0
+Emirate,2,Urban,Ajman (Urban),202509,Backtest,Seasonal means + trend,39.88706012658228,42.6593,39.5301,45.7884,0
+Emirate,2,Urban,Ajman (Urban),202510,Backtest,Seasonal means + trend,37.53732869198313,38.9468,35.8176,42.0759,0
+Emirate,2,Urban,Ajman (Urban),202511,Backtest,Seasonal means + trend,31.45125158227848,33.0738,29.9447,36.2029,0
+Emirate,2,Urban,Ajman (Urban),202512,Backtest,Seasonal means + trend,25.16683949044586,27.7513,24.6222,30.8804,0
+Emirate,2,Urban,Ajman (Urban),202601,Forecast,Seasonal means + trend,,24.1233,20.9941,27.2524,0
+Emirate,2,Urban,Ajman (Urban),202602,Forecast,Seasonal means + trend,,27.8485,24.7194,30.9777,0
+Emirate,2,Urban,Ajman (Urban),202603,Forecast,Seasonal means + trend,,32.848,29.7188,35.9771,0
+Emirate,2,Urban,Ajman (Urban),202604,Forecast,Seasonal means + trend,,38.6276,35.4985,41.7568,0
+Emirate,2,Urban,Ajman (Urban),202605,Forecast,Seasonal means + trend,,42.2766,39.1475,45.4058,0
+Emirate,2,Urban,Ajman (Urban),202606,Forecast,Seasonal means + trend,,43.1944,40.0653,46.3236,0
+Emirate,2,Urban,Ajman (Urban),202607,Forecast,Seasonal means + trend,,42.1564,39.0273,45.2855,0
+Emirate,2,Urban,Ajman (Urban),202608,Forecast,Seasonal means + trend,,42.4343,39.3051,45.5634,0
+Emirate,2,Urban,Ajman (Urban),202609,Forecast,Seasonal means + trend,,41.0622,37.933,44.1913,0
+Emirate,2,Urban,Ajman (Urban),202610,Forecast,Seasonal means + trend,,37.5768,34.4477,40.7059,0
+Emirate,2,Urban,Ajman (Urban),202611,Forecast,Seasonal means + trend,,31.6683,28.5392,34.7974,0
+Emirate,2,Urban,Ajman (Urban),202612,Forecast,Seasonal means + trend,,26.1855,23.0564,29.3146,0
+Emirate,3,All land,Dubai (All land),202501,Backtest,Seasonal means + trend,25.8801499773858,25.6354,21.5434,29.7274,0
+Emirate,3,All land,Dubai (All land),202502,Backtest,Seasonal means + trend,28.738327966429956,30.2046,26.1126,34.2966,0
+Emirate,3,All land,Dubai (All land),202503,Backtest,Seasonal means + trend,36.73604373870385,35.6746,31.5826,39.7666,0
+Emirate,3,All land,Dubai (All land),202504,Backtest,Seasonal means + trend,43.66226944659609,42.2403,38.1483,46.3323,0
+Emirate,3,All land,Dubai (All land),202505,Backtest,Seasonal means + trend,46.68785472501936,46.3024,42.2104,50.3944,0
+Emirate,3,All land,Dubai (All land),202506,Backtest,Seasonal means + trend,46.56169508778724,48.1357,44.0437,52.2278,0
+Emirate,3,All land,Dubai (All land),202507,Backtest,Seasonal means + trend,45.01455588121369,46.5055,42.4135,50.5975,0
+Emirate,3,All land,Dubai (All land),202508,Backtest,Seasonal means + trend,44.28757161131929,47.0798,42.9878,51.1718,0
+Emirate,3,All land,Dubai (All land),202509,Backtest,Seasonal means + trend,42.02274095311895,45.3167,41.2247,49.4087,0
+Emirate,3,All land,Dubai (All land),202510,Backtest,Seasonal means + trend,38.406905413546774,40.9999,36.9079,45.0919,0
+Emirate,3,All land,Dubai (All land),202511,Backtest,Seasonal means + trend,31.851360160134305,34.1591,30.0671,38.2511,0
+Emirate,3,All land,Dubai (All land),202512,Backtest,Seasonal means + trend,25.14537262584328,28.2336,24.1416,32.3257,0
+Emirate,3,All land,Dubai (All land),202601,Forecast,Seasonal means + trend,,24.1073,20.0153,28.1993,0
+Emirate,3,All land,Dubai (All land),202602,Forecast,Seasonal means + trend,,28.3914,24.2994,32.4834,0
+Emirate,3,All land,Dubai (All land),202603,Forecast,Seasonal means + trend,,34.2826,30.1906,38.3746,0
+Emirate,3,All land,Dubai (All land),202604,Forecast,Seasonal means + trend,,40.9084,36.8164,45.0004,0
+Emirate,3,All land,Dubai (All land),202605,Forecast,Seasonal means + trend,,44.7978,40.7058,48.8898,0
+Emirate,3,All land,Dubai (All land),202606,Forecast,Seasonal means + trend,,46.3045,42.2125,50.3966,0
+Emirate,3,All land,Dubai (All land),202607,Forecast,Seasonal means + trend,,44.6882,40.5962,48.7802,0
+Emirate,3,All land,Dubai (All land),202608,Forecast,Seasonal means + trend,,45.0456,40.9536,49.1376,0
+Emirate,3,All land,Dubai (All land),202609,Forecast,Seasonal means + trend,,43.1988,39.1068,47.2908,0
+Emirate,3,All land,Dubai (All land),202610,Forecast,Seasonal means + trend,,38.9989,34.9069,43.0909,0
+Emirate,3,All land,Dubai (All land),202611,Forecast,Seasonal means + trend,,32.2056,28.1136,36.2977,0
+Emirate,3,All land,Dubai (All land),202612,Forecast,Seasonal means + trend,,26.1501,22.0581,30.2421,0
+Emirate,3,Urban,Dubai (Urban),202501,Backtest,Seasonal means + trend,24.97563024976873,25.1877,21.9192,28.4562,0
+Emirate,3,Urban,Dubai (Urban),202502,Backtest,Seasonal means + trend,27.46611908045977,28.6118,25.3433,31.8803,0
+Emirate,3,Urban,Dubai (Urban),202503,Backtest,Seasonal means + trend,34.589148161764705,33.3702,30.1017,36.6387,0
+Emirate,3,Urban,Dubai (Urban),202504,Backtest,Seasonal means + trend,40.71583707107843,38.8777,35.6092,42.1462,0
+Emirate,3,Urban,Dubai (Urban),202505,Backtest,Seasonal means + trend,43.36125409007353,42.9767,39.7082,46.2452,0
+Emirate,3,Urban,Dubai (Urban),202506,Backtest,Seasonal means + trend,43.31789512867647,44.2914,41.0229,47.5599,0
+Emirate,3,Urban,Dubai (Urban),202507,Backtest,Seasonal means + trend,42.2377283348666,43.0942,39.8257,46.3627,0
+Emirate,3,Urban,Dubai (Urban),202508,Backtest,Seasonal means + trend,41.32159394079556,43.6732,40.4047,46.9417,0
+Emirate,3,Urban,Dubai (Urban),202509,Backtest,Seasonal means + trend,39.5405901843318,42.3087,39.0401,45.5772,0
+Emirate,3,Urban,Dubai (Urban),202510,Backtest,Seasonal means + trend,36.954238419117644,38.5372,35.2687,41.8057,0
+Emirate,3,Urban,Dubai (Urban),202511,Backtest,Seasonal means + trend,31.23266038691847,32.7064,29.4379,35.9749,0
+Emirate,3,Urban,Dubai (Urban),202512,Backtest,Seasonal means + trend,25.27810531177829,27.388,24.1195,30.6565,0
+Emirate,3,Urban,Dubai (Urban),202601,Forecast,Seasonal means + trend,,23.9842,20.7156,27.2527,0
+Emirate,3,Urban,Dubai (Urban),202602,Forecast,Seasonal means + trend,,27.2527,23.9841,30.5212,0
+Emirate,3,Urban,Dubai (Urban),202603,Forecast,Seasonal means + trend,,32.4051,29.1366,35.6736,0
+Emirate,3,Urban,Dubai (Urban),202604,Forecast,Seasonal means + trend,,38.0158,34.7473,41.2843,0
+Emirate,3,Urban,Dubai (Urban),202605,Forecast,Seasonal means + trend,,41.8726,38.6041,45.1411,0
+Emirate,3,Urban,Dubai (Urban),202606,Forecast,Seasonal means + trend,,42.961,39.6925,46.2295,0
+Emirate,3,Urban,Dubai (Urban),202607,Forecast,Seasonal means + trend,,41.7832,38.5147,45.0518,0
+Emirate,3,Urban,Dubai (Urban),202608,Forecast,Seasonal means + trend,,42.1131,38.8446,45.3816,0
+Emirate,3,Urban,Dubai (Urban),202609,Forecast,Seasonal means + trend,,40.6791,37.4106,43.9476,0
+Emirate,3,Urban,Dubai (Urban),202610,Forecast,Seasonal means + trend,,37.1051,33.8366,40.3736,0
+Emirate,3,Urban,Dubai (Urban),202611,Forecast,Seasonal means + trend,,31.2926,28.0241,34.5611,0
+Emirate,3,Urban,Dubai (Urban),202612,Forecast,Seasonal means + trend,,25.8681,22.5996,29.1366,0
+Emirate,4,All land,Fujairah (All land),202501,Backtest,Seasonal means + trend,24.044559906487432,23.7178,19.1087,28.3268,0
+Emirate,4,All land,Fujairah (All land),202502,Backtest,Seasonal means + trend,26.65026179135009,28.0544,23.4454,32.6635,0
+Emirate,4,All land,Fujairah (All land),202503,Backtest,Seasonal means + trend,35.12511652542373,33.1591,28.55,37.7682,0
+Emirate,4,All land,Fujairah (All land),202504,Backtest,Seasonal means + trend,42.502327605688684,39.8412,35.2321,44.4503,0
+Emirate,4,All land,Fujairah (All land),202505,Backtest,Seasonal means + trend,44.75470986265342,44.2555,39.6464,48.8646,0
+Emirate,4,All land,Fujairah (All land),202506,Backtest,Seasonal means + trend,44.27956563367928,44.0045,39.3954,48.6136,0
+Emirate,4,All land,Fujairah (All land),202507,Backtest,Seasonal means + trend,38.80685344295991,40.2211,35.612,44.8302,0
+Emirate,4,All land,Fujairah (All land),202508,Backtest,Seasonal means + trend,37.89310093553574,40.8196,36.2105,45.4287,0
+Emirate,4,All land,Fujairah (All land),202509,Backtest,Seasonal means + trend,37.65591399766219,41.8407,37.2316,46.4498,0
+Emirate,4,All land,Fujairah (All land),202510,Backtest,Seasonal means + trend,36.06118431716345,38.0211,33.412,42.6302,0
+Emirate,4,All land,Fujairah (All land),202511,Backtest,Seasonal means + trend,30.7429565458796,31.4822,26.8731,36.0913,0
+Emirate,4,All land,Fujairah (All land),202512,Backtest,Seasonal means + trend,23.931796931170542,26.2824,21.6734,30.8915,0
+Emirate,4,All land,Fujairah (All land),202601,Forecast,Seasonal means + trend,,22.6707,18.0616,27.2798,0
+Emirate,4,All land,Fujairah (All land),202602,Forecast,Seasonal means + trend,,26.7189,22.1098,31.328,0
+Emirate,4,All land,Fujairah (All land),202603,Forecast,Seasonal means + trend,,32.3852,27.7761,36.9943,0
+Emirate,4,All land,Fujairah (All land),202604,Forecast,Seasonal means + trend,,39.1832,34.5741,43.7923,0
+Emirate,4,All land,Fujairah (All land),202605,Forecast,Seasonal means + trend,,43.2371,38.6281,47.8462,0
+Emirate,4,All land,Fujairah (All land),202606,Forecast,Seasonal means + trend,,42.9488,38.3397,47.5579,0
+Emirate,4,All land,Fujairah (All land),202607,Forecast,Seasonal means + trend,,38.8838,34.2747,43.4929,0
+Emirate,4,All land,Fujairah (All land),202608,Forecast,Seasonal means + trend,,39.2303,34.6212,43.8394,0
+Emirate,4,All land,Fujairah (All land),202609,Forecast,Seasonal means + trend,,40.0417,35.4326,44.6508,0
+Emirate,4,All land,Fujairah (All land),202610,Forecast,Seasonal means + trend,,36.5929,31.9838,41.202,0
+Emirate,4,All land,Fujairah (All land),202611,Forecast,Seasonal means + trend,,30.2574,25.6484,34.8665,0
+Emirate,4,All land,Fujairah (All land),202612,Forecast,Seasonal means + trend,,24.7891,20.18,29.3982,0
+Emirate,4,Urban,Fujairah (Urban),202501,Backtest,Seasonal means + trend,25.756098076923077,25.7252,21.4592,29.9912,0
+Emirate,4,Urban,Fujairah (Urban),202502,Backtest,Seasonal means + trend,27.784846153846154,29.2226,24.9566,33.4886,0
+Emirate,4,Urban,Fujairah (Urban),202503,Backtest,Seasonal means + trend,35.09127115384616,33.3592,29.0932,37.6252,0
+Emirate,4,Urban,Fujairah (Urban),202504,Backtest,Seasonal means + trend,41.609217948717955,39.4541,35.1881,43.7201,0
+Emirate,4,Urban,Fujairah (Urban),202505,Backtest,Seasonal means + trend,43.55010769230769,43.0694,38.8034,47.3354,0
+Emirate,4,Urban,Fujairah (Urban),202506,Backtest,Seasonal means + trend,42.34632745098039,41.3228,37.0568,45.5888,0
+Emirate,4,Urban,Fujairah (Urban),202507,Backtest,Seasonal means + trend,35.41017884615384,38.1294,33.8634,42.3955,0
+Emirate,4,Urban,Fujairah (Urban),202508,Backtest,Seasonal means + trend,35.0601576923077,38.1915,33.9255,42.4575,0
+Emirate,4,Urban,Fujairah (Urban),202509,Backtest,Seasonal means + trend,35.55529423076923,40.1452,35.8792,44.4112,0
+Emirate,4,Urban,Fujairah (Urban),202510,Backtest,Seasonal means + trend,36.29463846153846,37.7642,33.4982,42.0302,0
+Emirate,4,Urban,Fujairah (Urban),202511,Backtest,Seasonal means + trend,31.297115384615385,32.1983,27.9323,36.4643,0
+Emirate,4,Urban,Fujairah (Urban),202512,Backtest,Seasonal means + trend,25.468413461538464,27.5542,23.2882,31.8202,0
+Emirate,4,Urban,Fujairah (Urban),202601,Forecast,Seasonal means + trend,,24.6484,20.3824,28.9144,0
+Emirate,4,Urban,Fujairah (Urban),202602,Forecast,Seasonal means + trend,,27.901,23.635,32.167,0
+Emirate,4,Urban,Fujairah (Urban),202603,Forecast,Seasonal means + trend,,32.566,28.2999,36.832,0
+Emirate,4,Urban,Fujairah (Urban),202604,Forecast,Seasonal means + trend,,38.7313,34.4653,42.9973,0
+Emirate,4,Urban,Fujairah (Urban),202605,Forecast,Seasonal means + trend,,42.0676,37.8016,46.3336,0
+Emirate,4,Urban,Fujairah (Urban),202606,Forecast,Seasonal means + trend,,40.4114,36.1454,44.6774,0
+Emirate,4,Urban,Fujairah (Urban),202607,Forecast,Seasonal means + trend,,36.5943,32.3283,40.8603,0
+Emirate,4,Urban,Fujairah (Urban),202608,Forecast,Seasonal means + trend,,36.5877,32.3217,40.8537,0
+Emirate,4,Urban,Fujairah (Urban),202609,Forecast,Seasonal means + trend,,38.2983,34.0323,42.5643,0
+Emirate,4,Urban,Fujairah (Urban),202610,Forecast,Seasonal means + trend,,36.4373,32.1713,40.7033,0
+Emirate,4,Urban,Fujairah (Urban),202611,Forecast,Seasonal means + trend,,30.9662,26.7002,35.2322,0
+Emirate,4,Urban,Fujairah (Urban),202612,Forecast,Seasonal means + trend,,26.1247,21.8587,30.3907,0
+Emirate,5,All land,Ras al-Khaimah (All land),202501,Backtest,Seasonal means + trend,24.473310533778992,24.0414,19.854,28.2288,0
+Emirate,5,All land,Ras al-Khaimah (All land),202502,Backtest,Seasonal means + trend,27.48053843192869,28.8386,24.6512,33.026,0
+Emirate,5,All land,Ras al-Khaimah (All land),202503,Backtest,Seasonal means + trend,35.58205487594937,34.1384,29.951,38.3259,0
+Emirate,5,All land,Ras al-Khaimah (All land),202504,Backtest,Seasonal means + trend,42.97599963547995,40.7978,36.6104,44.9852,0
+Emirate,5,All land,Ras al-Khaimah (All land),202505,Backtest,Seasonal means + trend,45.500935621709196,45.2985,41.1111,49.4859,0
+Emirate,5,All land,Ras al-Khaimah (All land),202506,Backtest,Seasonal means + trend,45.53361037974684,46.2693,42.0819,50.4567,0
+Emirate,5,All land,Ras al-Khaimah (All land),202507,Backtest,Seasonal means + trend,42.15363676097759,43.1235,38.9361,47.311,0
+Emirate,5,All land,Ras al-Khaimah (All land),202508,Backtest,Seasonal means + trend,41.01543553777598,43.9842,39.7968,48.1716,0
+Emirate,5,All land,Ras al-Khaimah (All land),202509,Backtest,Seasonal means + trend,40.53911436962025,43.5385,39.3511,47.7259,0
+Emirate,5,All land,Ras al-Khaimah (All land),202510,Backtest,Seasonal means + trend,37.23238186850277,39.2535,35.0661,43.4409,0
+Emirate,5,All land,Ras al-Khaimah (All land),202511,Backtest,Seasonal means + trend,30.951796506329114,32.5137,28.3263,36.7011,0
+Emirate,5,All land,Ras al-Khaimah (All land),202512,Backtest,Seasonal means + trend,23.923432203389833,26.8735,22.6861,31.0609,0
+Emirate,5,All land,Ras al-Khaimah (All land),202601,Forecast,Seasonal means + trend,,22.8588,18.6714,27.0463,0
+Emirate,5,All land,Ras al-Khaimah (All land),202602,Forecast,Seasonal means + trend,,27.3577,23.1703,31.5451,0
+Emirate,5,All land,Ras al-Khaimah (All land),202603,Forecast,Seasonal means + trend,,33.1245,28.9371,37.3119,0
+Emirate,5,All land,Ras al-Khaimah (All land),202604,Forecast,Seasonal means + trend,,39.9063,35.7189,44.0937,0
+Emirate,5,All land,Ras al-Khaimah (All land),202605,Forecast,Seasonal means + trend,,44.0777,39.8903,48.2651,0
+Emirate,5,All land,Ras al-Khaimah (All land),202606,Forecast,Seasonal means + trend,,44.8921,40.7047,49.0796,0
+Emirate,5,All land,Ras al-Khaimah (All land),202607,Forecast,Seasonal means + trend,,41.7073,37.5199,45.8948,0
+Emirate,5,All land,Ras al-Khaimah (All land),202608,Forecast,Seasonal means + trend,,42.2348,38.0474,46.4223,0
+Emirate,5,All land,Ras al-Khaimah (All land),202609,Forecast,Seasonal means + trend,,41.7841,37.5967,45.9715,0
+Emirate,5,All land,Ras al-Khaimah (All land),202610,Forecast,Seasonal means + trend,,37.6621,33.4747,41.8495,0
+Emirate,5,All land,Ras al-Khaimah (All land),202611,Forecast,Seasonal means + trend,,30.9988,26.8114,35.1863,0
+Emirate,5,All land,Ras al-Khaimah (All land),202612,Forecast,Seasonal means + trend,,25.1273,20.9399,29.3147,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202501,Backtest,Seasonal means + trend,24.574340730337077,24.3673,21.4571,27.2775,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202502,Backtest,Seasonal means + trend,26.633993181818184,28.0621,25.1519,30.9722,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202503,Backtest,Seasonal means + trend,33.0880552112676,32.1616,29.2515,35.0718,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202504,Backtest,Seasonal means + trend,39.570889887640455,37.2747,34.3645,40.1849,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202505,Backtest,Seasonal means + trend,41.4358345505618,41.2569,38.3467,44.1671,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202506,Backtest,Seasonal means + trend,41.76765393258427,42.052,39.1418,44.9622,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202507,Backtest,Seasonal means + trend,39.7179725433526,40.4554,37.5452,43.3656,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202508,Backtest,Seasonal means + trend,38.752120281690146,41.2645,38.3543,44.1747,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202509,Backtest,Seasonal means + trend,38.62633061797753,40.3348,37.4246,43.245,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202510,Backtest,Seasonal means + trend,36.12278651685393,37.1918,34.2816,40.102,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202511,Backtest,Seasonal means + trend,30.207205633802815,32.0732,29.163,34.9834,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202512,Backtest,Seasonal means + trend,24.31925925925926,27.0071,24.0969,29.9173,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202601,Forecast,Seasonal means + trend,,23.4713,20.5611,26.3815,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202602,Forecast,Seasonal means + trend,,26.8935,23.9834,29.8037,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202603,Forecast,Seasonal means + trend,,31.3855,28.4754,34.2957,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202604,Forecast,Seasonal means + trend,,36.7269,33.8167,39.6371,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202605,Forecast,Seasonal means + trend,,40.3562,37.446,43.2664,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202606,Forecast,Seasonal means + trend,,41.0741,38.1639,43.9843,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202607,Forecast,Seasonal means + trend,,39.402,36.4918,42.3122,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202608,Forecast,Seasonal means + trend,,39.9153,37.0051,42.8254,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202609,Forecast,Seasonal means + trend,,39.1196,36.2094,42.0297,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202610,Forecast,Seasonal means + trend,,36.0831,33.173,38.9933,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202611,Forecast,Seasonal means + trend,,30.8317,27.9215,33.7419,0
+Emirate,5,Urban,Ras al-Khaimah (Urban),202612,Forecast,Seasonal means + trend,,25.6286,22.7185,28.5388,0
+Emirate,6,All land,Sharjah (All land),202501,Backtest,Seasonal means + trend,26.634541917863647,26.1472,21.5777,30.7167,0
+Emirate,6,All land,Sharjah (All land),202502,Backtest,Seasonal means + trend,29.92719501214083,31.2409,26.6714,35.8104,0
+Emirate,6,All land,Sharjah (All land),202503,Backtest,Seasonal means + trend,38.34744449272433,36.7076,32.1381,41.2771,0
+Emirate,6,All land,Sharjah (All land),202504,Backtest,Seasonal means + trend,45.33701694960927,43.6703,39.1008,48.2398,0
+Emirate,6,All land,Sharjah (All land),202505,Backtest,Seasonal means + trend,47.98788798504446,47.7261,43.1567,52.2956,0
+Emirate,6,All land,Sharjah (All land),202506,Backtest,Seasonal means + trend,47.76041874494745,49.0458,44.4764,53.6153,0
+Emirate,6,All land,Sharjah (All land),202507,Backtest,Seasonal means + trend,44.66704666734095,46.5706,42.0011,51.1401,0
+Emirate,6,All land,Sharjah (All land),202508,Backtest,Seasonal means + trend,43.51858681707811,47.0606,42.4911,51.6301,0
+Emirate,6,All land,Sharjah (All land),202509,Backtest,Seasonal means + trend,42.28365702880242,46.0875,41.518,50.657,0
+Emirate,6,All land,Sharjah (All land),202510,Backtest,Seasonal means + trend,39.40038698464026,41.6848,37.1153,46.2543,0
+Emirate,6,All land,Sharjah (All land),202511,Backtest,Seasonal means + trend,32.60693643896524,34.6307,30.0612,39.2002,0
+Emirate,6,All land,Sharjah (All land),202512,Backtest,Seasonal means + trend,25.563758217156813,28.867,24.2975,33.4365,0
+Emirate,6,All land,Sharjah (All land),202601,Forecast,Seasonal means + trend,,24.6385,20.069,29.208,0
+Emirate,6,All land,Sharjah (All land),202602,Forecast,Seasonal means + trend,,29.432,24.8625,34.0015,0
+Emirate,6,All land,Sharjah (All land),202603,Forecast,Seasonal means + trend,,35.391,30.8215,39.9605,0
+Emirate,6,All land,Sharjah (All land),202604,Forecast,Seasonal means + trend,,42.3582,37.7887,46.9277,0
+Emirate,6,All land,Sharjah (All land),202605,Forecast,Seasonal means + trend,,46.1799,41.6104,50.7493,0
+Emirate,6,All land,Sharjah (All land),202606,Forecast,Seasonal means + trend,,47.2417,42.6722,51.8112,0
+Emirate,6,All land,Sharjah (All land),202607,Forecast,Seasonal means + trend,,44.6634,40.0939,49.2329,0
+Emirate,6,All land,Sharjah (All land),202608,Forecast,Seasonal means + trend,,44.8804,40.3109,49.4498,0
+Emirate,6,All land,Sharjah (All land),202609,Forecast,Seasonal means + trend,,43.8636,39.2941,48.4331,0
+Emirate,6,All land,Sharjah (All land),202610,Forecast,Seasonal means + trend,,39.7142,35.1447,44.2837,0
+Emirate,6,All land,Sharjah (All land),202611,Forecast,Seasonal means + trend,,32.7035,28.134,37.273,0
+Emirate,6,All land,Sharjah (All land),202612,Forecast,Seasonal means + trend,,26.7265,22.1571,31.296,0
+Emirate,6,Urban,Sharjah (Urban),202501,Backtest,Seasonal means + trend,25.489005802469137,25.1957,22.0009,28.3904,0
+Emirate,6,Urban,Sharjah (Urban),202502,Backtest,Seasonal means + trend,28.037664901477836,28.9008,25.706,32.0955,0
+Emirate,6,Urban,Sharjah (Urban),202503,Backtest,Seasonal means + trend,34.64847878048781,33.7259,30.5311,36.9206,0
+Emirate,6,Urban,Sharjah (Urban),202504,Backtest,Seasonal means + trend,41.327717235772354,39.436,36.2413,42.6308,0
+Emirate,6,Urban,Sharjah (Urban),202505,Backtest,Seasonal means + trend,43.71518304878049,43.3784,40.1836,46.5732,0
+Emirate,6,Urban,Sharjah (Urban),202506,Backtest,Seasonal means + trend,43.56765914634146,44.2946,41.0998,47.4894,0
+Emirate,6,Urban,Sharjah (Urban),202507,Backtest,Seasonal means + trend,41.54787799511002,42.629,39.4342,45.8237,0
+Emirate,6,Urban,Sharjah (Urban),202508,Backtest,Seasonal means + trend,40.63578064118372,43.2311,40.0363,46.4258,0
+Emirate,6,Urban,Sharjah (Urban),202509,Backtest,Seasonal means + trend,39.25131855921856,42.3239,39.1291,45.5187,0
+Emirate,6,Urban,Sharjah (Urban),202510,Backtest,Seasonal means + trend,37.14736292682927,38.6312,35.4364,41.826,0
+Emirate,6,Urban,Sharjah (Urban),202511,Backtest,Seasonal means + trend,31.456995975609757,32.7715,29.5768,35.9663,0
+Emirate,6,Urban,Sharjah (Urban),202512,Backtest,Seasonal means + trend,25.275091293532338,27.4855,24.2907,30.6802,0
+Emirate,6,Urban,Sharjah (Urban),202601,Forecast,Seasonal means + trend,,24.0925,20.8977,27.2873,0
+Emirate,6,Urban,Sharjah (Urban),202602,Forecast,Seasonal means + trend,,27.6048,24.4101,30.7996,0
+Emirate,6,Urban,Sharjah (Urban),202603,Forecast,Seasonal means + trend,,32.7276,29.5328,35.9223,0
+Emirate,6,Urban,Sharjah (Urban),202604,Forecast,Seasonal means + trend,,38.5992,35.4045,41.794,0
+Emirate,6,Urban,Sharjah (Urban),202605,Forecast,Seasonal means + trend,,42.2825,39.0877,45.4772,0
+Emirate,6,Urban,Sharjah (Urban),202606,Forecast,Seasonal means + trend,,43.0214,39.8266,46.2161,0
+Emirate,6,Urban,Sharjah (Urban),202607,Forecast,Seasonal means + trend,,41.2967,38.102,44.4915,0
+Emirate,6,Urban,Sharjah (Urban),202608,Forecast,Seasonal means + trend,,41.6465,38.4517,44.8412,0
+Emirate,6,Urban,Sharjah (Urban),202609,Forecast,Seasonal means + trend,,40.6597,37.465,43.8545,0
+Emirate,6,Urban,Sharjah (Urban),202610,Forecast,Seasonal means + trend,,37.2318,34.0371,40.4266,0
+Emirate,6,Urban,Sharjah (Urban),202611,Forecast,Seasonal means + trend,,31.4004,28.2056,34.5951,0
+Emirate,6,Urban,Sharjah (Urban),202612,Forecast,Seasonal means + trend,,25.965,22.7702,29.1598,0
+Emirate,7,All land,Umm al-Quwain (All land),202501,Backtest,Seasonal means + trend,27.530951520509195,26.8899,22.2755,31.5044,0
+Emirate,7,All land,Umm al-Quwain (All land),202502,Backtest,Seasonal means + trend,31.15628871595331,32.2076,27.5931,36.8221,0
+Emirate,7,All land,Umm al-Quwain (All land),202503,Backtest,Seasonal means + trend,39.093775671852896,37.5359,32.9214,42.1503,0
+Emirate,7,All land,Umm al-Quwain (All land),202504,Backtest,Seasonal means + trend,45.94684375294673,44.4025,39.788,49.017,0
+Emirate,7,All land,Umm al-Quwain (All land),202505,Backtest,Seasonal means + trend,48.013663154172555,48.3298,43.7153,52.9443,0
+Emirate,7,All land,Umm al-Quwain (All land),202506,Backtest,Seasonal means + trend,48.33744992927865,49.6704,45.056,54.2849,0
+Emirate,7,All land,Umm al-Quwain (All land),202507,Backtest,Seasonal means + trend,46.066418635077795,47.7209,43.1064,52.3353,0
+Emirate,7,All land,Umm al-Quwain (All land),202508,Backtest,Seasonal means + trend,44.37600933521924,48.3448,43.7303,52.9593,0
+Emirate,7,All land,Umm al-Quwain (All land),202509,Backtest,Seasonal means + trend,43.38499734794908,47.0415,42.4271,51.656,0
+Emirate,7,All land,Umm al-Quwain (All land),202510,Backtest,Seasonal means + trend,40.3633756718529,42.6318,38.0174,47.2463,0
+Emirate,7,All land,Umm al-Quwain (All land),202511,Backtest,Seasonal means + trend,33.294316584158416,35.8647,31.2503,40.4792,0
+Emirate,7,All land,Umm al-Quwain (All land),202512,Backtest,Seasonal means + trend,25.695485235866045,29.8698,25.2553,34.4842,0
+Emirate,7,All land,Umm al-Quwain (All land),202601,Forecast,Seasonal means + trend,,25.3299,20.7154,29.9443,0
+Emirate,7,All land,Umm al-Quwain (All land),202602,Forecast,Seasonal means + trend,,30.3655,25.751,34.9799,0
+Emirate,7,All land,Umm al-Quwain (All land),202603,Forecast,Seasonal means + trend,,36.1286,31.5141,40.7431,0
+Emirate,7,All land,Umm al-Quwain (All land),202604,Forecast,Seasonal means + trend,,42.993,38.3785,47.6074,0
+Emirate,7,All land,Umm al-Quwain (All land),202605,Forecast,Seasonal means + trend,,46.6102,41.9957,51.2246,0
+Emirate,7,All land,Umm al-Quwain (All land),202606,Forecast,Seasonal means + trend,,47.7813,43.1669,52.3958,0
+Emirate,7,All land,Umm al-Quwain (All land),202607,Forecast,Seasonal means + trend,,45.7782,41.1637,50.3927,0
+Emirate,7,All land,Umm al-Quwain (All land),202608,Forecast,Seasonal means + trend,,46.0164,41.4019,50.6309,0
+Emirate,7,All land,Umm al-Quwain (All land),202609,Forecast,Seasonal means + trend,,44.7652,40.1507,49.3797,0
+Emirate,7,All land,Umm al-Quwain (All land),202610,Forecast,Seasonal means + trend,,40.5868,35.9724,45.2013,0
+Emirate,7,All land,Umm al-Quwain (All land),202611,Forecast,Seasonal means + trend,,33.7694,29.1549,38.3839,0
+Emirate,7,All land,Umm al-Quwain (All land),202612,Forecast,Seasonal means + trend,,27.5071,22.8927,32.1216,0

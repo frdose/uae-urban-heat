@@ -1,0 +1,17 @@
+# Raw source data (about 3 GB; see README for download sources)
+raw_data/
+
+# Rebuilt by UAE_Heat_Warehouse/scripts/run_pipeline.py
+UAE_Heat_Warehouse/staging/
+*.db
+*.db-journal
+
+# Python
+__pycache__/
+*.pyc
+
+# Local settings and Office lock files
+.vscode/
+.env
+~$*
+*.aux.xml

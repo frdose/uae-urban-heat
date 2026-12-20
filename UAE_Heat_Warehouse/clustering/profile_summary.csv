@@ -1,0 +1,5 @@
+HeatProfileCode,HeatProfile,Cells,AvgLST_2020,MeanPopulation,TotalPopulation,BuiltUpPct,VegetationPct,z_AvgLST_2020,z_Population_2020,z_BuiltUpFraction,z_VegetationFraction
+1,P1 Hot dense built-up,625,41.29,5168.382,3230238.654,69.547,1.944,0.56,0.34,0.513,-0.275
+2,P2 Hot sparse / open land,340,41.195,1865.434,634247.694,33.155,2.942,0.529,-0.859,-1.11,-0.169
+3,P3 Cooler green,88,38.328,1484.711,130654.526,28.563,34.422,-0.395,-1.139,-1.314,3.176
+4,P4 Cooler dense built-up,383,35.546,6852.274,2624421.061,68.16,3.311,-1.293,0.47,0.451,-0.13

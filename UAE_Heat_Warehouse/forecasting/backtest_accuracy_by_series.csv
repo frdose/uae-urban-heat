@@ -1,0 +1,29 @@
+Unit,Series,MAE,RMSE
+Centre,Abu Dhabi,1.1556,1.3088
+Centre,Al Aamerah,1.9571,2.3011
+Centre,Al Ain,1.7293,2.0753
+Centre,Al Dhahir,1.999,2.4468
+Centre,Al Falah,1.7362,2.099
+Centre,Al Ruways Industrial city,1.4767,1.795
+Centre,Al Saja'a Industrial,1.8138,2.1436
+Centre,Al-Buraimi,2.0281,2.4298
+Centre,Bani Yas,1.77,2.0834
+Centre,Dubai,1.3782,1.6273
+Centre,Fujairah,1.8574,2.1765
+Centre,Hamriya Free Zone,1.2757,1.606
+Centre,ICAD I,1.5731,1.8005
+Centre,Khor Fakkan,1.9681,2.3928
+Centre,Ras Al Khaimah,1.2074,1.4848
+Emirate,Abu Dhabi (All land),1.9647,2.3055
+Emirate,Abu Dhabi (Urban),1.5921,1.8765
+Emirate,Ajman (All land),1.6671,2.0077
+Emirate,Ajman (Urban),1.357,1.5965
+Emirate,Dubai (All land),1.7513,2.0878
+Emirate,Dubai (Urban),1.4344,1.6676
+Emirate,Fujairah (All land),1.9395,2.3516
+Emirate,Fujairah (Urban),1.8574,2.1765
+Emirate,Ras al-Khaimah (All land),1.7533,2.1364
+Emirate,Ras al-Khaimah (Urban),1.2074,1.4848
+Emirate,Sharjah (All land),1.9736,2.3314
+Emirate,Sharjah (Urban),1.3617,1.63
+Emirate,Umm al-Quwain (All land),1.942,2.3543

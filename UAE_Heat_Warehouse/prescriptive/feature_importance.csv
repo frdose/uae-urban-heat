@@ -1,0 +1,6 @@
+Feature,RMSE_Increase_Celsius,Std
+DistanceToWater_km,2.9457,0.0498
+VegetationFraction,1.0104,0.0263
+BuiltUpFraction,0.5464,0.0138
+LogPopulation,0.5313,0.0163
+WaterFraction,0.4335,0.0177

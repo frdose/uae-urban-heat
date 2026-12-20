@@ -1,0 +1,959 @@
+GridCellKey,UrbanCenterName,HeatProfile,VegetationAddedPP,Population_2020,ObservedLST_2020,PredictedChange_Celsius,PlannedLST_2020,PersonDegreesCooled
+4218,Dubai,P1 Hot dense built-up,30.0,20836.453,40.28,-3.634,36.646,75726.882
+4119,Dubai,P1 Hot dense built-up,30.0,25990.852,39.433,-2.005,37.427,52121.943
+4219,Dubai,P1 Hot dense built-up,5.0,17332.875,41.241,-2.614,38.628,45300.971
+4043,Al Saja'a Industrial,P1 Hot dense built-up,25.0,13202.751,44.508,-3.086,41.421,40748.486
+4044,Al Saja'a Industrial,P1 Hot dense built-up,25.0,12030.894,44.316,-3.168,41.148,38108.77
+2394,Hamriya Free Zone,P4 Cooler dense built-up,30.0,10081.793,37.6,-3.707,33.892,37375.758
+8738,Dubai,P1 Hot dense built-up,30.0,9612.514,42.702,-3.736,38.967,35908.542
+4142,Al Saja'a Industrial,P2 Hot sparse / open land,25.0,10423.628,44.594,-3.234,41.359,33715.135
+5692,Dubai,P1 Hot dense built-up,5.0,7820.343,41.247,-4.071,37.176,31833.571
+4942,Dubai,P1 Hot dense built-up,15.0,9004.749,39.085,-3.47,35.615,31243.984
+4220,Dubai,P1 Hot dense built-up,22.628,11505.17,42.1,-2.589,39.511,29783.81
+19640,Al Aamerah,P1 Hot dense built-up,20.0,6797.802,44.04,-4.309,39.732,29288.685
+5693,Dubai,P1 Hot dense built-up,5.0,8600.649,42.501,-3.385,39.117,29109.663
+8620,Dubai,P1 Hot dense built-up,5.0,7896.207,38.555,-3.604,34.95,28460.493
+3174,Dubai,P1 Hot dense built-up,30.0,9140.85,41.807,-3.107,38.7,28402.191
+3266,Dubai,P1 Hot dense built-up,30.0,8179.275,41.913,-3.401,38.512,27814.164
+3946,Al Saja'a Industrial,P2 Hot sparse / open land,25.0,7869.859,44.423,-3.439,40.984,27062.394
+15156,Abu Dhabi,P4 Cooler dense built-up,5.0,29972.141,33.723,-0.878,32.845,26328.681
+3945,Al Saja'a Industrial,P2 Hot sparse / open land,30.0,10426.064,44.48,-2.502,41.978,26080.454
+19168,Al Ain,P1 Hot dense built-up,25.0,6039.12,43.464,-4.14,39.324,24999.324
+4118,Dubai,P4 Cooler dense built-up,30.0,16321.973,38.064,-1.505,36.559,24565.524
+17910,ICAD I,P1 Hot dense built-up,15.0,8208.474,41.667,-2.983,38.684,24484.122
+3848,Al Saja'a Industrial,P2 Hot sparse / open land,25.0,7537.204,44.344,-3.234,41.111,24372.148
+19641,Al Aamerah,P1 Hot dense built-up,25.0,5200.158,43.364,-4.656,38.708,24212.506
+8126,Dubai,P2 Hot sparse / open land,30.0,7439.784,43.052,-3.252,39.801,24191.842
+8853,Dubai,P1 Hot dense built-up,30.0,7284.453,42.936,-3.17,39.766,23089.632
+4125,Dubai,P1 Hot dense built-up,15.514,7610.571,42.585,-3.018,39.568,22965.654
+4143,Al Saja'a Industrial,P2 Hot sparse / open land,25.0,7039.829,44.251,-3.26,40.992,22946.058
+4421,Dubai,P1 Hot dense built-up,25.0,8541.276,40.822,-2.685,38.137,22931.708
+3176,Dubai,P1 Hot dense built-up,23.578,8681.438,40.942,-2.59,38.352,22487.082
+3267,Dubai,P1 Hot dense built-up,25.0,8239.769,42.057,-2.709,39.348,22324.835
+7998,Dubai,P1 Hot dense built-up,25.0,5563.704,41.565,-3.919,37.646,21802.785
+8250,Dubai,P1 Hot dense built-up,30.0,6771.228,41.876,-3.185,38.691,21568.295
+19813,Al Aamerah,P1 Hot dense built-up,25.0,5431.192,43.428,-3.97,39.458,21560.534
+5480,Dubai,P1 Hot dense built-up,25.0,7342.24,42.013,-2.919,39.094,21428.828
+2478,Hamriya Free Zone,P1 Hot dense built-up,15.0,6789.452,38.783,-3.151,35.632,21393.15
+9080,Dubai,P2 Hot sparse / open land,30.0,5476.635,42.856,-3.897,38.959,21343.539
+19325,Al Ain,P1 Hot dense built-up,30.0,5673.864,41.943,-3.755,38.189,21303.997
+19485,Al Ain,P1 Hot dense built-up,20.0,6836.584,42.573,-3.085,39.489,21088.117
+3359,Dubai,P1 Hot dense built-up,25.0,9550.822,41.662,-2.203,39.46,21036.739
+8379,Dubai,P2 Hot sparse / open land,25.0,7362.911,43.2,-2.855,40.345,21020.02
+19812,Al Aamerah,P2 Hot sparse / open land,20.0,4030.112,44.305,-5.068,39.237,20424.355
+17748,ICAD I,P1 Hot dense built-up,5.0,4821.865,43.409,-4.183,39.226,20171.701
+6798,Dubai,P1 Hot dense built-up,5.0,9773.625,39.645,-2.056,37.588,20098.697
+6014,Dubai,P1 Hot dense built-up,24.676,7822.995,41.147,-2.56,38.587,20029.38
+19473,Al Aamerah,P1 Hot dense built-up,20.0,3945.091,43.91,-5.068,38.841,19995.593
+3265,Dubai,P1 Hot dense built-up,25.0,8090.644,41.068,-2.465,38.603,19943.258
+4217,Dubai,P1 Hot dense built-up,30.0,8450.183,39.351,-2.358,36.993,19922.431
+4019,Dubai,P4 Cooler dense built-up,15.0,12064.812,36.327,-1.607,34.72,19392.217
+5160,Dubai,P1 Hot dense built-up,5.0,9148.34,41.251,-2.116,39.135,19354.374
+17904,ICAD I,P1 Hot dense built-up,15.0,5381.962,40.921,-3.574,37.347,19235.8
+5052,Dubai,P1 Hot dense built-up,15.0,10194.836,41.366,-1.886,39.481,19222.406
+5267,Dubai,P1 Hot dense built-up,22.644,7662.277,41.434,-2.504,38.93,19189.885
+4320,Dubai,P1 Hot dense built-up,25.0,7644.227,41.927,-2.486,39.441,19004.02
+2395,Hamriya Free Zone,P1 Hot dense built-up,15.0,4289.886,38.885,-4.404,34.481,18891.302
+20189,Al Aamerah,P1 Hot dense built-up,25.0,4218.244,43.628,-4.474,39.154,18873.169
+4321,Dubai,P1 Hot dense built-up,25.0,7167.734,42.433,-2.631,39.802,18859.192
+3173,Dubai,P1 Hot dense built-up,25.0,8350.602,40.95,-2.255,38.695,18829.696
+4525,Dubai,P1 Hot dense built-up,5.0,13627.331,40.874,-1.381,39.492,18821.986
+19169,Al Ain,P1 Hot dense built-up,30.0,5871.876,41.566,-3.199,38.367,18786.64
+8852,Dubai,P1 Hot dense built-up,25.0,6675.96,42.891,-2.81,40.082,18757.586
+4725,Dubai,P4 Cooler dense built-up,5.0,22967.559,35.635,-0.813,34.822,18670.354
+3084,Dubai,P1 Hot dense built-up,23.567,6574.572,40.863,-2.815,38.048,18505.178
+4424,Dubai,P1 Hot dense built-up,25.0,7486.256,41.924,-2.471,39.453,18500.655
+4628,Dubai,P1 Hot dense built-up,22.905,7847.859,41.146,-2.352,38.794,18461.302
+4422,Dubai,P1 Hot dense built-up,25.0,9459.322,41.139,-1.95,39.189,18442.673
+8253,Dubai,P2 Hot sparse / open land,25.0,6618.317,43.176,-2.775,40.4,18367.701
+8378,Dubai,P1 Hot dense built-up,25.0,5680.297,43.066,-3.232,39.834,18358.526
+3085,Dubai,P1 Hot dense built-up,23.149,8109.554,40.768,-2.262,38.506,18341.359
+19991,Al Aamerah,P1 Hot dense built-up,25.0,4359.454,43.397,-4.156,39.24,18119.457
+5691,Dubai,P1 Hot dense built-up,15.0,4771.238,40.059,-3.78,36.279,18032.83
+4630,Dubai,P1 Hot dense built-up,25.0,7152.513,41.321,-2.519,38.801,18019.872
+8381,Dubai,P1 Hot dense built-up,25.0,9455.072,43.29,-1.905,41.385,18011.896
+5161,Dubai,P1 Hot dense built-up,30.0,7724.186,40.978,-2.324,38.654,17953.191
+3358,Dubai,P1 Hot dense built-up,25.0,7513.731,40.593,-2.373,38.22,17828.461
+8377,Dubai,P1 Hot dense built-up,30.0,6720.763,42.629,-2.634,39.995,17704.172
+17752,ICAD I,P1 Hot dense built-up,25.0,8152.636,40.608,-2.169,38.439,17682.132
+19824,Al Ain,P1 Hot dense built-up,20.0,5160.711,44.293,-3.416,40.876,17631.678
+6013,Dubai,P1 Hot dense built-up,25.0,7649.237,41.185,-2.287,38.898,17494.082
+5903,Dubai,P1 Hot dense built-up,24.295,7978.03,40.417,-2.183,38.234,17412.774
+4527,Dubai,P1 Hot dense built-up,20.0,7440.556,41.479,-2.337,39.142,17387.158
+3172,Dubai,P1 Hot dense built-up,24.946,9568.899,39.56,-1.813,37.748,17344.69
+4734,Dubai,P1 Hot dense built-up,20.0,7162.445,41.32,-2.413,38.907,17283.408
+19312,Al Aamerah,P2 Hot sparse / open land,30.0,3414.087,44.536,-5.007,39.529,17095.48
+20650,Al Ain,P1 Hot dense built-up,25.0,7260.356,41.286,-2.338,38.949,16971.464
+22633,Al Ruways Industrial city,P1 Hot dense built-up,10.0,4174.097,40.094,-4.048,36.046,16897.46
+17746,ICAD I,P1 Hot dense built-up,15.0,4133.8,41.79,-4.082,37.709,16873.512
+3262,Dubai,P4 Cooler dense built-up,25.0,9466.803,37.622,-1.771,35.852,16765.542
+8252,Dubai,P2 Hot sparse / open land,25.0,5706.338,43.107,-2.937,40.17,16759.543
+2651,Dubai,P1 Hot dense built-up,25.0,5386.697,43.317,-3.077,40.24,16575.011
+4841,Dubai,P1 Hot dense built-up,15.0,10129.027,41.132,-1.616,39.516,16368.233
+4224,Dubai,P1 Hot dense built-up,15.0,8057.754,42.602,-2.03,40.571,16361.65
+6569,Dubai,P1 Hot dense built-up,30.0,12787.876,38.904,-1.275,37.629,16305.924
+4627,Dubai,P1 Hot dense built-up,1.726,9968.405,41.042,-1.634,39.408,16287.838
+5904,Dubai,P1 Hot dense built-up,25.0,5380.409,40.36,-3.008,37.352,16183.208
+19170,Al Ain,P1 Hot dense built-up,20.0,6958.804,39.86,-2.32,37.54,16145.02
+3824,Dubai,P4 Cooler dense built-up,5.0,19953.221,33.04,-0.803,32.236,16029.628
+4027,Dubai,P1 Hot dense built-up,30.0,7253.086,42.067,-2.2,39.867,15957.777
+4120,Dubai,P1 Hot dense built-up,25.0,7455.056,40.78,-2.13,38.649,15881.783
+4124,Dubai,P1 Hot dense built-up,15.0,5302.823,42.897,-2.991,39.905,15862.885
+8382,Dubai,P1 Hot dense built-up,25.0,8666.758,43.375,-1.823,41.552,15802.22
+5375,Dubai,P1 Hot dense built-up,13.435,8011.312,41.818,-1.957,39.861,15674.583
+19814,Al Aamerah,P1 Hot dense built-up,30.0,4308.195,43.208,-3.634,39.575,15653.727
+2733,Dubai,P1 Hot dense built-up,25.0,5096.748,42.636,-3.057,39.578,15582.458
+8737,Dubai,P1 Hot dense built-up,25.0,5196.628,42.273,-2.988,39.284,15528.187
+3175,Dubai,P1 Hot dense built-up,15.0,10606.146,41.454,-1.462,39.992,15500.971
+8125,Dubai,P1 Hot dense built-up,25.0,4829.867,42.521,-3.209,39.312,15498.62
+8124,Dubai,P1 Hot dense built-up,30.0,7200.955,41.821,-2.148,39.672,15471.196
+4520,Dubai,P4 Cooler dense built-up,5.0,18199.393,36.403,-0.836,35.567,15218.191
+4524,Dubai,P1 Hot dense built-up,5.0,9515.162,40.741,-1.597,39.144,15198.041
+6917,Dubai,P1 Hot dense built-up,25.0,6624.161,41.165,-2.287,38.878,15152.078
+6570,Dubai,P1 Hot dense built-up,5.0,17129.574,39.653,-0.882,38.771,15111.772
+4221,Dubai,P1 Hot dense built-up,25.0,5211.979,42.716,-2.896,39.82,15093.844
+19313,Al Aamerah,P1 Hot dense built-up,30.0,3954.885,43.997,-3.763,40.234,14881.59
+19011,Al Ain,P1 Hot dense built-up,20.0,6845.487,41.552,-2.168,39.384,14843.072
+5470,Dubai,P4 Cooler dense built-up,20.0,8221.931,37.967,-1.793,36.174,14738.857
+8251,Dubai,P1 Hot dense built-up,30.0,6312.739,42.718,-2.33,40.388,14708.503
+19653,Al Ain,P1 Hot dense built-up,20.0,4650.686,41.975,-3.159,38.816,14691.413
+5590,Dubai,P1 Hot dense built-up,15.0,6922.517,42.552,-2.116,40.436,14648.981
+5804,Dubai,P1 Hot dense built-up,24.005,5443.299,43.128,-2.687,40.441,14625.907
+4737,Dubai,P1 Hot dense built-up,25.0,8099.84,41.532,-1.79,39.741,14501.731
+4225,Dubai,P1 Hot dense built-up,25.0,7973.124,41.964,-1.814,40.15,14459.208
+8509,Dubai,P1 Hot dense built-up,25.0,7212.522,43.158,-2.0,41.158,14425.797
+20629,Al Aamerah,P1 Hot dense built-up,10.0,3553.292,44.008,-4.013,39.995,14260.169
+4526,Dubai,P1 Hot dense built-up,25.0,6336.123,41.202,-2.247,38.955,14235.274
+19010,Al Ain,P2 Hot sparse / open land,20.0,2729.539,43.722,-5.199,38.523,14190.219
+19642,Al Aamerah,P2 Hot sparse / open land,30.0,2975.753,43.38,-4.745,38.636,14118.842
+5048,Dubai,P1 Hot dense built-up,5.0,7894.695,40.278,-1.788,38.49,14116.809
+4241,Al Saja'a Industrial,P2 Hot sparse / open land,25.0,3136.44,44.614,-4.496,40.119,14099.789
+17294,ICAD I,P1 Hot dense built-up,25.0,5169.066,41.807,-2.706,39.101,13988.225
+3263,Dubai,P1 Hot dense built-up,5.0,8336.413,38.738,-1.674,37.064,13953.763
+6124,Dubai,P1 Hot dense built-up,5.0,7744.102,41.603,-1.797,39.805,13918.93
+6683,Dubai,P1 Hot dense built-up,5.0,8070.991,39.259,-1.715,37.543,13844.039
+6686,Dubai,P1 Hot dense built-up,25.0,6205.69,40.753,-2.225,38.528,13807.768
+17749,ICAD I,P1 Hot dense built-up,5.0,2939.96,43.571,-4.695,38.876,13803.446
+4839,Dubai,P1 Hot dense built-up,22.668,6056.244,41.287,-2.277,39.01,13788.434
+4530,Dubai,P1 Hot dense built-up,25.0,8143.199,42.112,-1.693,40.419,13783.428
+4840,Dubai,P1 Hot dense built-up,20.0,8170.168,41.186,-1.686,39.5,13771.174
+2819,Dubai,P1 Hot dense built-up,24.147,6581.142,40.681,-2.089,38.592,13749.164
+4318,Dubai,P1 Hot dense built-up,15.0,14972.07,40.822,-0.912,39.91,13648.998
+19326,Al Ain,P1 Hot dense built-up,25.0,6640.24,40.222,-2.054,38.167,13641.707
+4629,Dubai,P1 Hot dense built-up,25.0,6989.986,41.211,-1.949,39.262,13626.219
+8623,Dubai,P1 Hot dense built-up,5.0,5359.218,42.234,-2.536,39.698,13589.559
+4949,Dubai,P1 Hot dense built-up,25.0,8824.995,41.324,-1.525,39.799,13459.375
+8510,Dubai,P1 Hot dense built-up,25.0,9445.238,43.19,-1.423,41.767,13437.69
+20654,Al Ain,P1 Hot dense built-up,20.0,5969.061,40.418,-2.244,38.174,13393.211
+20423,Al Ain,P1 Hot dense built-up,20.0,5809.425,39.872,-2.305,37.567,13390.268
+6236,Dubai,P1 Hot dense built-up,25.0,5415.096,41.984,-2.467,39.517,13358.603
+8513,Dubai,P1 Hot dense built-up,25.0,6325.166,43.378,-2.109,41.268,13342.146
+4632,Dubai,P1 Hot dense built-up,25.0,6937.8,41.672,-1.913,39.76,13271.444
+5374,Dubai,P1 Hot dense built-up,6.795,7508.562,41.95,-1.766,40.183,13260.962
+20882,Al Ain,P1 Hot dense built-up,25.0,6011.765,41.567,-2.19,39.376,13168.942
+15020,Abu Dhabi,P4 Cooler dense built-up,15.0,10633.963,33.53,-1.226,32.304,13041.468
+5050,Dubai,P1 Hot dense built-up,15.0,5456.859,41.471,-2.379,39.092,12981.903
+8380,Dubai,P2 Hot sparse / open land,25.0,3974.645,43.097,-3.264,39.832,12975.061
+4423,Dubai,P1 Hot dense built-up,25.0,6296.687,41.704,-2.056,39.647,12946.588
+5694,Dubai,P1 Hot dense built-up,5.0,6266.855,43.188,-2.056,41.132,12883.918
+3264,Dubai,P1 Hot dense built-up,25.0,9895.263,39.809,-1.293,38.516,12795.326
+17598,ICAD I,P1 Hot dense built-up,25.0,5109.768,40.453,-2.483,37.969,12688.485
+22634,Al Ruways Industrial city,P1 Hot dense built-up,6.376,5934.585,39.397,-2.138,37.259,12687.477
+19487,Al Ain,P1 Hot dense built-up,30.0,4114.494,40.535,-3.065,37.47,12609.979
+5159,Dubai,P1 Hot dense built-up,25.0,5456.665,41.544,-2.298,39.246,12537.056
+2731,Dubai,P1 Hot dense built-up,25.0,5029.531,39.965,-2.471,37.494,12429.952
+20860,Al Aamerah,P2 Hot sparse / open land,15.0,2458.524,44.745,-5.042,39.704,12394.636
+20002,Al Ain,P1 Hot dense built-up,30.0,3966.189,43.199,-3.122,40.077,12383.624
+6012,Dubai,P1 Hot dense built-up,25.0,6852.708,40.756,-1.804,38.951,12362.891
+2994,Dubai,P1 Hot dense built-up,25.0,6269.589,40.644,-1.964,38.68,12315.728
+19324,Al Ain,P1 Hot dense built-up,20.0,3096.917,43.55,-3.96,39.59,12264.544
+5158,Dubai,P1 Hot dense built-up,24.908,5892.211,41.316,-2.063,39.252,12157.853
+3356,Dubai,P4 Cooler dense built-up,25.0,7296.76,38.296,-1.65,36.646,12040.124
+8966,Dubai,P1 Hot dense built-up,25.0,4302.394,43.072,-2.798,40.274,12038.928
+4319,Dubai,P1 Hot dense built-up,14.08,7551.866,41.369,-1.588,39.781,11990.059
+6562,Fujairah,P1 Hot dense built-up,15.0,4058.877,40.164,-2.951,37.214,11977.089
+4738,Dubai,P1 Hot dense built-up,20.0,7943.489,41.604,-1.501,40.104,11922.085
+5053,Dubai,P1 Hot dense built-up,21.654,10828.587,41.112,-1.096,40.016,11873.173
+4425,Dubai,P1 Hot dense built-up,25.0,5255.399,41.975,-2.254,39.72,11848.23
+20887,Al Ain,P1 Hot dense built-up,10.0,4000.415,43.175,-2.949,40.226,11797.542
+8127,Dubai,P2 Hot sparse / open land,15.0,4873.392,43.151,-2.416,40.735,11771.966
+8503,Dubai,P1 Hot dense built-up,5.0,4541.815,41.766,-2.585,39.181,11742.258
+5918,Dubai,P1 Hot dense built-up,25.0,5119.947,42.205,-2.283,39.921,11690.893
+8626,Dubai,P2 Hot sparse / open land,25.0,3762.809,42.795,-3.105,39.691,11682.69
+19654,Al Ain,P1 Hot dense built-up,20.0,4975.676,40.757,-2.346,38.412,11670.629
+3561,Al Saja'a Industrial,P1 Hot dense built-up,25.0,3114.771,44.106,-3.726,40.38,11605.447
+20886,Al Ain,P1 Hot dense built-up,20.0,4217.093,42.893,-2.746,40.147,11579.302
+3177,Dubai,P1 Hot dense built-up,25.0,6967.002,41.264,-1.658,39.606,11548.591
+17905,ICAD I,P1 Hot dense built-up,5.0,3560.517,42.214,-3.236,38.979,11520.502
+2995,Dubai,P1 Hot dense built-up,21.017,6569.959,40.847,-1.749,39.098,11491.547
+3444,Dubai,P4 Cooler dense built-up,15.0,13812.499,32.841,-0.831,32.009,11483.149
+3927,Dubai,P1 Hot dense built-up,25.0,5577.706,41.374,-2.057,39.317,11471.936
+4633,Dubai,P1 Hot dense built-up,25.0,6764.609,41.945,-1.686,40.259,11408.134
+2479,Hamriya Free Zone,P2 Hot sparse / open land,30.0,5406.69,40.519,-2.101,38.418,11359.026
+17287,ICAD I,P1 Hot dense built-up,5.0,3306.317,39.868,-3.434,36.434,11354.63
+4739,Dubai,P1 Hot dense built-up,23.501,9373.064,41.514,-1.201,40.314,11254.906
+6916,Dubai,P1 Hot dense built-up,25.0,5279.644,40.923,-2.126,38.797,11226.881
+4736,Dubai,P1 Hot dense built-up,15.0,5213.379,41.323,-2.152,39.17,11221.275
+4842,Dubai,P1 Hot dense built-up,5.0,12128.806,41.155,-0.925,40.23,11215.248
+8376,Dubai,P1 Hot dense built-up,15.0,5074.802,41.655,-2.207,39.449,11197.974
+19175,Al-Buraimi,P1 Hot dense built-up,14.179,6245.697,40.933,-1.786,39.148,11152.59
+4844,Dubai,P1 Hot dense built-up,25.0,8294.926,41.229,-1.344,39.885,11147.102
+3360,Dubai,P1 Hot dense built-up,25.0,6715.752,41.938,-1.658,40.279,11137.187
+8386,Dubai,P1 Hot dense built-up,20.0,7457.528,43.03,-1.493,41.537,11135.506
+8506,Dubai,P1 Hot dense built-up,25.0,3988.319,43.041,-2.789,40.252,11122.129
+8247,Dubai,P4 Cooler dense built-up,10.0,8302.7,34.664,-1.335,33.328,11087.244
+4729,Dubai,P4 Cooler dense built-up,5.0,10548.438,37.444,-1.044,36.4,11007.167
+5802,Dubai,P1 Hot dense built-up,20.0,5683.09,42.626,-1.935,40.691,10997.754
+5482,Dubai,P1 Hot dense built-up,25.0,3756.148,42.469,-2.914,39.555,10945.543
+17137,ICAD I,P1 Hot dense built-up,5.0,3067.964,39.87,-3.562,36.308,10929.31
+5373,Dubai,P1 Hot dense built-up,25.0,4659.4,41.756,-2.342,39.414,10912.459
+6125,Dubai,P1 Hot dense built-up,25.0,4575.908,41.584,-2.383,39.201,10903.642
+20628,Al Aamerah,P2 Hot sparse / open land,25.0,2157.549,44.271,-5.045,39.226,10885.149
+8383,Dubai,P1 Hot dense built-up,25.0,5502.73,43.078,-1.972,41.106,10850.257
+22365,Al Ruways Industrial city,P4 Cooler dense built-up,5.0,5633.769,37.879,-1.917,35.962,10800.47
+8254,Dubai,P2 Hot sparse / open land,25.0,3494.438,42.937,-3.086,39.85,10784.622
+8512,Dubai,P1 Hot dense built-up,25.0,5451.917,43.444,-1.976,41.468,10772.152
+4418,Dubai,P4 Cooler dense built-up,5.0,11341.092,37.778,-0.95,36.828,10771.733
+20647,Al Ain,P1 Hot dense built-up,20.0,4726.905,41.551,-2.277,39.275,10762.248
+19990,Al Aamerah,P1 Hot dense built-up,15.0,4264.409,43.894,-2.518,41.376,10737.939
+17753,ICAD I,P1 Hot dense built-up,25.0,4076.044,41.642,-2.613,39.029,10651.922
+6235,Dubai,P1 Hot dense built-up,6.714,5077.934,41.973,-2.08,39.892,10564.597
+20424,Al Ain,P1 Hot dense built-up,20.0,6246.215,39.669,-1.682,37.986,10507.514
+4528,Dubai,P1 Hot dense built-up,25.0,6726.587,41.601,-1.555,40.046,10457.835
+17594,ICAD I,P1 Hot dense built-up,5.0,3148.359,42.441,-3.319,39.121,10450.805
+3547,Dubai,P1 Hot dense built-up,30.0,5391.796,40.866,-1.916,38.95,10331.044
+2906,Dubai,P1 Hot dense built-up,25.0,4885.682,40.065,-2.113,37.952,10325.031
+5054,Dubai,P2 Hot sparse / open land,20.0,4661.616,41.285,-2.193,39.092,10223.305
+5587,Dubai,P2 Hot sparse / open land,25.0,2745.844,42.583,-3.721,38.863,10216.094
+3921,Dubai,P4 Cooler dense built-up,13.096,5390.783,33.843,-1.892,31.951,10200.814
+17903,ICAD I,P2 Hot sparse / open land,5.0,4210.511,37.792,-2.422,35.37,10196.766
+19828,Al Ain,P1 Hot dense built-up,30.0,4400.964,39.381,-2.309,37.072,10163.234
+20402,Al Aamerah,P2 Hot sparse / open land,25.0,1970.702,44.096,-5.133,38.962,10116.072
+4030,Dubai,P1 Hot dense built-up,30.0,3454.652,42.543,-2.915,39.628,10070.002
+8624,Dubai,P1 Hot dense built-up,15.0,3866.785,42.729,-2.594,40.135,10029.651
+17747,ICAD I,P1 Hot dense built-up,15.0,2638.946,43.353,-3.799,39.554,10024.365
+17597,ICAD I,P1 Hot dense built-up,25.0,4722.43,40.702,-2.119,38.583,10008.011
+321,Ras Al Khaimah,P4 Cooler dense built-up,5.0,4351.509,35.859,-2.291,33.567,9970.44
+5481,Dubai,P2 Hot sparse / open land,15.0,3934.617,42.338,-2.53,39.808,9955.768
+4121,Dubai,P1 Hot dense built-up,5.0,3004.01,41.816,-3.29,38.526,9883.874
+19656,Al Ain,P1 Hot dense built-up,20.0,5151.748,39.801,-1.907,37.894,9822.895
+20653,Al Ain,P1 Hot dense built-up,20.0,5327.846,40.24,-1.843,38.397,9820.419
+19827,Al Ain,P1 Hot dense built-up,10.0,4598.15,40.171,-2.13,38.042,9791.765
+17907,ICAD I,P1 Hot dense built-up,5.0,2340.064,43.097,-4.153,38.944,9719.164
+3268,Dubai,P1 Hot dense built-up,25.0,5310.494,41.834,-1.829,40.005,9712.559
+5484,Dubai,P1 Hot dense built-up,20.0,5630.613,42.084,-1.725,40.359,9711.409
+19488,Al Ain,P1 Hot dense built-up,15.0,4587.212,39.676,-2.116,37.56,9705.362
+17751,ICAD I,P1 Hot dense built-up,25.0,4125.522,41.032,-2.349,38.683,9689.97
+3729,Dubai,P4 Cooler dense built-up,5.0,31664.69,35.937,-0.306,35.632,9684.158
+17289,ICAD I,P1 Hot dense built-up,5.0,3355.552,40.495,-2.882,37.613,9671.163
+8736,Dubai,P1 Hot dense built-up,5.0,4477.388,41.446,-2.16,39.287,9670.814
+4733,Dubai,P1 Hot dense built-up,12.774,5542.483,41.619,-1.743,39.876,9662.32
+19833,Al Ain,P1 Hot dense built-up,10.0,7166.258,39.25,-1.347,37.903,9652.207
+8255,Dubai,P1 Hot dense built-up,25.0,6703.961,42.835,-1.438,41.398,9638.153
+20648,Al Ain,P1 Hot dense built-up,15.0,7401.87,41.115,-1.299,39.815,9618.318
+17439,ICAD I,P1 Hot dense built-up,5.0,3329.283,41.514,-2.886,38.628,9608.846
+5806,Dubai,P1 Hot dense built-up,25.0,3014.022,43.042,-3.185,39.856,9600.869
+4228,Dubai,P1 Hot dense built-up,15.0,5714.498,41.324,-1.679,39.645,9595.307
+19655,Al Ain,P1 Hot dense built-up,30.0,4507.318,40.169,-2.124,38.045,9574.075
+5051,Dubai,P1 Hot dense built-up,25.0,4752.746,41.801,-2.008,39.793,9541.745
+4950,Dubai,P1 Hot dense built-up,25.0,6424.386,41.21,-1.485,39.724,9540.529
+20859,Al Aamerah,P2 Hot sparse / open land,15.0,2282.34,44.903,-4.174,40.73,9525.268
+6800,Dubai,P1 Hot dense built-up,3.307,11234.062,40.436,-0.847,39.589,9514.673
+4843,Dubai,P1 Hot dense built-up,21.211,11517.409,41.197,-0.825,40.372,9505.529
+22108,Al Ruways Industrial city,P4 Cooler dense built-up,5.0,4230.715,35.491,-2.237,33.254,9464.954
+19652,Al Ain,P2 Hot sparse / open land,25.0,3176.176,43.41,-2.98,40.43,9464.847
+5483,Dubai,P1 Hot dense built-up,15.0,5055.464,42.301,-1.864,40.438,9421.096
+17293,ICAD I,P1 Hot dense built-up,25.0,3675.739,41.219,-2.558,38.661,9400.783
+17437,ICAD I,P4 Cooler dense built-up,5.0,2723.439,38.073,-3.43,34.643,9341.57
+4026,Dubai,P1 Hot dense built-up,14.264,3567.794,42.36,-2.602,39.759,9281.75
+5264,Dubai,P1 Hot dense built-up,25.0,6796.266,40.948,-1.365,39.582,9279.698
+2909,Dubai,P1 Hot dense built-up,22.094,5502.829,41.858,-1.685,40.173,9269.793
+3654,Al Saja'a Industrial,P1 Hot dense built-up,25.0,2601.705,44.045,-3.556,40.489,9251.277
+5047,Dubai,P1 Hot dense built-up,5.0,8718.815,39.048,-1.06,37.987,9246.576
+20880,Al Ain,P1 Hot dense built-up,20.0,6481.436,41.493,-1.419,40.074,9196.266
+21574,Al Ain,P1 Hot dense built-up,30.0,5081.296,41.607,-1.81,39.797,9195.914
+670,Ras Al Khaimah,P1 Hot dense built-up,15.0,4158.87,41.904,-2.206,39.698,9174.984
+4538,Dubai,P2 Hot sparse / open land,30.0,3158.638,42.282,-2.899,39.382,9157.633
+21805,Al Ain,P1 Hot dense built-up,30.0,5134.205,42.45,-1.782,40.668,9146.881
+21340,Al Ain,P1 Hot dense built-up,30.0,4013.986,41.155,-2.269,38.886,9106.886
+4948,Dubai,P1 Hot dense built-up,25.0,6179.712,41.371,-1.473,39.899,9100.314
+2652,Dubai,P2 Hot sparse / open land,30.0,3316.81,43.451,-2.743,40.708,9097.454
+7999,Dubai,P2 Hot sparse / open land,5.0,3134.345,42.303,-2.878,39.425,9021.132
+21112,Al Ain,P1 Hot dense built-up,15.0,6480.056,42.076,-1.391,40.685,9015.434
+3083,Dubai,P1 Hot dense built-up,25.0,4811.794,40.868,-1.868,39.0,8990.107
+5372,Dubai,P1 Hot dense built-up,20.0,6789.647,41.538,-1.32,40.218,8961.381
+4634,Dubai,P1 Hot dense built-up,25.0,5982.614,41.916,-1.493,40.423,8930.036
+4420,Dubai,P1 Hot dense built-up,15.0,6408.806,40.204,-1.389,38.815,8900.022
+6799,Dubai,P1 Hot dense built-up,5.0,10620.244,40.084,-0.837,39.248,8886.152
+7752,Dubai,P1 Hot dense built-up,5.0,5042.789,41.405,-1.744,39.662,8793.409
+2907,Dubai,P1 Hot dense built-up,25.0,4484.171,40.722,-1.955,38.767,8767.945
+4845,Dubai,P1 Hot dense built-up,25.0,6988.056,41.201,-1.254,39.947,8760.93
+4034,Dubai,P1 Hot dense built-up,17.544,5494.881,41.618,-1.594,40.024,8759.7
+17911,ICAD I,P1 Hot dense built-up,25.0,3472.478,42.176,-2.52,39.657,8749.235
+3454,Dubai,P1 Hot dense built-up,25.0,5473.761,41.632,-1.598,40.034,8748.47
+19013,Al Ain,P1 Hot dense built-up,27.281,5192.894,38.82,-1.684,37.136,8742.782
+3632,Dubai,P4 Cooler dense built-up,20.0,30119.055,35.241,-0.29,34.951,8727.27
+4941,Dubai,P4 Cooler dense built-up,5.0,8419.6,37.519,-1.036,36.483,8720.024
+2732,Dubai,P1 Hot dense built-up,25.0,4545.602,41.674,-1.915,39.759,8706.031
+17912,ICAD I,P1 Hot dense built-up,25.0,3102.718,42.482,-2.805,39.676,8703.707
+17750,ICAD I,P1 Hot dense built-up,5.0,3245.441,42.617,-2.678,39.939,8692.947
+17445,ICAD I,P1 Hot dense built-up,25.0,3446.788,41.628,-2.518,39.11,8680.24
+4835,Dubai,P4 Cooler dense built-up,5.0,10935.501,37.635,-0.793,36.842,8675.683
+5803,Dubai,P1 Hot dense built-up,25.0,4136.881,42.93,-2.095,40.834,8667.91
+4536,Dubai,P1 Hot dense built-up,20.0,6700.362,42.306,-1.292,41.014,8657.018
+4622,Dubai,P4 Cooler dense built-up,5.0,10998.348,35.122,-0.786,34.336,8644.055
+3545,Dubai,P1 Hot dense built-up,5.0,11881.396,39.376,-0.72,38.656,8549.532
+4025,Dubai,P1 Hot dense built-up,5.0,5105.562,42.548,-1.656,40.892,8456.339
+17908,ICAD I,P1 Hot dense built-up,5.0,2320.31,42.939,-3.642,39.297,8451.055
+19657,Al Ain,P1 Hot dense built-up,30.0,3099.082,39.406,-2.709,36.698,8394.344
+3453,Dubai,P2 Hot sparse / open land,25.0,3475.26,40.846,-2.414,38.432,8389.981
+21117,Al Ain,P1 Hot dense built-up,25.0,4864.739,42.173,-1.718,40.456,8355.241
+4123,Dubai,P1 Hot dense built-up,5.192,6380.22,42.846,-1.309,41.537,8350.929
+9079,Dubai,P2 Hot sparse / open land,15.0,3000.574,42.288,-2.782,39.506,8347.629
+20001,Al Ain,P2 Hot sparse / open land,20.0,2794.39,44.352,-2.986,41.367,8342.747
+669,Ras Al Khaimah,P1 Hot dense built-up,12.623,4577.085,41.972,-1.815,40.157,8306.466
+21344,Al Ain,P1 Hot dense built-up,25.0,4117.572,41.419,-2.016,39.403,8300.654
+17142,ICAD I,P1 Hot dense built-up,25.0,4123.829,41.272,-2.01,39.262,8288.992
+4325,Dubai,P1 Hot dense built-up,15.0,7027.122,42.284,-1.176,41.107,8265.345
+2649,Dubai,P2 Hot sparse / open land,25.0,3042.602,42.466,-2.713,39.753,8255.823
+4631,Dubai,P1 Hot dense built-up,20.0,3887.575,41.439,-2.114,39.325,8219.452
+4023,Dubai,P1 Hot dense built-up,2.706,3643.734,41.745,-2.239,39.506,8159.597
+17136,ICAD I,P1 Hot dense built-up,5.0,2502.696,39.003,-3.252,35.751,8138.95
+19012,Al Ain,P1 Hot dense built-up,30.0,4659.783,39.494,-1.743,37.751,8121.462
+20004,Al Ain,P2 Hot sparse / open land,30.0,2631.563,41.468,-3.077,38.391,8096.904
+17906,ICAD I,P1 Hot dense built-up,10.0,1985.054,42.817,-4.078,38.74,8094.596
+21576,Al Ain,P1 Hot dense built-up,24.758,6265.52,41.514,-1.283,40.231,8039.425
+19661,Al-Buraimi,P1 Hot dense built-up,8.75,5495.506,40.048,-1.463,38.586,8038.048
+3832,Dubai,P1 Hot dense built-up,20.0,4954.003,39.66,-1.618,38.042,8015.073
+5266,Dubai,P1 Hot dense built-up,18.829,4142.906,41.511,-1.932,39.579,8003.637
+20005,Al Ain,P1 Hot dense built-up,20.0,5537.184,40.281,-1.438,38.843,7961.345
+20421,Al Ain,P1 Hot dense built-up,30.0,3353.73,39.916,-2.368,37.548,7941.267
+19486,Al Ain,P1 Hot dense built-up,20.0,3892.768,41.398,-2.034,39.364,7916.696
+6801,Dubai,P2 Hot sparse / open land,15.0,3508.44,40.825,-2.249,38.576,7890.471
+22046,Al Ain,P2 Hot sparse / open land,30.0,2732.535,43.497,-2.882,40.615,7875.948
+592,Ras Al Khaimah,P1 Hot dense built-up,20.0,3905.838,41.202,-1.985,39.217,7752.486
+7504,Dubai,P1 Hot dense built-up,15.0,7399.215,39.311,-1.044,38.267,7726.088
+8632,Dubai,P1 Hot dense built-up,25.0,5131.981,43.204,-1.494,41.71,7665.341
+19992,Al Aamerah,P1 Hot dense built-up,10.0,2016.341,43.472,-3.798,39.675,7657.698
+4735,Dubai,P1 Hot dense built-up,20.0,3659.428,41.184,-2.088,39.096,7640.21
+8000,Dubai,P2 Hot sparse / open land,10.0,3050.134,42.808,-2.498,40.31,7619.015
+17290,ICAD I,P1 Hot dense built-up,5.0,3252.071,41.109,-2.343,38.766,7618.678
+6457,Dubai,P1 Hot dense built-up,5.0,6391.669,39.71,-1.189,38.52,7602.518
+8631,Dubai,P1 Hot dense built-up,25.0,4967.456,42.865,-1.529,41.336,7593.425
+6918,Dubai,P1 Hot dense built-up,25.0,3937.536,41.145,-1.922,39.223,7567.958
+2736,Dubai,P2 Hot sparse / open land,30.0,2117.711,43.494,-3.568,39.925,7556.808
+3638,Dubai,P1 Hot dense built-up,30.0,6178.191,38.619,-1.221,37.398,7541.942
+22048,Al Ain,P1 Hot dense built-up,20.0,6318.938,41.452,-1.186,40.265,7497.417
+17438,ICAD I,P1 Hot dense built-up,5.0,2203.186,40.693,-3.392,37.301,7472.5
+17754,ICAD I,P1 Hot dense built-up,25.0,3679.647,42.231,-2.029,40.202,7465.888
+8120,Dubai,P4 Cooler dense built-up,10.0,6548.51,34.031,-1.137,32.894,7447.272
+3947,Al Saja'a Industrial,P2 Hot sparse / open land,15.0,3598.358,44.415,-2.065,42.35,7430.478
+20879,Al Ain,P1 Hot dense built-up,20.0,5702.029,42.019,-1.302,40.718,7421.834
+5697,Dubai,P1 Hot dense built-up,25.0,2669.352,43.088,-2.78,40.307,7421.399
+21113,Al Ain,P1 Hot dense built-up,20.0,5534.015,41.557,-1.341,40.216,7421.397
+17440,ICAD I,P1 Hot dense built-up,5.0,2691.86,41.362,-2.746,38.616,7392.744
+22302,Al Ain,P1 Hot dense built-up,20.0,6314.205,41.666,-1.168,40.498,7375.78
+450,Ras Al Khaimah,P1 Hot dense built-up,25.0,3954.578,40.449,-1.863,38.586,7368.532
+21573,Al Ain,P1 Hot dense built-up,25.0,6039.878,41.255,-1.22,40.036,7366.481
+6684,Dubai,P1 Hot dense built-up,15.966,6500.049,39.713,-1.13,38.583,7342.173
+3640,Dubai,P1 Hot dense built-up,22.346,6937.684,41.069,-1.058,40.011,7340.572
+5162,Dubai,P2 Hot sparse / open land,30.0,4233.216,41.238,-1.733,39.506,7335.926
+3451,Dubai,P1 Hot dense built-up,21.516,9953.511,39.099,-0.73,38.37,7260.792
+8374,Dubai,P4 Cooler dense built-up,10.0,3074.56,37.123,-2.356,34.767,7241.993
+3928,Dubai,P1 Hot dense built-up,5.0,10552.387,41.302,-0.685,40.616,7228.197
+4419,Dubai,P1 Hot dense built-up,6.382,12590.28,39.29,-0.573,38.718,7211.104
+3728,Dubai,P4 Cooler dense built-up,15.0,19160.971,34.24,-0.376,33.864,7203.296
+5038,Dubai,P4 Cooler dense built-up,5.0,10806.735,34.78,-0.662,34.118,7152.12
+4315,Dubai,P4 Cooler dense built-up,6.015,9054.177,37.096,-0.785,36.311,7110.903
+497,Ras Al Khaimah,P2 Hot sparse / open land,25.0,2514.287,40.872,-2.827,38.044,7107.773
+18847,Al Ain,P1 Hot dense built-up,28.878,3342.247,40.604,-2.118,38.486,7078.166
+4021,Dubai,P1 Hot dense built-up,5.0,4168.111,38.973,-1.695,37.278,7066.321
+5157,Dubai,P1 Hot dense built-up,5.0,7104.832,40.868,-0.992,39.877,7044.895
+22301,Al Ain,P1 Hot dense built-up,19.241,5071.913,42.3,-1.384,40.916,7016.853
+4222,Dubai,P1 Hot dense built-up,5.0,4976.002,42.858,-1.404,41.454,6985.502
+7262,Dubai,P4 Cooler dense built-up,10.0,3554.578,33.787,-1.963,31.825,6976.207
+20422,Al Ain,P1 Hot dense built-up,30.0,5062.548,39.776,-1.372,38.404,6947.54
+4024,Dubai,P1 Hot dense built-up,5.0,5062.988,42.223,-1.372,40.852,6944.059
+22837,Al Ain,P1 Hot dense built-up,25.0,6016.446,42.194,-1.151,41.043,6927.279
+4317,Dubai,P1 Hot dense built-up,15.0,6435.481,40.016,-1.075,38.942,6916.327
+19825,Al Ain,P2 Hot sparse / open land,25.0,2287.973,42.894,-3.006,39.888,6877.387
+20645,Al Ain,P1 Hot dense built-up,30.0,3067.56,41.576,-2.242,39.334,6876.85
+4741,Dubai,P1 Hot dense built-up,25.0,5678.08,41.479,-1.211,40.268,6876.372
+5696,Dubai,P1 Hot dense built-up,15.0,2777.177,43.049,-2.465,40.584,6845.983
+8965,Dubai,P2 Hot sparse / open land,5.0,3243.498,42.78,-2.106,40.674,6829.448
+17591,ICAD I,P1 Hot dense built-up,5.0,3232.839,38.397,-2.108,36.288,6816.432
+4743,Dubai,P1 Hot dense built-up,25.0,5333.912,42.082,-1.276,40.806,6804.556
+7503,Dubai,P4 Cooler dense built-up,15.0,7123.905,38.196,-0.952,37.244,6782.55
+591,Ras Al Khaimah,P1 Hot dense built-up,30.0,4016.841,40.841,-1.685,39.156,6767.705
+15417,Abu Dhabi,P4 Cooler dense built-up,5.0,8617.188,35.524,-0.785,34.739,6764.651
+5701,Dubai,P1 Hot dense built-up,5.0,6011.859,42.332,-1.123,41.209,6751.855
+17745,ICAD I,P2 Hot sparse / open land,5.0,2962.195,38.539,-2.277,36.262,6743.782
+22049,Al Ain,P1 Hot dense built-up,25.0,6211.893,41.491,-1.084,40.407,6732.632
+19327,Al Ain,P1 Hot dense built-up,27.03,5043.094,39.016,-1.332,37.684,6718.054
+21572,Al Ain,P1 Hot dense built-up,30.0,3794.487,41.109,-1.768,39.341,6709.754
+20869,Al Ain,P1 Hot dense built-up,30.0,4534.461,41.201,-1.477,39.724,6699.0
+3086,Dubai,P1 Hot dense built-up,25.0,3744.113,41.128,-1.788,39.34,6694.587
+6568,Dubai,P4 Cooler dense built-up,5.0,6710.83,37.217,-0.995,36.222,6680.233
+4332,Dubai,P1 Hot dense built-up,15.0,9731.263,41.875,-0.685,41.19,6663.011
+20013,Al Ain,P1 Hot dense built-up,15.0,6586.824,38.729,-1.01,37.718,6655.975
+6802,Dubai,P1 Hot dense built-up,25.0,4172.805,41.244,-1.594,39.65,6652.781
+3944,Al Saja'a Industrial,P2 Hot sparse / open land,15.0,3023.172,44.588,-2.196,42.391,6640.319
+15416,Abu Dhabi,P4 Cooler dense built-up,5.0,17430.592,36.828,-0.38,36.448,6625.905
+18676,Al Ain,P1 Hot dense built-up,30.0,3112.704,41.206,-2.128,39.078,6624.984
+3925,Dubai,P1 Hot dense built-up,5.0,2967.2,40.702,-2.227,38.474,6608.478
+19826,Al Ain,P2 Hot sparse / open land,25.0,3212.408,41.596,-2.057,39.539,6608.466
+17288,ICAD I,P1 Hot dense built-up,6.285,2937.645,40.59,-2.245,38.345,6595.007
+4126,Dubai,P1 Hot dense built-up,25.0,3078.229,42.181,-2.142,40.04,6592.139
+3445,Dubai,P4 Cooler dense built-up,5.0,29791.887,34.015,-0.22,33.795,6565.436
+14766,Abu Dhabi,P4 Cooler dense built-up,15.0,4098.147,34.206,-1.602,32.604,6564.821
+19472,Al Aamerah,P2 Hot sparse / open land,30.0,1520.286,44.677,-4.292,40.385,6524.527
+22367,Al Ruways Industrial city,P4 Cooler dense built-up,5.0,2803.504,36.757,-2.324,34.434,6514.028
+17592,ICAD I,P1 Hot dense built-up,5.0,2318.187,41.185,-2.795,38.389,6480.304
+3735,Dubai,P1 Hot dense built-up,15.0,6311.741,39.102,-1.026,38.076,6477.662
+15816,Al Falah,P1 Hot dense built-up,25.0,5295.867,41.291,-1.223,40.068,6477.241
+3639,Dubai,P1 Hot dense built-up,20.0,12858.095,39.79,-0.502,39.288,6457.976
+4020,Dubai,P4 Cooler dense built-up,20.0,16436.99,37.245,-0.392,36.853,6450.404
+20636,Al Ain,P2 Hot sparse / open land,30.0,2628.811,43.49,-2.453,41.037,6447.527
+4031,Dubai,P1 Hot dense built-up,30.0,3417.433,42.069,-1.887,40.182,6447.246
+2648,Dubai,P1 Hot dense built-up,5.0,3484.085,41.279,-1.841,39.438,6414.252
+369,Ras Al Khaimah,P4 Cooler dense built-up,7.008,4157.541,34.794,-1.537,33.256,6390.921
+19174,Al Ain,P1 Hot dense built-up,20.0,4567.261,39.904,-1.396,38.508,6375.888
+8249,Dubai,P1 Hot dense built-up,5.0,3005.788,39.868,-2.118,37.75,6367.268
+19658,Al Ain,P1 Hot dense built-up,15.0,3889.352,39.534,-1.637,37.898,6365.781
+4230,Dubai,P1 Hot dense built-up,15.0,6000.27,41.683,-1.056,40.628,6334.544
+19016,Al Ain,P1 Hot dense built-up,20.0,4140.869,41.478,-1.525,39.953,6313.708
+4742,Dubai,P1 Hot dense built-up,25.0,5183.142,41.773,-1.217,40.556,6308.996
+2908,Dubai,P1 Hot dense built-up,5.0,4473.778,41.267,-1.405,39.862,6286.44
+3733,Dubai,P4 Cooler dense built-up,15.0,8652.115,38.076,-0.725,37.35,6275.599
+17599,ICAD I,P1 Hot dense built-up,25.0,3074.566,41.544,-2.041,39.503,6274.566
+8508,Dubai,P1 Hot dense built-up,25.0,4800.463,43.008,-1.304,41.704,6260.311
+5376,Dubai,P1 Hot dense built-up,8.586,9653.022,41.711,-0.647,41.064,6244.674
+5593,Dubai,P1 Hot dense built-up,10.581,5649.515,42.29,-1.1,41.19,6216.239
+22368,Al Ruways Industrial city,P4 Cooler dense built-up,10.0,3220.375,36.33,-1.929,34.402,6211.392
+4226,Dubai,P2 Hot sparse / open land,30.0,2108.84,41.714,-2.939,38.774,6198.481
+4435,Dubai,P1 Hot dense built-up,12.981,7078.53,41.879,-0.874,41.005,6184.6
+20411,Al Ain,P3 Cooler green,20.0,3409.484,42.964,-1.811,41.152,6175.239
+20414,Al Ain,P1 Hot dense built-up,19.518,3954.129,40.686,-1.556,39.131,6150.689
+21577,Al Ain,P1 Hot dense built-up,30.0,3477.519,41.245,-1.767,39.478,6144.732
+4231,Dubai,P1 Hot dense built-up,5.0,9006.866,41.805,-0.681,41.124,6135.834
+3080,Dubai,P4 Cooler dense built-up,6.799,3730.104,36.59,-1.642,34.947,6126.575
+5377,Dubai,P1 Hot dense built-up,30.0,2669.604,41.871,-2.293,39.579,6120.514
+4229,Dubai,P1 Hot dense built-up,20.0,4922.9,41.406,-1.243,40.162,6120.393
+5486,Dubai,P1 Hot dense built-up,25.0,4762.237,42.306,-1.28,41.026,6095.14
+8130,Dubai,P1 Hot dense built-up,27.646,3377.07,41.539,-1.797,39.742,6067.766
+8256,Dubai,P1 Hot dense built-up,19.512,3189.589,42.387,-1.9,40.487,6061.213
+17593,ICAD I,P1 Hot dense built-up,5.0,2528.509,42.451,-2.391,40.06,6046.343
+15669,Abu Dhabi,P4 Cooler dense built-up,15.0,7987.332,37.507,-0.752,36.754,6009.842
+616,Ras Al Khaimah,P1 Hot dense built-up,15.0,5678.002,41.05,-1.058,39.992,6005.847
+671,Ras Al Khaimah,P1 Hot dense built-up,30.0,1969.944,42.268,-3.042,39.226,5992.664
+21811,Al Ain,P1 Hot dense built-up,22.981,6575.887,41.328,-0.907,40.421,5962.904
+5905,Dubai,P1 Hot dense built-up,5.0,3445.366,40.422,-1.729,38.694,5956.83
+3923,Dubai,P4 Cooler dense built-up,8.408,3104.938,36.545,-1.91,34.635,5930.904
+20655,Al Ain,P2 Hot sparse / open land,30.0,2399.253,41.158,-2.469,38.689,5922.718
+23111,Al Ain,P1 Hot dense built-up,25.0,4700.051,42.334,-1.259,41.075,5918.745
+8511,Dubai,P2 Hot sparse / open land,25.0,2900.93,43.21,-2.038,41.172,5911.4
+3734,Dubai,P4 Cooler dense built-up,20.0,9258.692,38.019,-0.636,37.383,5893.318
+4624,Dubai,P4 Cooler dense built-up,5.0,8626.252,37.038,-0.682,36.356,5887.621
+8129,Dubai,P1 Hot dense built-up,15.0,4906.384,42.231,-1.2,41.032,5885.204
+7746,Dubai,P4 Cooler dense built-up,5.0,3710.095,36.002,-1.586,34.416,5882.225
+4635,Dubai,P1 Hot dense built-up,20.0,5009.139,41.713,-1.174,40.539,5879.904
+17595,ICAD I,P1 Hot dense built-up,5.0,1661.046,42.654,-3.534,39.12,5870.011
+4636,Dubai,P1 Hot dense built-up,25.0,5888.829,41.561,-0.994,40.567,5853.364
+3929,Dubai,P2 Hot sparse / open land,15.0,2581.115,41.101,-2.243,38.858,5789.243
+2818,Dubai,P1 Hot dense built-up,20.0,6939.184,39.416,-0.834,38.583,5784.655
+4637,Dubai,P2 Hot sparse / open land,25.0,4223.142,41.674,-1.363,40.311,5756.152
+18068,ICAD I,P1 Hot dense built-up,25.0,3188.148,42.491,-1.805,40.687,5753.42
+17600,ICAD I,P1 Hot dense built-up,25.0,3190.696,42.242,-1.802,40.44,5751.024
+5584,Dubai,P2 Hot sparse / open land,15.0,2379.64,38.821,-2.415,36.406,5746.863
+22903,Al Ruways Industrial city,P1 Hot dense built-up,5.0,3641.431,40.641,-1.578,39.063,5744.527
+20419,Al Ain,P1 Hot dense built-up,25.0,3798.333,39.45,-1.512,37.938,5741.317
+4533,Dubai,P1 Hot dense built-up,25.0,4834.658,40.957,-1.184,39.773,5725.286
+20007,Al Ain,P4 Cooler dense built-up,25.0,4568.498,38.638,-1.251,37.387,5716.15
+20641,Al Ain,P1 Hot dense built-up,30.0,2674.656,41.882,-2.136,39.746,5713.076
+472,Ras Al Khaimah,P2 Hot sparse / open land,30.0,2673.074,40.429,-2.137,38.293,5711.826
+4316,Dubai,P1 Hot dense built-up,20.0,9813.79,38.617,-0.579,38.038,5679.203
+3258,Dubai,P4 Cooler dense built-up,5.0,6827.991,32.954,-0.828,32.126,5656.358
+19332,Al-Buraimi,P2 Hot sparse / open land,25.0,2626.928,40.219,-2.149,38.07,5645.114
+5789,Dubai,P4 Cooler dense built-up,10.0,5451.77,32.834,-1.035,31.798,5644.42
+20420,Al Ain,P1 Hot dense built-up,16.126,5603.118,39.835,-1.007,38.828,5642.53
+2910,Dubai,P1 Hot dense built-up,25.0,3584.779,42.278,-1.574,40.704,5642.149
+18844,Al Ain,P2 Hot sparse / open land,5.0,2309.74,43.316,-2.442,40.873,5641.351
+8621,Dubai,P1 Hot dense built-up,5.0,3430.058,39.827,-1.644,38.182,5639.551
+20427,Al Ain,P2 Hot sparse / open land,25.0,2652.288,39.063,-2.126,36.937,5638.556
+20199,Al Ain,P2 Hot sparse / open land,30.0,2247.232,42.019,-2.501,39.518,5620.102
+4233,Dubai,P1 Hot dense built-up,25.0,4319.743,41.729,-1.3,40.429,5615.777
+3655,Al Saja'a Industrial,P1 Hot dense built-up,15.0,2267.469,44.026,-2.458,41.567,5574.606
+7748,Dubai,P2 Hot sparse / open land,5.0,1636.06,39.619,-3.407,36.212,5574.457
+564,Ras Al Khaimah,P4 Cooler dense built-up,30.0,4720.085,37.672,-1.18,36.492,5571.828
+16478,Al Falah,P1 Hot dense built-up,24.085,2768.212,41.918,-2.002,39.916,5543.323
+8003,Dubai,P1 Hot dense built-up,30.0,2659.736,42.201,-2.081,40.12,5534.648
+15670,Abu Dhabi,P4 Cooler dense built-up,20.0,7312.998,37.645,-0.755,36.89,5522.363
+16322,ICAD I,P4 Cooler dense built-up,5.0,4108.543,35.467,-1.339,34.128,5499.546
+15688,Al Falah,P1 Hot dense built-up,25.0,5758.507,41.354,-0.953,40.401,5486.884
+15689,Al Falah,P1 Hot dense built-up,25.0,5135.244,41.357,-1.068,40.288,5486.416
+2567,Dubai,P2 Hot sparse / open land,30.0,2028.659,43.472,-2.7,40.771,5478.49
+449,Ras Al Khaimah,P1 Hot dense built-up,20.0,3922.534,40.228,-1.395,38.833,5471.912
+20885,Al Ain,P2 Hot sparse / open land,15.0,1816.997,42.809,-3.01,39.798,5469.581
+4035,Dubai,P3 Cooler green,15.0,3502.048,41.211,-1.562,39.649,5469.52
+4727,Dubai,P4 Cooler dense built-up,5.0,4821.416,35.276,-1.13,34.146,5447.094
+15948,Al Falah,P1 Hot dense built-up,25.0,4995.443,41.217,-1.09,40.127,5446.336
+4045,Al Saja'a Industrial,P2 Hot sparse / open land,10.0,3267.612,44.352,-1.661,42.691,5427.938
+566,Ras Al Khaimah,P1 Hot dense built-up,5.0,5109.175,40.186,-1.055,39.131,5391.526
+4122,Dubai,P1 Hot dense built-up,6.978,4045.552,42.566,-1.332,41.234,5389.404
+5912,Dubai,P2 Hot sparse / open land,30.0,2056.292,41.695,-2.614,39.081,5376.034
+5695,Dubai,P1 Hot dense built-up,5.0,2891.083,43.117,-1.857,41.26,5369.716
+7270,Dubai,P1 Hot dense built-up,30.0,2934.836,40.302,-1.822,38.48,5346.776
+19484,Al Ain,P2 Hot sparse / open land,20.0,1532.411,44.042,-3.471,40.572,5318.517
+16988,ICAD I,P4 Cooler dense built-up,5.0,2537.319,36.379,-2.086,34.293,5293.753
+19474,Al Aamerah,P2 Hot sparse / open land,15.0,1858.482,43.486,-2.848,40.638,5292.63
+20188,Al Aamerah,P2 Hot sparse / open land,10.0,1657.743,43.864,-3.18,40.684,5271.377
+5577,Dubai,P4 Cooler dense built-up,5.0,3546.989,38.21,-1.486,36.724,5269.826
+4033,Dubai,P1 Hot dense built-up,5.0,6666.874,41.972,-0.789,41.183,5262.042
+7511,Dubai,P1 Hot dense built-up,30.0,2162.053,40.748,-2.429,38.319,5251.898
+22569,Al Ain,P1 Hot dense built-up,25.0,5673.61,41.772,-0.92,40.852,5221.254
+3452,Dubai,P2 Hot sparse / open land,25.0,3554.961,39.781,-1.468,38.313,5217.706
+6564,Fujairah,P4 Cooler dense built-up,11.226,7658.372,37.158,-0.681,36.477,5213.398
+17138,ICAD I,P1 Hot dense built-up,5.0,3379.277,40.288,-1.542,38.746,5212.296
+22836,Al Ain,P2 Hot sparse / open land,25.0,1976.532,42.868,-2.625,40.243,5187.81
+3926,Dubai,P1 Hot dense built-up,5.0,3234.688,41.045,-1.602,39.444,5181.164
+22904,Al Ruways Industrial city,P1 Hot dense built-up,5.0,4017.059,39.767,-1.289,38.477,5179.495
+17755,ICAD I,P1 Hot dense built-up,25.0,3244.696,42.59,-1.595,40.995,5176.703
+20415,Al Ain,P3 Cooler green,20.0,1890.702,41.252,-2.738,38.515,5176.216
+22838,Al Ain,P1 Hot dense built-up,25.0,5340.763,41.673,-0.969,40.704,5175.353
+5805,Dubai,P1 Hot dense built-up,25.0,2301.418,43.182,-2.247,40.934,5172.088
+18066,ICAD I,P2 Hot sparse / open land,15.0,2600.437,43.037,-1.984,41.053,5160.46
+3823,Dubai,P4 Cooler dense built-up,5.0,4582.824,32.402,-1.126,31.276,5158.302
+6920,Dubai,P1 Hot dense built-up,15.0,4819.38,41.479,-1.07,40.409,5156.486
+5251,Dubai,P4 Cooler dense built-up,10.0,4810.161,33.511,-1.072,32.439,5156.001
+4947,Dubai,P1 Hot dense built-up,20.0,4315.035,41.422,-1.195,40.227,5155.008
+6456,Dubai,P4 Cooler dense built-up,10.0,9551.173,38.406,-0.539,37.866,5148.034
+615,Ras Al Khaimah,P1 Hot dense built-up,20.0,4458.839,40.211,-1.152,39.06,5135.554
+4638,Dubai,P1 Hot dense built-up,25.0,4464.713,42.088,-1.149,40.939,5129.635
+19659,Al Ain,P2 Hot sparse / open land,15.0,2505.386,39.883,-2.037,37.846,5103.43
+4740,Dubai,P1 Hot dense built-up,25.0,6733.89,41.383,-0.754,40.629,5075.315
+4432,Dubai,P1 Hot dense built-up,15.0,7440.782,41.577,-0.681,40.896,5066.639
+4848,Dubai,P1 Hot dense built-up,25.0,4346.823,41.853,-1.165,40.688,5064.352
+18397,Bani Yas,P1 Hot dense built-up,25.0,5436.726,39.899,-0.931,38.968,5061.4
+19832,Al Ain,P1 Hot dense built-up,25.0,4337.654,39.502,-1.166,38.336,5056.466
+17913,ICAD I,P1 Hot dense built-up,25.0,3884.793,42.568,-1.296,41.271,5036.5
+22047,Al Ain,P1 Hot dense built-up,20.0,3341.123,42.069,-1.507,40.562,5034.951
+6460,Dubai,P1 Hot dense built-up,25.0,2023.383,42.364,-2.485,39.879,5028.71
+21116,Al Ain,P2 Hot sparse / open land,15.0,4136.421,41.495,-1.21,40.285,5004.276
+3847,Al Saja'a Industrial,P2 Hot sparse / open land,10.0,2747.5,44.468,-1.82,42.648,4999.889
+4242,Al Saja'a Industrial,P2 Hot sparse / open land,10.0,2741.081,44.336,-1.824,42.513,4998.865
+3167,Dubai,P4 Cooler dense built-up,10.0,6879.066,32.586,-0.725,31.861,4987.738
+19490,Al Ain,P3 Cooler green,20.0,3183.747,39.067,-1.565,37.502,4982.92
+24963,Al Dhahir,P1 Hot dense built-up,20.0,4866.28,42.787,-1.023,41.764,4977.304
+20425,Al Ain,P1 Hot dense built-up,25.0,3371.717,38.987,-1.466,37.521,4942.681
+24009,Al Dhahir,P1 Hot dense built-up,20.0,3354.225,43.579,-1.469,42.11,4926.837
+5808,Dubai,P1 Hot dense built-up,5.284,8002.356,42.315,-0.614,41.701,4916.355
+4935,Dubai,P4 Cooler dense built-up,19.291,5321.198,36.799,-0.922,35.877,4904.754
+22568,Al Ain,P1 Hot dense built-up,20.0,4635.527,42.323,-1.054,41.269,4887.173
+7868,Dubai,P4 Cooler dense built-up,10.0,3203.235,34.069,-1.514,32.555,4849.096
+20006,Al Ain,P2 Hot sparse / open land,30.0,2835.044,39.176,-1.704,37.471,4832.444
+4532,Dubai,P1 Hot dense built-up,5.0,8653.344,41.334,-0.556,40.778,4808.963
+5585,Dubai,P2 Hot sparse / open land,5.0,2615.026,41.226,-1.837,39.389,4804.164
+4322,Dubai,P2 Hot sparse / open land,5.0,3271.441,42.504,-1.468,41.036,4802.777
+4521,Dubai,P4 Cooler dense built-up,5.0,8182.438,37.663,-0.587,37.076,4800.633
+3357,Dubai,P2 Hot sparse / open land,10.0,3127.283,39.366,-1.531,37.835,4786.732
+6681,Dubai,P4 Cooler dense built-up,5.0,8159.998,35.264,-0.586,34.678,4783.169
+6347,Dubai,P1 Hot dense built-up,8.382,2747.144,42.206,-1.734,40.471,4764.747
+7995,Dubai,P4 Cooler dense built-up,10.0,3517.146,36.105,-1.351,34.754,4751.647
+7507,Dubai,P1 Hot dense built-up,10.0,2825.735,40.0,-1.68,38.32,4748.567
+15667,Abu Dhabi,P4 Cooler dense built-up,5.0,8264.695,35.553,-0.572,34.981,4724.792
+3751,Al Saja'a Industrial,P2 Hot sparse / open land,15.0,1592.752,44.09,-2.96,41.131,4714.042
+19831,Al Ain,P1 Hot dense built-up,10.0,5029.351,38.906,-0.937,37.969,4713.551
+15929,Abu Dhabi,P4 Cooler dense built-up,5.0,6709.634,37.403,-0.702,36.701,4710.44
+3169,Dubai,P4 Cooler dense built-up,5.0,8931.556,35.819,-0.524,35.294,4684.493
+2561,Hamriya Free Zone,P4 Cooler dense built-up,5.0,4784.604,35.677,-0.977,34.7,4675.201
+6228,Fujairah,P4 Cooler dense built-up,5.0,4358.445,37.394,-1.067,36.327,4649.762
+20206,Al Ain,P4 Cooler dense built-up,15.0,4923.617,38.462,-0.941,37.521,4633.982
+7037,Dubai,P1 Hot dense built-up,25.0,4425.962,41.3,-1.047,40.254,4632.952
+17286,ICAD I,P4 Cooler dense built-up,5.0,2523.341,37.345,-1.835,35.51,4629.807
+18067,ICAD I,P2 Hot sparse / open land,15.0,2289.64,42.911,-2.019,40.892,4623.155
+3261,Dubai,P4 Cooler dense built-up,5.0,12234.927,36.465,-0.378,36.088,4619.991
+8501,Dubai,P1 Hot dense built-up,6.032,1761.594,38.316,-2.604,35.713,4586.692
+8122,Dubai,P4 Cooler dense built-up,5.0,4354.56,37.864,-1.053,36.81,4586.555
+3269,Dubai,P2 Hot sparse / open land,30.0,1944.595,42.203,-2.349,39.854,4567.153
+8514,Dubai,P2 Hot sparse / open land,30.0,1712.66,43.181,-2.664,40.517,4562.394
+3449,Dubai,P4 Cooler dense built-up,5.0,11523.279,37.353,-0.395,36.958,4552.772
+5807,Dubai,P1 Hot dense built-up,3.231,11859.985,42.654,-0.382,42.272,4529.859
+7997,Dubai,P1 Hot dense built-up,5.0,2311.114,40.484,-1.958,38.525,4525.679
+3915,Khor Fakkan,P4 Cooler dense built-up,0.746,10638.243,36.443,-0.424,36.019,4511.918
+6571,Dubai,P1 Hot dense built-up,1.799,7784.772,40.586,-0.578,40.007,4503.552
+7871,Dubai,P4 Cooler dense built-up,5.0,2105.394,37.542,-2.132,35.41,4488.689
+17143,ICAD I,P1 Hot dense built-up,5.0,2951.081,41.634,-1.515,40.119,4471.086
+14890,Abu Dhabi,P4 Cooler dense built-up,30.0,4686.243,33.373,-0.954,32.419,4471.01
+565,Ras Al Khaimah,P1 Hot dense built-up,20.0,5201.516,39.133,-0.859,38.273,4470.004
+5265,Dubai,P1 Hot dense built-up,5.0,3996.936,41.352,-1.116,40.236,4460.403
+4523,Dubai,P1 Hot dense built-up,20.0,4687.268,40.258,-0.95,39.308,4454.271
+3354,Dubai,P4 Cooler dense built-up,5.0,15662.279,36.912,-0.284,36.627,4452.278
+17010,Al Falah,P1 Hot dense built-up,24.74,2987.043,41.625,-1.467,40.157,4382.91
+6919,Dubai,P1 Hot dense built-up,5.0,5467.967,41.234,-0.8,40.433,4375.924
+5592,Dubai,P1 Hot dense built-up,25.0,4059.962,42.237,-1.077,41.16,4372.004
+8633,Dubai,P1 Hot dense built-up,15.0,4163.288,43.378,-1.047,42.332,4357.214
+16849,ICAD I,P4 Cooler dense built-up,7.56,2334.413,36.695,-1.864,34.83,4352.379
+21812,Al Ain,P1 Hot dense built-up,20.0,4361.619,41.295,-0.997,40.298,4350.297
+8385,Dubai,P1 Hot dense built-up,5.0,5794.374,43.108,-0.75,42.358,4345.401
+4846,Dubai,P1 Hot dense built-up,25.0,3822.084,41.344,-1.136,40.208,4343.674
+19834,Al Ain,P3 Cooler green,10.0,3069.213,39.059,-1.398,37.66,4292.038
+2993,Dubai,P1 Hot dense built-up,25.0,4234.668,40.237,-1.013,39.225,4288.108
+4131,Dubai,P1 Hot dense built-up,26.877,2483.199,41.966,-1.722,40.244,4276.125
+22638,Al Ruways Industrial city,P4 Cooler dense built-up,2.976,2153.993,37.415,-1.955,35.46,4211.181
+2998,Dubai,P1 Hot dense built-up,25.0,4339.827,42.065,-0.97,41.095,4210.676
+16848,ICAD I,P4 Cooler dense built-up,8.286,1607.673,36.654,-2.611,34.044,4197.048
+4215,Dubai,P4 Cooler dense built-up,5.0,8383.452,35.924,-0.5,35.424,4193.455
+4728,Dubai,P4 Cooler dense built-up,15.0,12079.78,35.774,-0.346,35.428,4179.672
+8851,Dubai,P1 Hot dense built-up,5.0,2038.044,42.402,-2.048,40.354,4173.703
+8384,Dubai,P1 Hot dense built-up,20.0,2736.74,42.935,-1.521,41.414,4162.985
+20638,Al Ain,P2 Hot sparse / open land,20.0,2374.537,41.648,-1.752,39.896,4160.229
+21809,Al Ain,P1 Hot dense built-up,15.0,6170.645,41.64,-0.674,40.967,4157.351
+2734,Dubai,P2 Hot sparse / open land,15.0,1963.359,43.142,-2.116,41.026,4154.73
+2997,Dubai,P2 Hot sparse / open land,20.0,2469.033,41.779,-1.668,40.111,4117.101
+15690,Al Falah,P1 Hot dense built-up,25.0,3673.206,41.474,-1.118,40.356,4105.903
+18504,Al Ain,P2 Hot sparse / open land,24.217,2011.888,40.619,-2.039,38.58,4102.797
+8123,Dubai,P1 Hot dense built-up,5.0,1740.227,40.444,-2.352,38.091,4093.933
+8850,Dubai,P2 Hot sparse / open land,5.0,1110.208,41.717,-3.687,38.03,4093.758
+2820,Dubai,P1 Hot dense built-up,5.0,2961.364,41.695,-1.381,40.314,4089.866
+19015,Al Ain,P2 Hot sparse / open land,25.0,2105.269,40.45,-1.94,38.51,4085.271
+5049,Dubai,P1 Hot dense built-up,5.0,7282.338,40.82,-0.561,40.259,4084.591
+20200,Al Ain,P3 Cooler green,15.0,2126.145,41.843,-1.915,39.928,4071.146
+4834,Dubai,P4 Cooler dense built-up,10.0,7264.717,35.62,-0.558,35.062,4050.866
+5916,Dubai,P1 Hot dense built-up,20.0,2280.63,42.663,-1.769,40.894,4034.779
+4433,Dubai,P1 Hot dense built-up,12.668,12222.176,41.798,-0.329,41.468,4025.462
+2226,Hamriya Free Zone,P4 Cooler dense built-up,10.0,2783.795,34.252,-1.443,32.808,4018.22
+21810,Al Ain,P1 Hot dense built-up,15.0,5214.816,41.244,-0.77,40.475,4013.721
+6015,Dubai,P2 Hot sparse / open land,5.0,2898.193,41.442,-1.385,40.057,4013.504
+16989,ICAD I,P1 Hot dense built-up,5.0,2622.784,38.164,-1.53,36.634,4012.05
+19491,Al Ain,P2 Hot sparse / open land,15.0,2635.659,39.197,-1.521,37.676,4007.847
+17139,ICAD I,P1 Hot dense built-up,5.0,2355.103,40.441,-1.699,38.742,4000.523
+20874,Al Ain,P2 Hot sparse / open land,20.0,2007.644,42.658,-1.992,40.667,3998.698
+20403,Al Aamerah,P2 Hot sparse / open land,15.0,1218.17,43.885,-3.282,40.603,3997.542
+14640,Abu Dhabi,P4 Cooler dense built-up,5.0,2908.507,34.376,-1.374,33.002,3994.978
+15817,Al Falah,P1 Hot dense built-up,25.0,4295.3,41.292,-0.929,40.364,3989.712
+8622,Dubai,P1 Hot dense built-up,5.0,2330.021,41.359,-1.708,39.651,3979.917
+494,Ras Al Khaimah,P1 Hot dense built-up,25.0,2660.799,39.635,-1.492,38.143,3970.379
+18677,Al Ain,P3 Cooler green,20.0,2305.648,40.067,-1.722,38.345,3969.657
+17918,Bani Yas,P1 Hot dense built-up,25.0,3068.871,40.32,-1.292,39.028,3965.532
+7996,Dubai,P4 Cooler dense built-up,5.0,3328.331,38.214,-1.19,37.024,3960.812
+16732,Al Falah,P1 Hot dense built-up,15.0,3990.149,41.428,-0.986,40.442,3934.402
+8371,Dubai,P4 Cooler dense built-up,5.0,2514.499,35.236,-1.563,33.673,3930.367
+8735,Dubai,P1 Hot dense built-up,3.203,5323.247,40.617,-0.737,39.88,3924.194
+20652,Al Ain,P3 Cooler green,15.0,1730.742,40.315,-2.263,38.052,3916.195
+5046,Dubai,P4 Cooler dense built-up,5.0,4062.28,36.687,-0.956,35.731,3883.896
+5039,Dubai,P4 Cooler dense built-up,15.0,6899.216,37.111,-0.56,36.551,3867.135
+19829,Al Ain,P2 Hot sparse / open land,25.0,1998.786,38.951,-1.932,37.019,3860.716
+7153,Dubai,P1 Hot dense built-up,25.0,3478.545,41.313,-1.098,40.214,3820.315
+7512,Dubai,P2 Hot sparse / open land,20.0,2561.778,40.657,-1.49,39.167,3816.998
+5363,Dubai,P4 Cooler dense built-up,15.0,5265.034,37.741,-0.725,37.017,3816.326
+21103,Al Ain,P3 Cooler green,10.0,3380.393,40.135,-1.127,39.008,3809.047
+614,Ras Al Khaimah,P1 Hot dense built-up,10.0,4371.508,39.391,-0.869,38.522,3797.577
+16454,ICAD I,P4 Cooler dense built-up,5.0,4706.986,35.163,-0.805,34.358,3789.197
+7154,Dubai,P1 Hot dense built-up,25.0,3161.689,41.459,-1.192,40.267,3770.128
+15687,Al Falah,P1 Hot dense built-up,25.0,3566.596,41.298,-1.055,40.243,3761.233
+3834,Dubai,P1 Hot dense built-up,20.0,2817.248,42.487,-1.329,41.158,3744.801
+15928,Abu Dhabi,P4 Cooler dense built-up,15.0,7158.07,37.863,-0.516,37.347,3695.817
+15930,Abu Dhabi,P4 Cooler dense built-up,5.0,6437.124,35.622,-0.574,35.048,3694.798
+473,Ras Al Khaimah,P1 Hot dense built-up,5.0,3778.457,40.546,-0.976,39.569,3688.08
+16731,Al Falah,P1 Hot dense built-up,13.766,4307.845,41.914,-0.849,41.065,3657.328
+22636,Al Ruways Industrial city,P2 Hot sparse / open land,5.0,1613.227,38.213,-2.265,35.948,3654.175
+24962,Al Dhahir,P1 Hot dense built-up,20.0,2864.955,42.243,-1.273,40.969,3648.14
+19489,Al Ain,P1 Hot dense built-up,10.0,6442.952,38.999,-0.562,38.437,3620.84
+2996,Dubai,P1 Hot dense built-up,5.0,3378.955,41.204,-1.07,40.134,3615.023
+5793,Dubai,P1 Hot dense built-up,5.0,8585.272,39.188,-0.421,38.767,3614.336
+6233,Dubai,P1 Hot dense built-up,1.272,1884.633,40.46,-1.912,38.548,3604.351
+3546,Dubai,P1 Hot dense built-up,10.0,11837.237,40.059,-0.304,39.755,3602.334
+14765,Abu Dhabi,P4 Cooler dense built-up,5.0,4110.016,34.355,-0.875,33.48,3597.061
+6797,Dubai,P2 Hot sparse / open land,15.0,4309.319,38.116,-0.834,37.283,3592.964
+4232,Dubai,P1 Hot dense built-up,5.0,12026.481,41.766,-0.298,41.468,3586.42
+5578,Dubai,P1 Hot dense built-up,5.0,2372.591,38.655,-1.508,37.147,3577.88
+4022,Dubai,P1 Hot dense built-up,1.759,1677.366,40.622,-2.121,38.5,3558.332
+5268,Dubai,P2 Hot sparse / open land,20.0,2534.183,41.32,-1.403,39.916,3555.82
+16054,Abu Dhabi,P4 Cooler dense built-up,5.0,5154.565,34.846,-0.673,34.174,3468.25
+8504,Dubai,P1 Hot dense built-up,5.0,3585.252,42.528,-0.967,41.561,3466.489
+19171,Al Ain,P1 Hot dense built-up,10.0,5913.436,38.812,-0.582,38.23,3444.279
+19328,Al Ain,P3 Cooler green,15.0,3127.686,38.572,-1.1,37.472,3439.698
+20416,Al Ain,P2 Hot sparse / open land,20.0,1702.975,40.714,-2.017,38.697,3435.232
+4042,Al Saja'a Industrial,P2 Hot sparse / open land,10.0,2027.03,44.659,-1.678,42.981,3402.306
+2901,Dubai,P4 Cooler dense built-up,5.0,4245.33,34.008,-0.787,33.221,3340.328
+5699,Dubai,P1 Hot dense built-up,5.0,4135.864,42.41,-0.806,41.604,3333.576
+3737,Dubai,P1 Hot dense built-up,5.0,3675.18,42.659,-0.906,41.752,3330.136
+20878,Al Ain,P1 Hot dense built-up,15.0,1942.05,42.526,-1.714,40.811,3329.322
+20009,Al Ain,P1 Hot dense built-up,10.0,2341.156,38.423,-1.42,37.003,3325.075
+25983,Al Dhahir,P1 Hot dense built-up,5.0,4315.363,42.457,-0.765,41.692,3303.051
+20868,Al Ain,P3 Cooler green,15.0,1642.092,42.605,-2.008,40.597,3297.792
+19830,Al Ain,P3 Cooler green,15.0,2353.242,38.852,-1.398,37.454,3289.703
+24007,Al Dhahir,P1 Hot dense built-up,10.0,2882.062,42.916,-1.141,41.775,3288.962
+6011,Dubai,P1 Hot dense built-up,6.107,2284.608,39.027,-1.438,37.588,3286.517
+4827,Dubai,P4 Cooler dense built-up,5.0,3474.069,34.524,-0.944,33.579,3281.073
+7390,Dubai,P1 Hot dense built-up,20.0,2856.19,40.634,-1.148,39.487,3278.087
+22637,Al Ruways Industrial city,P2 Hot sparse / open land,5.0,1613.952,37.589,-2.025,35.564,3268.753
+22635,Al Ruways Industrial city,P1 Hot dense built-up,20.0,4812.52,38.792,-0.677,38.115,3256.489
+7506,Dubai,P2 Hot sparse / open land,20.0,2025.612,40.228,-1.607,38.621,3254.395
+590,Ras Al Khaimah,P1 Hot dense built-up,20.0,4454.205,40.153,-0.728,39.426,3241.05
+6451,Fujairah,P3 Cooler green,10.0,3573.38,36.994,-0.906,36.088,3237.472
+16992,ICAD I,P1 Hot dense built-up,6.144,2118.289,39.181,-1.527,37.654,3235.078
+5586,Dubai,P2 Hot sparse / open land,5.0,1866.331,42.322,-1.733,40.589,3234.52
+20428,Al Ain,P3 Cooler green,20.0,1767.559,39.782,-1.824,37.958,3224.599
+20643,Al Ain,P1 Hot dense built-up,15.0,2495.644,41.13,-1.287,39.844,3211.278
+4324,Dubai,P1 Hot dense built-up,6.679,2464.29,42.805,-1.3,41.505,3203.738
+643,Ras Al Khaimah,P1 Hot dense built-up,15.0,2659.234,41.682,-1.202,40.48,3195.368
+4115,Dubai,P4 Cooler dense built-up,5.0,3412.526,34.408,-0.934,33.474,3187.609
+21111,Al Ain,P2 Hot sparse / open land,10.0,2268.858,42.482,-1.394,41.089,3162.231
+15665,Abu Dhabi,P4 Cooler dense built-up,5.0,5506.516,32.96,-0.574,32.386,3159.043
+2477,Hamriya Free Zone,P4 Cooler dense built-up,5.0,6714.246,36.129,-0.47,35.658,3157.064
+5043,Dubai,P4 Cooler dense built-up,15.0,6193.502,36.348,-0.509,35.839,3151.996
+24323,Al Dhahir,P1 Hot dense built-up,4.113,6808.423,42.044,-0.463,41.582,3151.277
+17444,ICAD I,P2 Hot sparse / open land,15.0,1762.212,40.741,-1.777,38.964,3130.923
+5801,Dubai,P1 Hot dense built-up,5.0,3643.842,42.216,-0.859,41.357,3129.283
+18065,ICAD I,P2 Hot sparse / open land,15.0,1910.547,43.093,-1.632,41.46,3118.25
+5917,Dubai,P1 Hot dense built-up,3.719,8167.555,42.472,-0.381,42.091,3113.027
+8498,Dubai,P4 Cooler dense built-up,5.0,2592.21,36.834,-1.2,35.634,3111.814
+3081,Dubai,P4 Cooler dense built-up,7.054,3426.815,38.22,-0.906,37.315,3103.075
+7993,Dubai,P4 Cooler dense built-up,10.0,3205.185,34.1,-0.958,33.142,3071.653
+21343,Al Ain,P1 Hot dense built-up,15.0,7454.643,41.774,-0.412,41.362,3071.159
+4130,Dubai,P1 Hot dense built-up,20.0,2373.758,41.817,-1.292,40.525,3067.361
+20011,Al Ain,P4 Cooler dense built-up,15.0,5398.549,38.028,-0.565,37.462,3050.56
+17011,Al Falah,P1 Hot dense built-up,14.534,4162.386,41.36,-0.724,40.635,3014.406
+3835,Dubai,P1 Hot dense built-up,3.353,4532.646,42.756,-0.663,42.093,3005.463
+4330,Dubai,P1 Hot dense built-up,5.0,10073.333,41.446,-0.296,41.15,2984.348
+16991,ICAD I,P1 Hot dense built-up,4.773,2565.854,38.848,-1.162,37.686,2980.664
+20198,Al Ain,P2 Hot sparse / open land,10.0,2508.024,42.891,-1.186,41.705,2974.181
+5589,Dubai,P2 Hot sparse / open land,15.0,1292.691,42.831,-2.289,40.542,2958.593
+8964,Dubai,P2 Hot sparse / open land,5.0,1107.768,42.152,-2.648,39.504,2933.941
+5795,Dubai,P1 Hot dense built-up,5.0,2382.244,39.773,-1.23,38.544,2929.603
+8505,Dubai,P2 Hot sparse / open land,5.0,1989.812,42.911,-1.458,41.452,2902.115
+7267,Dubai,P4 Cooler dense built-up,9.275,4993.569,36.621,-0.58,36.04,2897.652
+24325,Al Dhahir,P1 Hot dense built-up,5.0,4892.817,43.03,-0.591,42.439,2892.852
+7994,Dubai,P4 Cooler dense built-up,5.0,2782.22,34.813,-1.039,33.774,2891.196
+7385,Dubai,P1 Hot dense built-up,15.0,3045.001,38.734,-0.933,37.801,2839.757
+7633,Dubai,P3 Cooler green,15.0,1801.688,40.336,-1.571,38.765,2830.216
+17443,ICAD I,P2 Hot sparse / open land,15.0,2012.681,40.727,-1.401,39.326,2819.31
+2393,Hamriya Free Zone,P2 Hot sparse / open land,5.0,2295.516,36.08,-1.219,34.861,2797.86
+5156,Dubai,P1 Hot dense built-up,15.0,2737.524,40.001,-1.014,38.987,2776.173
+7382,Dubai,P2 Hot sparse / open land,5.0,2996.439,37.56,-0.925,36.635,2772.686
+16735,Al Falah,P1 Hot dense built-up,10.0,2646.144,41.666,-1.047,40.62,2770.458
+4836,Dubai,P1 Hot dense built-up,5.0,6796.357,39.171,-0.404,38.766,2748.212
+4133,Dubai,P1 Hot dense built-up,5.0,11402.417,41.352,-0.24,41.112,2734.248
+7627,Dubai,P2 Hot sparse / open land,10.0,2159.691,40.96,-1.262,39.698,2724.59
+4129,Dubai,P3 Cooler green,10.0,1531.986,42.055,-1.763,40.293,2700.44
+18845,Al Ain,P3 Cooler green,10.0,1345.696,41.274,-2.006,39.269,2698.778
+4434,Dubai,P1 Hot dense built-up,5.0,12913.896,41.637,-0.208,41.43,2679.655
+6796,Dubai,P4 Cooler dense built-up,15.0,13147.864,35.293,-0.204,35.089,2676.739
+4132,Dubai,P1 Hot dense built-up,10.0,10201.83,41.841,-0.26,41.58,2656.725
+8507,Dubai,P2 Hot sparse / open land,15.0,1570.404,42.986,-1.689,41.297,2652.371
+4726,Dubai,P4 Cooler dense built-up,11.948,7533.426,35.644,-0.35,35.294,2635.357
+6450,Fujairah,P4 Cooler dense built-up,10.0,6285.953,37.769,-0.416,37.353,2618.19
+20012,Al Ain,P3 Cooler green,5.0,5933.252,37.737,-0.441,37.296,2614.876
+2817,Dubai,P4 Cooler dense built-up,10.0,3223.681,38.129,-0.809,37.32,2608.634
+7028,Dubai,P4 Cooler dense built-up,15.0,13241.363,32.25,-0.196,32.054,2594.547
+24643,Al Dhahir,P1 Hot dense built-up,5.0,2803.259,42.36,-0.923,41.437,2588.313
+16320,ICAD I,P4 Cooler dense built-up,5.0,2895.102,35.561,-0.893,34.668,2585.558
+3355,Dubai,P4 Cooler dense built-up,5.0,11956.366,37.179,-0.216,36.963,2584.932
+7264,Dubai,P4 Cooler dense built-up,5.0,2377.778,37.639,-1.086,36.554,2581.605
+7266,Dubai,P4 Cooler dense built-up,9.324,4508.835,36.69,-0.572,36.118,2580.216
+3544,Dubai,P4 Cooler dense built-up,10.0,9501.848,38.295,-0.271,38.024,2578.847
+4517,Dubai,P4 Cooler dense built-up,10.0,6357.808,32.901,-0.404,32.497,2571.029
+22107,Al Ruways Industrial city,P4 Cooler dense built-up,5.0,1798.731,36.212,-1.428,34.785,2567.819
+8248,Dubai,P2 Hot sparse / open land,10.0,1563.691,37.0,-1.63,35.37,2548.376
+6345,Dubai,P1 Hot dense built-up,0.421,2261.464,40.983,-1.126,39.858,2545.261
+8625,Dubai,P2 Hot sparse / open land,5.0,1478.048,42.77,-1.722,41.048,2544.896
+22364,Al Ruways Industrial city,P2 Hot sparse / open land,15.0,1889.016,38.402,-1.343,37.06,2536.261
+19651,Al Ain,P2 Hot sparse / open land,10.0,1746.425,45.012,-1.444,43.567,2521.98
+405,Ras Al Khaimah,P4 Cooler dense built-up,5.0,2646.694,35.094,-0.949,34.145,2511.996
+470,Ras Al Khaimah,P2 Hot sparse / open land,5.0,2511.509,38.63,-0.999,37.63,2509.599
+4621,Dubai,P4 Cooler dense built-up,5.0,9498.31,34.99,-0.264,34.726,2504.874
+20642,Al Ain,P1 Hot dense built-up,10.0,6329.94,41.822,-0.392,41.431,2478.662
+6231,Dubai,P4 Cooler dense built-up,5.0,2702.959,35.733,-0.913,34.82,2468.388
+19331,Al-Buraimi,P1 Hot dense built-up,15.0,3504.273,39.511,-0.701,38.81,2456.231
+4134,Dubai,P1 Hot dense built-up,5.0,8291.818,40.473,-0.296,40.177,2452.642
+16059,Abu Dhabi,P4 Cooler dense built-up,5.0,2264.909,36.67,-1.079,35.591,2442.979
+3849,Al Saja'a Industrial,P2 Hot sparse / open land,10.0,2126.175,44.401,-1.149,43.253,2442.228
+16187,Abu Dhabi,P4 Cooler dense built-up,5.0,4341.364,37.82,-0.561,37.259,2434.307
+6344,Dubai,P1 Hot dense built-up,5.0,2150.576,39.291,-1.131,38.16,2431.931
+5915,Dubai,P2 Hot sparse / open land,10.0,1864.755,42.758,-1.301,41.458,2425.746
+6563,Fujairah,P1 Hot dense built-up,5.0,4490.302,38.652,-0.532,38.12,2390.493
+20208,Al Ain,P3 Cooler green,5.0,3499.645,38.575,-0.68,37.895,2377.878
+4938,Dubai,P3 Cooler green,15.0,2490.589,35.538,-0.949,34.588,2364.199
+6572,Dubai,P1 Hot dense built-up,2.71,2801.494,41.56,-0.841,40.719,2356.085
+6677,Fujairah,P4 Cooler dense built-up,5.0,3984.533,37.99,-0.591,37.399,2353.49
+5044,Dubai,P4 Cooler dense built-up,5.0,2066.019,35.803,-1.137,34.665,2349.464
+8627,Dubai,P2 Hot sparse / open land,5.0,2911.906,42.682,-0.804,41.878,2342.281
+23405,Al Dhahir,P1 Hot dense built-up,10.0,1910.264,43.722,-1.214,42.509,2318.035
+14641,Abu Dhabi,P4 Cooler dense built-up,5.0,2827.84,34.527,-0.817,33.71,2310.448
+518,Ras Al Khaimah,P2 Hot sparse / open land,5.0,2678.799,40.47,-0.852,39.618,2282.776
+19493,Al-Buraimi,P1 Hot dense built-up,10.0,3425.693,40.043,-0.664,39.379,2272.89
+5471,Dubai,P1 Hot dense built-up,5.0,2831.218,38.385,-0.798,37.587,2260.121
+20426,Al Ain,P3 Cooler green,15.0,2070.581,38.724,-1.086,37.638,2248.311
+24006,Al Dhahir,P1 Hot dense built-up,10.0,2495.599,42.908,-0.894,42.014,2230.161
+5263,Dubai,P2 Hot sparse / open land,10.0,1900.451,40.014,-1.14,38.874,2167.157
+4943,Dubai,P1 Hot dense built-up,5.51,3827.549,40.03,-0.562,39.468,2151.073
+20651,Al Ain,P2 Hot sparse / open land,10.0,3441.85,40.912,-0.618,40.294,2127.066
+7387,Dubai,P4 Cooler dense built-up,10.0,3264.69,38.685,-0.651,38.034,2124.649
+16869,Al Falah,P1 Hot dense built-up,10.0,3242.194,41.103,-0.654,40.448,2122.108
+22570,Al Ain,P1 Hot dense built-up,10.0,3284.371,41.615,-0.645,40.97,2118.208
+563,Ras Al Khaimah,P4 Cooler dense built-up,5.0,5159.544,35.172,-0.409,34.763,2111.831
+4223,Dubai,P1 Hot dense built-up,4.366,1988.401,43.02,-1.059,41.961,2106.394
+16318,Abu Dhabi,P4 Cooler dense built-up,5.0,1338.471,35.537,-1.574,33.963,2106.37
+22109,Al Ruways Industrial city,P4 Cooler dense built-up,5.0,3459.637,35.112,-0.606,34.506,2098.172
+2992,Dubai,P1 Hot dense built-up,5.0,2011.537,39.27,-1.036,38.234,2083.98
+4017,Dubai,P4 Cooler dense built-up,5.0,2927.966,34.124,-0.712,33.413,2083.261
+6123,Dubai,P1 Hot dense built-up,3.103,2496.741,41.457,-0.828,40.629,2067.631
+20649,Al Ain,P2 Hot sparse / open land,5.0,3139.992,41.059,-0.656,40.403,2059.827
+23699,Al Dhahir,P1 Hot dense built-up,10.0,1626.924,43.394,-1.266,42.129,2059.085
+5252,Dubai,P4 Cooler dense built-up,5.0,8297.992,34.104,-0.248,33.857,2054.499
+23698,Al Dhahir,P1 Hot dense built-up,10.0,1907.514,43.491,-1.065,42.426,2031.166
+5902,Dubai,P1 Hot dense built-up,5.0,3431.052,39.57,-0.588,38.983,2017.048
+22303,Al Ain,P1 Hot dense built-up,5.0,3437.196,41.709,-0.587,41.123,2016.348
+8245,Dubai,P4 Cooler dense built-up,10.0,2355.878,33.09,-0.847,32.243,1994.373
+5152,Dubai,P4 Cooler dense built-up,5.0,1703.713,36.619,-1.165,35.455,1984.141
+447,Ras Al Khaimah,P1 Hot dense built-up,5.0,3382.162,38.377,-0.584,37.792,1975.46
+7386,Dubai,P1 Hot dense built-up,10.0,4228.363,38.463,-0.465,37.998,1966.655
+20202,Al Ain,P2 Hot sparse / open land,5.0,2032.752,40.893,-0.943,39.95,1916.892
+23404,Al Dhahir,P1 Hot dense built-up,10.0,1796.206,44.154,-1.066,43.089,1913.839
+16993,ICAD I,P2 Hot sparse / open land,5.0,690.781,39.427,-2.769,36.658,1912.582
+4227,Dubai,P3 Cooler green,10.0,1138.723,41.585,-1.675,39.91,1906.892
+15799,Abu Dhabi,P3 Cooler green,5.0,3616.639,37.05,-0.526,36.525,1900.8
+429,Ras Al Khaimah,P2 Hot sparse / open land,5.0,1972.539,39.919,-0.957,38.962,1888.16
+5371,Dubai,P2 Hot sparse / open land,5.0,742.578,41.035,-2.536,38.499,1883.181
+16994,ICAD I,P2 Hot sparse / open land,5.0,1752.166,39.847,-1.067,38.78,1869.374
+16866,Al Falah,P1 Hot dense built-up,5.0,2341.307,42.615,-0.792,41.823,1854.401
+16847,ICAD I,P4 Cooler dense built-up,5.0,1548.118,36.284,-1.192,35.092,1844.795
+3082,Dubai,P2 Hot sparse / open land,5.0,1492.282,40.046,-1.228,38.818,1832.57
+515,Ras Al Khaimah,P4 Cooler dense built-up,2.379,5437.112,36.801,-0.336,36.464,1829.166
+24642,Al Dhahir,P1 Hot dense built-up,5.0,4421.957,41.915,-0.414,41.502,1828.516
+4936,Dubai,P4 Cooler dense built-up,5.0,6511.336,36.841,-0.279,36.562,1818.718
+8502,Dubai,P1 Hot dense built-up,5.0,2050.774,40.506,-0.875,39.63,1794.328
+16606,Al Falah,P1 Hot dense built-up,10.0,2763.815,41.706,-0.649,41.057,1794.234
+4216,Dubai,P2 Hot sparse / open land,5.0,1494.444,37.701,-1.187,36.514,1773.261
+3828,Dubai,P1 Hot dense built-up,3.89,4496.256,39.124,-0.394,38.731,1769.418
+5792,Dubai,P4 Cooler dense built-up,5.0,8960.95,37.636,-0.196,37.44,1755.541
+4522,Dubai,P1 Hot dense built-up,3.06,3748.364,39.048,-0.462,38.586,1730.185
+6234,Dubai,P1 Hot dense built-up,3.166,1488.286,41.689,-1.154,40.535,1718.046
+16185,Abu Dhabi,P4 Cooler dense built-up,5.0,3612.452,35.668,-0.474,35.194,1711.94
+15666,Abu Dhabi,P4 Cooler dense built-up,5.0,4809.148,33.837,-0.356,33.482,1710.033
+17141,ICAD I,P2 Hot sparse / open land,5.0,734.218,40.397,-2.306,38.092,1692.724
+20212,Al Ain,P4 Cooler dense built-up,10.0,3740.19,38.318,-0.452,37.867,1688.825
+2902,Dubai,P4 Cooler dense built-up,10.0,1482.722,34.678,-1.133,33.545,1680.565
+25637,Al Dhahir,P1 Hot dense built-up,5.0,1861.165,42.807,-0.882,41.925,1642.082
+24322,Al Dhahir,P2 Hot sparse / open land,5.0,2614.899,41.946,-0.628,41.319,1641.273
+7502,Dubai,P4 Cooler dense built-up,5.0,2715.44,36.196,-0.603,35.593,1636.892
+4426,Dubai,P2 Hot sparse / open land,5.0,1795.618,42.113,-0.906,41.207,1626.752
+8741,Dubai,P2 Hot sparse / open land,5.0,1789.979,42.678,-0.904,41.774,1617.845
+425,Ras Al Khaimah,P4 Cooler dense built-up,5.0,1173.481,34.359,-1.378,32.981,1616.84
+16058,Abu Dhabi,P4 Cooler dense built-up,5.0,3830.039,37.442,-0.422,37.02,1614.354
+16211,Al Falah,P1 Hot dense built-up,5.0,2733.481,41.92,-0.586,41.334,1600.864
+7388,Dubai,P1 Hot dense built-up,5.0,2635.725,39.532,-0.601,38.931,1582.998
+20203,Al Ain,P2 Hot sparse / open land,5.0,2508.196,39.84,-0.631,39.209,1582.925
+16347,Al Falah,P1 Hot dense built-up,10.0,3312.145,41.931,-0.474,41.457,1570.592
+18850,Al-Buraimi,P1 Hot dense built-up,5.0,2047.034,41.95,-0.764,41.186,1564.129
+2812,Dubai,P4 Cooler dense built-up,5.0,1307.425,32.9,-1.19,31.71,1556.487
+2653,Dubai,P2 Hot sparse / open land,5.0,1955.517,43.521,-0.794,42.727,1552.331
+4116,Dubai,P2 Hot sparse / open land,5.0,1156.007,35.17,-1.335,33.834,1543.554
+20870,Al Ain,P1 Hot dense built-up,10.0,4364.698,40.591,-0.352,40.239,1534.428
+17596,ICAD I,P2 Hot sparse / open land,5.0,1063.14,42.007,-1.442,40.565,1533.463
+3078,Dubai,P4 Cooler dense built-up,5.0,7487.162,34.449,-0.205,34.244,1533.421
+16210,Al Falah,P1 Hot dense built-up,5.0,4476.374,41.864,-0.34,41.524,1522.302
+7146,Dubai,P4 Cooler dense built-up,5.0,5287.817,35.38,-0.287,35.093,1516.177
+4945,Dubai,P1 Hot dense built-up,5.0,1138.023,41.569,-1.327,40.242,1510.139
+5259,Dubai,P4 Cooler dense built-up,5.0,1393.264,36.402,-1.081,35.321,1506.498
+20207,Al Ain,P1 Hot dense built-up,5.0,4033.642,39.025,-0.373,38.652,1505.314
+20410,Al Ain,P2 Hot sparse / open land,5.0,2300.782,44.075,-0.654,43.422,1504.241
+5361,Dubai,P4 Cooler dense built-up,5.0,5602.925,36.348,-0.268,36.08,1499.141
+16455,ICAD I,P4 Cooler dense built-up,5.0,6303.434,36.255,-0.238,36.018,1497.31
+8740,Dubai,P2 Hot sparse / open land,5.0,893.867,42.786,-1.674,41.112,1496.342
+8375,Dubai,P1 Hot dense built-up,4.108,2742.008,39.761,-0.545,39.217,1493.352
+7505,Dubai,P2 Hot sparse / open land,5.0,2215.624,40.025,-0.667,39.358,1476.854
+8128,Dubai,P2 Hot sparse / open land,5.0,1042.441,42.881,-1.392,41.488,1451.358
+3171,Dubai,P4 Cooler dense built-up,5.0,11044.238,38.207,-0.13,38.078,1433.49
+7144,Dubai,P4 Cooler dense built-up,5.0,1855.622,32.879,-0.771,32.108,1430.243
+6230,Dubai,P4 Cooler dense built-up,5.0,8049.32,33.408,-0.177,33.232,1421.948
+8619,Dubai,P4 Cooler dense built-up,5.0,2168.478,38.186,-0.655,37.531,1419.635
+7628,Dubai,P2 Hot sparse / open land,5.0,963.207,41.136,-1.472,39.664,1418.105
+3628,Khor Fakkan,P4 Cooler dense built-up,5.0,2688.72,34.559,-0.523,34.036,1406.145
+20871,Al Ain,P3 Cooler green,5.0,1872.811,40.713,-0.735,39.979,1375.74
+7381,Dubai,P4 Cooler dense built-up,5.0,2803.893,34.902,-0.491,34.411,1375.535
+25300,Al Dhahir,P2 Hot sparse / open land,5.0,1714.574,43.098,-0.79,42.308,1354.69
+16990,ICAD I,P1 Hot dense built-up,4.477,2193.439,38.669,-0.612,38.056,1342.728
+17902,ICAD I,P2 Hot sparse / open land,5.0,3184.344,34.893,-0.42,34.472,1338.192
+20003,Al Ain,P3 Cooler green,5.0,1355.081,42.242,-0.987,41.255,1337.65
+3829,Dubai,P1 Hot dense built-up,4.082,9292.798,39.127,-0.143,38.984,1331.456
+17140,ICAD I,P2 Hot sparse / open land,5.0,717.628,40.443,-1.851,38.592,1328.38
+7268,Dubai,P4 Cooler dense built-up,5.0,5816.58,37.342,-0.227,37.115,1322.494
+471,Ras Al Khaimah,P2 Hot sparse / open land,5.0,1363.805,39.949,-0.966,38.984,1317.293
+7149,Dubai,P3 Cooler green,5.0,3885.21,35.651,-0.338,35.313,1312.201
+5045,Dubai,P2 Hot sparse / open land,5.0,850.656,35.484,-1.529,33.955,1300.491
+335,Ras Al Khaimah,P4 Cooler dense built-up,5.0,2095.038,33.802,-0.616,33.187,1289.448
+2650,Dubai,P2 Hot sparse / open land,5.0,1955.509,43.119,-0.656,42.463,1283.775
+15796,Abu Dhabi,P3 Cooler green,5.0,2280.273,36.504,-0.561,35.944,1279.0
+4531,Dubai,P2 Hot sparse / open land,5.0,2623.798,41.923,-0.487,41.437,1277.355
+5791,Dubai,P4 Cooler dense built-up,1.579,8770.566,35.759,-0.145,35.614,1272.036
+8001,Dubai,P2 Hot sparse / open land,5.0,824.785,42.85,-1.535,41.315,1265.971
+8967,Dubai,P2 Hot sparse / open land,5.0,1539.249,43.021,-0.82,42.201,1262.197
+7747,Dubai,P2 Hot sparse / open land,5.0,1166.473,37.748,-1.079,36.669,1258.871
+6346,Dubai,P1 Hot dense built-up,5.526,943.503,41.921,-1.333,40.588,1257.963
+22907,Al Ruways Industrial city,P2 Hot sparse / open land,5.0,857.711,39.336,-1.462,37.874,1253.552
+20014,Al Ain,P3 Cooler green,5.0,2323.388,38.973,-0.538,38.435,1250.157
+17135,ICAD I,P2 Hot sparse / open land,5.0,2103.642,36.548,-0.594,35.954,1249.406
+2562,Hamriya Free Zone,P2 Hot sparse / open land,5.0,2249.242,38.38,-0.556,37.824,1249.377
+20010,Al Ain,P4 Cooler dense built-up,5.0,3816.575,38.29,-0.315,37.974,1203.584
+7877,Dubai,P2 Hot sparse / open land,5.0,1021.348,42.039,-1.155,40.884,1179.859
+5253,Dubai,P4 Cooler dense built-up,5.0,7961.272,35.647,-0.146,35.501,1161.573
+7265,Dubai,P4 Cooler dense built-up,5.0,2925.4,37.453,-0.396,37.057,1158.028
+642,Ras Al Khaimah,P1 Hot dense built-up,7.52,3829.013,41.148,-0.3,40.848,1147.058
+3827,Dubai,P1 Hot dense built-up,3.88,2366.748,38.274,-0.484,37.79,1146.084
+21348,Al Ain,P2 Hot sparse / open land,5.0,2440.453,41.413,-0.469,40.944,1145.382
+9078,Dubai,P2 Hot sparse / open land,5.0,645.182,41.829,-1.758,40.071,1134.538
+21867,Al Ruways Industrial city,P4 Cooler dense built-up,7.101,1807.553,32.458,-0.625,31.833,1129.836
+6029,Dubai,P2 Hot sparse / open land,5.0,1535.802,42.58,-0.729,41.851,1119.126
+20197,Al Ain,P2 Hot sparse / open land,5.0,2231.911,44.196,-0.5,43.696,1116.035
+16850,ICAD I,P4 Cooler dense built-up,5.0,1431.238,37.015,-0.779,36.236,1114.825
+7383,Dubai,P2 Hot sparse / open land,5.0,1652.51,39.14,-0.673,38.467,1112.287
+3088,Dubai,P2 Hot sparse / open land,5.0,2069.591,42.403,-0.531,41.872,1099.863
+20209,Al Ain,P4 Cooler dense built-up,5.0,5786.512,38.359,-0.189,38.17,1092.623
+17909,ICAD I,P2 Hot sparse / open land,5.0,1548.502,42.087,-0.703,41.384,1088.908
+6339,Fujairah,P4 Cooler dense built-up,5.0,5508.634,36.449,-0.198,36.251,1087.817
+25984,Al Dhahir,P2 Hot sparse / open land,5.0,1993.406,43.621,-0.544,43.077,1084.56
+5576,Dubai,P4 Cooler dense built-up,5.0,2751.219,36.954,-0.384,36.571,1056.316
+6122,Dubai,P1 Hot dense built-up,5.0,2317.031,39.816,-0.454,39.362,1052.661
+4323,Dubai,P2 Hot sparse / open land,5.0,1071.573,42.64,-0.964,41.676,1033.216
+17441,ICAD I,P1 Hot dense built-up,5.0,1570.141,41.738,-0.648,41.09,1017.875
+16846,ICAD I,P4 Cooler dense built-up,5.0,1544.886,35.379,-0.648,34.731,1000.796
+20884,Al Ain,P2 Hot sparse / open land,5.0,925.441,42.421,-1.08,41.342,999.127
+7384,Dubai,P2 Hot sparse / open land,5.0,2809.036,39.196,-0.35,38.847,982.401
+430,Ras Al Khaimah,P2 Hot sparse / open land,5.0,2303.13,40.252,-0.426,39.826,981.164
+5154,Dubai,P4 Cooler dense built-up,5.0,3187.05,35.771,-0.306,35.466,973.856
+5919,Dubai,P1 Hot dense built-up,5.0,2272.762,42.094,-0.419,41.676,951.595
+3924,Dubai,P1 Hot dense built-up,4.403,1455.333,39.288,-0.647,38.642,941.027
+16453,ICAD I,P2 Hot sparse / open land,5.0,636.713,35.093,-1.478,33.615,940.928
+6573,Dubai,P2 Hot sparse / open land,5.0,647.914,41.937,-1.421,40.517,920.434
+4946,Dubai,P2 Hot sparse / open land,5.0,1889.416,41.623,-0.484,41.139,915.268
+15545,Abu Dhabi,P4 Cooler dense built-up,5.0,2798.014,35.688,-0.327,35.361,914.292
+5684,Dubai,P4 Cooler dense built-up,5.0,1545.705,38.102,-0.589,37.513,910.97
+5588,Dubai,P2 Hot sparse / open land,5.0,827.608,42.831,-1.094,41.736,905.519
+7870,Dubai,P2 Hot sparse / open land,5.0,1366.444,35.824,-0.652,35.172,890.884
+304,Ras Al Khaimah,P4 Cooler dense built-up,5.0,2372.757,33.455,-0.375,33.08,890.085
+7036,Dubai,P2 Hot sparse / open land,5.0,1135.794,41.421,-0.766,40.655,869.84
+7872,Dubai,P2 Hot sparse / open land,5.0,524.682,39.488,-1.657,37.831,869.485
+403,Ras Al Khaimah,P4 Cooler dense built-up,5.0,1416.201,32.079,-0.613,31.465,868.717
+5155,Dubai,P3 Cooler green,5.0,1668.355,38.155,-0.518,37.636,865.038
+14892,Abu Dhabi,P2 Hot sparse / open land,5.0,422.694,33.317,-2.041,31.276,862.86
+6343,Dubai,P4 Cooler dense built-up,5.0,985.789,37.145,-0.875,36.27,862.661
+2310,Hamriya Free Zone,P2 Hot sparse / open land,5.0,1694.848,35.504,-0.505,35.0,855.496
+6679,Dubai,P4 Cooler dense built-up,5.0,1214.554,32.429,-0.703,31.726,853.828
+7263,Dubai,P2 Hot sparse / open land,5.0,1275.322,36.113,-0.665,35.448,848.232
+16323,ICAD I,P4 Cooler dense built-up,5.0,3869.586,35.746,-0.219,35.527,848.09
+320,Ras Al Khaimah,P4 Cooler dense built-up,5.0,4173.895,34.34,-0.201,34.139,838.817
+3170,Dubai,P4 Cooler dense built-up,5.0,9269.786,37.125,-0.09,37.034,835.69
+16456,ICAD I,P4 Cooler dense built-up,5.0,3916.261,36.244,-0.213,36.031,833.69
+21102,Al Ain,P1 Hot dense built-up,5.0,3978.196,42.242,-0.207,42.035,824.802
+8739,Dubai,P1 Hot dense built-up,5.0,1583.512,42.916,-0.499,42.417,790.524
+5685,Dubai,P2 Hot sparse / open land,5.0,1402.737,39.004,-0.556,38.449,779.329
+2821,Dubai,P2 Hot sparse / open land,5.0,705.243,42.54,-1.094,41.445,771.736
+16733,Al Falah,P1 Hot dense built-up,3.503,4193.02,41.089,-0.184,40.906,770.314
+4619,Dubai,P4 Cooler dense built-up,5.0,2209.208,33.818,-0.345,33.473,762.262
+3750,Al Saja'a Industrial,P2 Hot sparse / open land,5.0,699.676,44.191,-1.078,43.113,754.203
+6458,Dubai,P1 Hot dense built-up,2.304,1820.769,41.207,-0.318,40.89,578.194
+6459,Dubai,P1 Hot dense built-up,0.391,1803.138,42.136,-0.288,41.848,518.788
+6685,Dubai,P1 Hot dense built-up,0.331,13075.975,40.149,-0.009,40.14,117.178
+4731,Dubai,P1 Hot dense built-up,0.08,817.015,40.994,-0.074,40.92,60.472

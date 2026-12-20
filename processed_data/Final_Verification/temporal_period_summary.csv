@@ -1,0 +1,5 @@
+Dataset,Temporal period,Reference year / frequency,Notes
+NASA MODIS MOD11A2.061,2020-2025,8-day composites,275 processed files; one expected date unavailable from Earthdata.
+GHSL Population,2020,2020 population snapshot,Single-year population dataset.
+Copernicus GHSL UCDB R2024A,2025 selection,Check individual indicator metadata,R2024A is the database release identifier; not every indicator necessarily has a 2025 reference year.
+ESA WorldCover 10m v100,2020,2020 land-cover classification,Four 10 m tiles mosaicked and converted to 1 km fractions.

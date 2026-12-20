@@ -1,0 +1,4 @@
+Allocation,VegetationAdded_km2,CellsGreened,AvgChange_Celsius,PersonDegreesCooled,HotCells,PopulationInHotCells
+2020 baseline (no new vegetation),0.0,0,0.0,0.0,144,531282.703
+Recommended plan (optimised),137.456,958,-1.082,7202930.049,19,30212.51
+Benchmark: same area spread evenly,137.462,1430,-0.702,3694547.51,26,47389.065

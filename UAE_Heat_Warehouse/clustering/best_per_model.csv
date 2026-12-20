@@ -1,0 +1,5 @@
+Model,k,Silhouette,CalinskiHarabasz,DaviesBouldin,SmallestClusterShare,Inertia,BIC,Stability_ARI,Usable,Rank_Silhouette,Rank_CH,Rank_DB,Rank_Stability,MeanRank,Selected
+K-means,4,0.3052,613.5501,1.0719,0.0613,2513.3782,,0.8544,True,6.0,1.0,5.0,2.0,3.5,1
+Agglomerative (Ward),4,0.282,518.1271,1.1525,0.0327,2754.306,,0.463,True,10.0,6.0,10.0,12.0,9.5,0
+BIRCH,3,0.4759,341.7474,0.8737,0.0362,3889.049,,0.3353,True,2.0,16.0,1.0,20.0,9.75,0
+Gaussian mixture,2,0.1353,187.8945,2.4253,0.3907,5078.5646,12165.539,0.7121,True,17.0,17.0,17.0,7.0,14.5,0

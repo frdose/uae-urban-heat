@@ -1,0 +1,148 @@
+Dataset,Check,Status,Details
+UAE Study Area,File existence,PASSED,processed_data\Boundary\UAE_study_area.gpkg
+Reference Grid,Expected CRS,PASSED,ESRI:54009
+Reference Grid,Expected 1 km resolution,PASSED,"(1000.0, 1000.0)"
+MODIS,Number of dated files,INFO,275
+MODIS,All rasters match reference grid,PASSED,0 grid mismatches
+MODIS,Date range,INFO,2020-01-01 to 2025-12-27
+MODIS,Missing date count,INFO,1 date was previously confirmed unavailable on Earthdata.
+MODIS,Average valid UAE coverage,INFO,98.81%
+GHSL Population,File existence,PASSED,processed_data\GHSL_Population\GHSL_Population_2020_1km.tif
+GHSL Population,CRS,PASSED,ESRI:54009
+GHSL Population,Resolution,PASSED,"(1000.0, 1000.0)"
+GHSL Population,Exact MODIS grid alignment,PASSED,2247 x 1190
+GHSL Population,NoData value,PASSED,Expected -9999.0; found -9999.0
+GHSL Population,Valid coverage inside UAE,INFO,"100.00% (71,164 of 71,164 cells)"
+GHSL Population,Valid pixels outside UAE,PASSED,0
+GHSL Population,Value range,INFO,Minimum: 0.0000; Maximum: 31664.6895
+UCDB Vector,File existence,PASSED,processed_data\UCDB\UCDB_UAE_2025.gpkg
+UCDB Vector,CRS,PASSED,"PROJCS[""World_Mollweide"",GEOGCS[""WGS 84"",DATUM[""WGS_1984"",SPHEROID[""WGS 84"",6378137,298.257223563,AUTHORITY[""EPSG"",""7030""]],AUTHORITY[""EPSG"",""6326""]],PRIMEM[""Greenwich"",0],UNIT[""Degree"",0.0174532925199433]],PROJECTION[""Mollweide""],PARAMETER[""central_meridian"",0],PARAMETER[""false_easting"",0],PARAMETER[""false_northing"",0],UNIT[""metre"",1,AUTHORITY[""EPSG"",""9001""]],AXIS[""Easting"",EAST],AXIS[""Northing"",NORTH],AUTHORITY[""ESRI"",""54009""]]"
+UCDB Vector,Invalid geometries,PASSED,0
+UCDB Vector,Empty geometries,PASSED,0
+UCDB Vector,Features outside UAE,PASSED,0
+UCDB Vector,Urban centre feature count,INFO,16
+UCDB Vector,Total urban centre area,INFO,1613.27 km2
+UCDB ID Raster,File existence,PASSED,processed_data\UCDB\UCDB_Urban_Centre_ID_2025_1km.tif
+UCDB ID Raster,CRS,PASSED,ESRI:54009
+UCDB ID Raster,Resolution,PASSED,"(1000.0, 1000.0)"
+UCDB ID Raster,Exact MODIS grid alignment,PASSED,2247 x 1190
+UCDB ID Raster,NoData value,PASSED,Expected 0; found 0.0
+UCDB ID Raster,Valid coverage inside UAE,INFO,"2.27% (1,613 of 71,164 cells)"
+UCDB ID Raster,Valid pixels outside UAE,PASSED,0
+UCDB ID Raster,Value range,INFO,Minimum: 1.0000; Maximum: 16.0000
+Emirate ID Raster,File existence,PASSED,processed_data\Boundary\UAE_Emirate_ID_1km.tif
+Emirate ID Raster,CRS,PASSED,ESRI:54009
+Emirate ID Raster,Resolution,PASSED,"(1000.0, 1000.0)"
+Emirate ID Raster,Exact MODIS grid alignment,PASSED,2247 x 1190
+Emirate ID Raster,NoData value,PASSED,Expected 0; found 0.0
+Emirate ID Raster,Valid coverage inside UAE,INFO,"100.00% (71,164 of 71,164 cells)"
+Emirate ID Raster,Valid pixels outside UAE,PASSED,0
+Emirate ID Raster,Value range,INFO,Minimum: 1.0000; Maximum: 7.0000
+Emirate ID Raster,Every study-area cell has an emirate,PASSED,0
+Emirate ID Raster,Seven emirates present,PASSED,"[1, 2, 3, 4, 5, 6, 7]"
+ESA WorldCover,File existence,PASSED,processed_data\WorldCover\WorldCover_Cropland_Fraction_2020_1km.tif
+ESA WorldCover,CRS,PASSED,ESRI:54009
+ESA WorldCover,Resolution,PASSED,"(1000.0, 1000.0)"
+ESA WorldCover,Exact MODIS grid alignment,PASSED,2247 x 1190
+ESA WorldCover,NoData value,PASSED,Expected -9999.0; found -9999.0
+ESA WorldCover,Valid coverage inside UAE,INFO,"100.00% (71,164 of 71,164 cells)"
+ESA WorldCover,Valid pixels outside UAE,PASSED,0
+ESA WorldCover,Value range,INFO,Minimum: 0.0000; Maximum: 0.8473
+ESA WorldCover,Fraction values between 0 and 1,PASSED,0.0000 to 0.8473
+ESA WorldCover,File existence,PASSED,processed_data\WorldCover\WorldCover_Grassland_Fraction_2020_1km.tif
+ESA WorldCover,CRS,PASSED,ESRI:54009
+ESA WorldCover,Resolution,PASSED,"(1000.0, 1000.0)"
+ESA WorldCover,Exact MODIS grid alignment,PASSED,2247 x 1190
+ESA WorldCover,NoData value,PASSED,Expected -9999.0; found -9999.0
+ESA WorldCover,Valid coverage inside UAE,INFO,"100.00% (71,164 of 71,164 cells)"
+ESA WorldCover,Valid pixels outside UAE,PASSED,0
+ESA WorldCover,Value range,INFO,Minimum: 0.0000; Maximum: 0.9496
+ESA WorldCover,Fraction values between 0 and 1,PASSED,0.0000 to 0.9496
+ESA WorldCover,File existence,PASSED,processed_data\WorldCover\WorldCover_Herbaceous_Wetland_Fraction_2020_1km.tif
+ESA WorldCover,CRS,PASSED,ESRI:54009
+ESA WorldCover,Resolution,PASSED,"(1000.0, 1000.0)"
+ESA WorldCover,Exact MODIS grid alignment,PASSED,2247 x 1190
+ESA WorldCover,NoData value,PASSED,Expected -9999.0; found -9999.0
+ESA WorldCover,Valid coverage inside UAE,INFO,"100.00% (71,164 of 71,164 cells)"
+ESA WorldCover,Valid pixels outside UAE,PASSED,0
+ESA WorldCover,Value range,INFO,Minimum: 0.0000; Maximum: 0.5971
+ESA WorldCover,Fraction values between 0 and 1,PASSED,0.0000 to 0.5971
+ESA WorldCover,File existence,PASSED,processed_data\WorldCover\WorldCover_Mangroves_Fraction_2020_1km.tif
+ESA WorldCover,CRS,PASSED,ESRI:54009
+ESA WorldCover,Resolution,PASSED,"(1000.0, 1000.0)"
+ESA WorldCover,Exact MODIS grid alignment,PASSED,2247 x 1190
+ESA WorldCover,NoData value,PASSED,Expected -9999.0; found -9999.0
+ESA WorldCover,Valid coverage inside UAE,INFO,"100.00% (71,164 of 71,164 cells)"
+ESA WorldCover,Valid pixels outside UAE,PASSED,0
+ESA WorldCover,Value range,INFO,Minimum: 0.0000; Maximum: 0.9638
+ESA WorldCover,Fraction values between 0 and 1,PASSED,0.0000 to 0.9638
+ESA WorldCover,File existence,PASSED,processed_data\WorldCover\WorldCover_Moss_Lichen_Fraction_2020_1km.tif
+ESA WorldCover,CRS,PASSED,ESRI:54009
+ESA WorldCover,Resolution,PASSED,"(1000.0, 1000.0)"
+ESA WorldCover,Exact MODIS grid alignment,PASSED,2247 x 1190
+ESA WorldCover,NoData value,PASSED,Expected -9999.0; found -9999.0
+ESA WorldCover,Valid coverage inside UAE,INFO,"100.00% (71,164 of 71,164 cells)"
+ESA WorldCover,Valid pixels outside UAE,PASSED,0
+ESA WorldCover,Value range,INFO,Minimum: 0.0000; Maximum: 0.0000
+ESA WorldCover,Fraction values between 0 and 1,PASSED,0.0000 to 0.0000
+ESA WorldCover,File existence,PASSED,processed_data\WorldCover\WorldCover_Shrubland_Fraction_2020_1km.tif
+ESA WorldCover,CRS,PASSED,ESRI:54009
+ESA WorldCover,Resolution,PASSED,"(1000.0, 1000.0)"
+ESA WorldCover,Exact MODIS grid alignment,PASSED,2247 x 1190
+ESA WorldCover,NoData value,PASSED,Expected -9999.0; found -9999.0
+ESA WorldCover,Valid coverage inside UAE,INFO,"100.00% (71,164 of 71,164 cells)"
+ESA WorldCover,Valid pixels outside UAE,PASSED,0
+ESA WorldCover,Value range,INFO,Minimum: 0.0000; Maximum: 0.7720
+ESA WorldCover,Fraction values between 0 and 1,PASSED,0.0000 to 0.7720
+ESA WorldCover,File existence,PASSED,processed_data\WorldCover\WorldCover_Snow_Ice_Fraction_2020_1km.tif
+ESA WorldCover,CRS,PASSED,ESRI:54009
+ESA WorldCover,Resolution,PASSED,"(1000.0, 1000.0)"
+ESA WorldCover,Exact MODIS grid alignment,PASSED,2247 x 1190
+ESA WorldCover,NoData value,PASSED,Expected -9999.0; found -9999.0
+ESA WorldCover,Valid coverage inside UAE,INFO,"100.00% (71,164 of 71,164 cells)"
+ESA WorldCover,Valid pixels outside UAE,PASSED,0
+ESA WorldCover,Value range,INFO,Minimum: 0.0000; Maximum: 0.0000
+ESA WorldCover,Fraction values between 0 and 1,PASSED,0.0000 to 0.0000
+ESA WorldCover,File existence,PASSED,processed_data\WorldCover\WorldCover_Water_Fraction_2020_1km.tif
+ESA WorldCover,CRS,PASSED,ESRI:54009
+ESA WorldCover,Resolution,PASSED,"(1000.0, 1000.0)"
+ESA WorldCover,Exact MODIS grid alignment,PASSED,2247 x 1190
+ESA WorldCover,NoData value,PASSED,Expected -9999.0; found -9999.0
+ESA WorldCover,Valid coverage inside UAE,INFO,"100.00% (71,164 of 71,164 cells)"
+ESA WorldCover,Valid pixels outside UAE,PASSED,0
+ESA WorldCover,Value range,INFO,Minimum: 0.0000; Maximum: 1.0000
+ESA WorldCover,Fraction values between 0 and 1,PASSED,0.0000 to 1.0000
+ESA WorldCover,Number of fraction rasters,INFO,8
+ESA WorldCover,Coverage consistency,INFO,Coverage range: 100.00% to 100.00%
+ESA WorldCover Derived,File existence,PASSED,processed_data\WorldCover\WorldCover_Vegetation_Fraction_2020_1km.tif
+ESA WorldCover Derived,CRS,PASSED,ESRI:54009
+ESA WorldCover Derived,Resolution,PASSED,"(1000.0, 1000.0)"
+ESA WorldCover Derived,Exact MODIS grid alignment,PASSED,2247 x 1190
+ESA WorldCover Derived,NoData value,PASSED,Expected -9999.0; found -9999.0
+ESA WorldCover Derived,Valid coverage inside UAE,INFO,"100.00% (71,164 of 71,164 cells)"
+ESA WorldCover Derived,Valid pixels outside UAE,PASSED,0
+ESA WorldCover Derived,Value range,INFO,Minimum: 0.0000; Maximum: 0.9638
+ESA WorldCover Derived,Fraction values between 0 and 1,PASSED,0.0000 to 0.9638
+ESA WorldCover Derived,File existence,PASSED,processed_data\WorldCover\WorldCover_Tree_Cover_Fraction_2020_1km.tif
+ESA WorldCover Derived,CRS,PASSED,ESRI:54009
+ESA WorldCover Derived,Resolution,PASSED,"(1000.0, 1000.0)"
+ESA WorldCover Derived,Exact MODIS grid alignment,PASSED,2247 x 1190
+ESA WorldCover Derived,NoData value,PASSED,Expected -9999.0; found -9999.0
+ESA WorldCover Derived,Valid coverage inside UAE,INFO,"100.00% (71,164 of 71,164 cells)"
+ESA WorldCover Derived,Valid pixels outside UAE,PASSED,0
+ESA WorldCover Derived,Value range,INFO,Minimum: 0.0000; Maximum: 0.6838
+ESA WorldCover Derived,Fraction values between 0 and 1,PASSED,0.0000 to 0.6838
+ESA WorldCover Derived,File existence,PASSED,processed_data\WorldCover\WorldCover_Built_Up_Fraction_2020_1km.tif
+ESA WorldCover Derived,CRS,PASSED,ESRI:54009
+ESA WorldCover Derived,Resolution,PASSED,"(1000.0, 1000.0)"
+ESA WorldCover Derived,Exact MODIS grid alignment,PASSED,2247 x 1190
+ESA WorldCover Derived,NoData value,PASSED,Expected -9999.0; found -9999.0
+ESA WorldCover Derived,Valid coverage inside UAE,INFO,"100.00% (71,164 of 71,164 cells)"
+ESA WorldCover Derived,Valid pixels outside UAE,PASSED,0
+ESA WorldCover Derived,Value range,INFO,Minimum: 0.0000; Maximum: 1.0000
+ESA WorldCover Derived,Fraction values between 0 and 1,PASSED,0.0000 to 1.0000
+Cross-dataset comparison,MODIS matches MODIS,PASSED,"CRS=ESRI:54009; Resolution=(1000.0, 1000.0); Dimensions=2247x1190"
+Cross-dataset comparison,GHSL Population matches MODIS,PASSED,"CRS=ESRI:54009; Resolution=(1000.0, 1000.0); Dimensions=2247x1190"
+Cross-dataset comparison,UCDB ID Raster matches MODIS,PASSED,"CRS=ESRI:54009; Resolution=(1000.0, 1000.0); Dimensions=2247x1190"
+Cross-dataset comparison,Emirate ID Raster matches MODIS,PASSED,"CRS=ESRI:54009; Resolution=(1000.0, 1000.0); Dimensions=2247x1190"
+Cross-dataset comparison,ESA WorldCover matches MODIS,PASSED,"CRS=ESRI:54009; Resolution=(1000.0, 1000.0); Dimensions=2247x1190"

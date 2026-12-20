@@ -1,0 +1,109 @@
+﻿Table,TableType,Grain,Rows,Column,DataType,Key,Nullable,Description,ExampleValue,LoadedBy
+DimDate,Dimension,one calendar month (2020-01 to 2026-12) + 2020 baseline row,85,DateKey,INTEGER,PK,No,Month key YYYYMM; 202000 = 2020 annual baseline,202306,03_transform
+DimDate,Dimension,one calendar month (2020-01 to 2026-12) + 2020 baseline row,85,MonthStartDate,TEXT,,Yes,First day of the month; NULL for the baseline row,2023-07-01,03_transform
+DimDate,Dimension,one calendar month (2020-01 to 2026-12) + 2020 baseline row,85,Year,INTEGER,,No,"Calendar year, 2020-2026 (2026 = forecast months only)",2023,03_transform
+DimDate,Dimension,one calendar month (2020-01 to 2026-12) + 2020 baseline row,85,MonthNumber,INTEGER,,No,1-12; 0 for the baseline row,6,03_transform
+DimDate,Dimension,one calendar month (2020-01 to 2026-12) + 2020 baseline row,85,MonthName,TEXT,,No,January-December; '2020 baseline' for row 202000,June,03_transform
+DimDate,Dimension,one calendar month (2020-01 to 2026-12) + 2020 baseline row,85,Quarter,TEXT,,Yes,Q1-Q4; NULL for the baseline row,Q3,03_transform
+DimDate,Dimension,one calendar month (2020-01 to 2026-12) + 2020 baseline row,85,Season,TEXT,,Yes,"UAE season: Winter Dec-Feb, Spring Mar-May, Summer Jun-Sep, Autumn Oct-Nov",Summer,03_transform
+DimDate,Dimension,one calendar month (2020-01 to 2026-12) + 2020 baseline row,85,YearMonth,TEXT,,Yes,Label YYYY-MM,2023-07,03_transform
+DimDate,Dimension,one calendar month (2020-01 to 2026-12) + 2020 baseline row,85,IsCompleteYear,INTEGER,,No,1 for 2020-2025 and the baseline row; 0 for 2026 forecast months,1,03_transform
+DimDate,Dimension,one calendar month (2020-01 to 2026-12) + 2020 baseline row,85,IsAnnualBaseline,INTEGER,,No,1 only for row 202000,0,03_transform
+DimDate,Dimension,one calendar month (2020-01 to 2026-12) + 2020 baseline row,85,IsForecast,INTEGER,,No,"1 for the 12 forecast months of 2026, which hold no observed facts",0,03_transform
+DimDate,Dimension,one calendar month (2020-01 to 2026-12) + 2020 baseline row,85,HotMonthThreshold_Celsius,REAL,,Yes,KPI 3 threshold: P90 of the six 2020-2025 UAE-wide means for this calendar month (°C),52.09,03_transform
+DimUrbanCenter,Dimension,one GHSL UCDB urban centre + unknown member (-1),17,UrbanCenterKey,INTEGER,PK,No,Surrogate key 1-16; -1 = Outside urban centres,8,03_transform
+DimUrbanCenter,Dimension,one GHSL UCDB urban centre + unknown member (-1),17,UrbanCenterID,TEXT,,Yes,UCDB ID_UC_G0 (natural key); NULL for -1,1123,03_transform
+DimUrbanCenter,Dimension,one GHSL UCDB urban centre + unknown member (-1),17,UrbanCenterName,TEXT,,No,UCDB GC_UCN_MAI_2025,Dubai,03_transform
+DimUrbanCenter,Dimension,one GHSL UCDB urban centre + unknown member (-1),17,ContainedLocalities,TEXT,,Yes,UCDB GC_UCN_LIS_2025,Hamriya Free Zone,03_transform
+DimUrbanCenter,Dimension,one GHSL UCDB urban centre + unknown member (-1),17,UCDBCountry,TEXT,,Yes,UCDB GC_CNT_GAD_2025 (Oman for Al-Buraimi),United Arab Emirates,03_transform
+DimUrbanCenter,Dimension,one GHSL UCDB urban centre + unknown member (-1),17,UrbanAreaKm2,REAL,,Yes,Polygon area within the study area (km²); density denominator,16,03_transform
+DimUrbanCenter,Dimension,one GHSL UCDB urban centre + unknown member (-1),17,GridAreaKm2,REAL,,No,1 km cells assigned to the centre (km²); coverage denominator,854,03_transform
+DimUrbanCenter,Dimension,one GHSL UCDB urban centre + unknown member (-1),17,Population2020_GHSL,REAL,,No,Sum of GHSL 2020 population,"4,347,219",03_transform
+DimUrbanCenter,Dimension,one GHSL UCDB urban centre + unknown member (-1),17,PopulationSizeBand,TEXT,,Yes,Large / Medium / Small population tertile,Small,03_transform
+DimUrbanCenter,Dimension,one GHSL UCDB urban centre + unknown member (-1),17,DensityBand,TEXT,,Yes,High / Medium / Low population-density tertile,Low,03_transform
+DimUrbanCenter,Dimension,one GHSL UCDB urban centre + unknown member (-1),17,MainEmirateName,TEXT,,Yes,"Emirate holding most of the centre's cells (text, not a key)",Sharjah,03_transform
+DimUrbanCenter,Dimension,one GHSL UCDB urban centre + unknown member (-1),17,EmiratesCovered,TEXT,,Yes,All emirates the centre spans,Sharjah,03_transform
+DimEmirate,Dimension,one emirate (geoBoundaries ADM1),7,EmirateKey,INTEGER,PK,No,Surrogate key 1-7 (alphabetical),4,03_transform
+DimEmirate,Dimension,one emirate (geoBoundaries ADM1),7,EmirateName,TEXT,,No,geoBoundaries ADM1 name,Fujairah,03_transform
+DimEmirate,Dimension,one emirate (geoBoundaries ADM1),7,ISOCode,TEXT,,No,ISO 3166-2 code (natural key),AE-FU,03_transform
+DimEmirate,Dimension,one emirate (geoBoundaries ADM1),7,PolygonAreaKm2,REAL,,No,ADM1 polygon area (km²),"1,683",03_transform
+DimEmirate,Dimension,one emirate (geoBoundaries ADM1),7,GridAreaKm2,REAL,,No,Study-area 1 km cells assigned to the emirate (km²),"1,735",03_transform
+DimEmirate,Dimension,one emirate (geoBoundaries ADM1),7,LandGridAreaKm2,REAL,,No,"Of those, cells with IsWaterCell = 0 (km²)","1,725",03_transform
+DimEmirate,Dimension,one emirate (geoBoundaries ADM1),7,UrbanGridAreaKm2,REAL,,No,"Of those, cells inside urban centres (km²)",17,03_transform
+DimEmirate,Dimension,one emirate (geoBoundaries ADM1),7,Population2020_GHSL,REAL,,No,Sum of GHSL 2020 population in the emirate's cells,"264,471",03_transform
+DimEmirate,Dimension,one emirate (geoBoundaries ADM1),7,UrbanCentreCount,INTEGER,,No,Urban centres whose main emirate this is,1,03_transform
+DimEmirate,Dimension,one emirate (geoBoundaries ADM1),7,HasUrbanCentre,INTEGER,,No,"0 for Umm al-Quwain, else 1",1,03_transform
+DimGridCell,Dimension,one 1 km reference-grid cell in the study area,71164,GridCellKey,INTEGER,PK,No,Surrogate key,35583,03_transform; profile by 06_cluster
+DimGridCell,Dimension,one 1 km reference-grid cell in the study area,71164,GridID,TEXT,,No,Natural key row_col on the reference raster,733_993,03_transform; profile by 06_cluster
+DimGridCell,Dimension,one 1 km reference-grid cell in the study area,71164,RowIndex,INTEGER,,No,Raster row,733,03_transform; profile by 06_cluster
+DimGridCell,Dimension,one 1 km reference-grid cell in the study area,71164,ColIndex,INTEGER,,No,Raster column,993,03_transform; profile by 06_cluster
+DimGridCell,Dimension,one 1 km reference-grid cell in the study area,71164,X_Mollweide,REAL,,No,"Cell-centre x, metres (ESRI:54009)","5,098,500",03_transform; profile by 06_cluster
+DimGridCell,Dimension,one 1 km reference-grid cell in the study area,71164,Y_Mollweide,REAL,,No,"Cell-centre y, metres (ESRI:54009)","2,910,500",03_transform; profile by 06_cluster
+DimGridCell,Dimension,one 1 km reference-grid cell in the study area,71164,Latitude,REAL,,No,"Cell-centre latitude, WGS84",23.8,03_transform; profile by 06_cluster
+DimGridCell,Dimension,one 1 km reference-grid cell in the study area,71164,Longitude,REAL,,No,"Cell-centre longitude, WGS84",53.75,03_transform; profile by 06_cluster
+DimGridCell,Dimension,one 1 km reference-grid cell in the study area,71164,AreaKm2,REAL,,No,"Cell area, always 1.0 km²",1,03_transform; profile by 06_cluster
+DimGridCell,Dimension,one 1 km reference-grid cell in the study area,71164,IsUrban,INTEGER,,No,"1 when the cell lies inside an urban centre (1,613 cells)",0,03_transform; profile by 06_cluster
+DimGridCell,Dimension,one 1 km reference-grid cell in the study area,71164,WaterFraction,REAL,,No,"WorldCover class 80 fraction, 0-1",0,03_transform; profile by 06_cluster
+DimGridCell,Dimension,one 1 km reference-grid cell in the study area,71164,IsWaterCell,INTEGER,,No,1 when WaterFraction >= 0.5; excluded from all temperature measures,0,03_transform; profile by 06_cluster
+DimGridCell,Dimension,one 1 km reference-grid cell in the study area,71164,HeatProfileCode,INTEGER,,No,Heat profile 1-4 (hottest first); 0 = urban cell without 2020 LST; -1 = non-urban,-1,03_transform; profile by 06_cluster
+DimGridCell,Dimension,one 1 km reference-grid cell in the study area,71164,HeatProfile,TEXT,,No,"Heat-profile label, e.g. P1 Hot dense built-up",Non-urban,03_transform; profile by 06_cluster
+DimLandCover,Dimension,one ESA WorldCover 2020 class,11,LandCoverKey,INTEGER,PK,No,Surrogate key,6,03_transform
+DimLandCover,Dimension,one ESA WorldCover 2020 class,11,ClassCode,INTEGER,,No,ESA WorldCover class code (natural key),60,03_transform
+DimLandCover,Dimension,one ESA WorldCover 2020 class,11,ClassName,TEXT,,No,WorldCover class name,Bare / sparse vegetation,03_transform
+DimLandCover,Dimension,one ESA WorldCover 2020 class,11,ClassCategory,TEXT,,No,"Grouping: Vegetation, Built-up, Bare, Water, ...",Bare,03_transform
+DimLandCover,Dimension,one ESA WorldCover 2020 class,11,IsVegetation,INTEGER,,No,"1 for classes 10, 20, 30, 95 (KPI 8)",0,03_transform
+DimLandCover,Dimension,one ESA WorldCover 2020 class,11,IsTree,INTEGER,,No,1 for class 10 (KPI 9),0,03_transform
+DimLandCover,Dimension,one ESA WorldCover 2020 class,11,IsBuiltUp,INTEGER,,No,1 for class 50 (KPI 7),0,03_transform
+FactCellHeatMonthly,Fact,"one grid cell x one month, 2020-2025",5061618,DateKey,INTEGER,"PK, FK > DimDate",No,Month or baseline key (DimDate),202212,03_transform
+FactCellHeatMonthly,Fact,"one grid cell x one month, 2020-2025",5061618,GridCellKey,INTEGER,"PK, FK > DimGridCell",No,1 km cell (DimGridCell),71161,03_transform
+FactCellHeatMonthly,Fact,"one grid cell x one month, 2020-2025",5061618,UrbanCenterKey,INTEGER,FK > DimUrbanCenter,No,"Containing urban centre, or -1 (DimUrbanCenter)",-1,03_transform
+FactCellHeatMonthly,Fact,"one grid cell x one month, 2020-2025",5061618,EmirateKey,INTEGER,FK > DimEmirate,No,Emirate of the cell or series (DimEmirate),1,03_transform
+FactCellHeatMonthly,Fact,"one grid cell x one month, 2020-2025",5061618,LST_Sum,REAL,,No,Sum of the cell's valid 8-day daytime LST values in the month (°C); additive,142.3,03_transform
+FactCellHeatMonthly,Fact,"one grid cell x one month, 2020-2025",5061618,ValidObs,INTEGER,,No,Number of valid 8-day LST values behind LST_Sum; additive. Avg LST = SUM(LST_Sum)/SUM(ValidObs),4,03_transform
+FactPopulationExposure,Fact,"one grid cell, 2020 baseline",71164,GridCellKey,INTEGER,"PK, FK > DimGridCell",No,1 km cell (DimGridCell),35583,03_transform
+FactPopulationExposure,Fact,"one grid cell, 2020 baseline",71164,UrbanCenterKey,INTEGER,FK > DimUrbanCenter,No,"Containing urban centre, or -1 (DimUrbanCenter)",-1,03_transform
+FactPopulationExposure,Fact,"one grid cell, 2020 baseline",71164,EmirateKey,INTEGER,FK > DimEmirate,No,Emirate of the cell or series (DimEmirate),1,03_transform
+FactPopulationExposure,Fact,"one grid cell, 2020 baseline",71164,DateKey,INTEGER,"PK, FK > DimDate",No,Month or baseline key (DimDate),202000,03_transform
+FactPopulationExposure,Fact,"one grid cell, 2020 baseline",71164,Population_2020,REAL,,No,GHSL 2020 population summed into the cell; additive,0,03_transform
+FactPopulationExposure,Fact,"one grid cell, 2020 baseline",71164,MeanLST_2020,REAL,,Yes,Mean of valid 2020 LST composites (°C); NULL for water cells; non-additive,43.38,03_transform
+FactPopulationExposure,Fact,"one grid cell, 2020 baseline",71164,ValidComposites_2020,INTEGER,,No,Valid 2020 composites for the cell,46,03_transform
+FactPopulationExposure,Fact,"one grid cell, 2020 baseline",71164,HighTemperatureFlag,INTEGER,,Yes,1 when MeanLST_2020 >= 42.85 °C hot-cell threshold; NULL if < 12 composites or water,1,03_transform
+FactPopulationExposure,Fact,"one grid cell, 2020 baseline",71164,PopulationInHotCell,REAL,,No,"Population_2020 if hot, else 0 (KPI 4); additive",0,03_transform
+FactLandCover,Fact,"one grid cell x one land-cover class, 2020 snapshot",121817,GridCellKey,INTEGER,"PK, FK > DimGridCell",No,1 km cell (DimGridCell),22162,03_transform
+FactLandCover,Fact,"one grid cell x one land-cover class, 2020 snapshot",121817,UrbanCenterKey,INTEGER,FK > DimUrbanCenter,No,"Containing urban centre, or -1 (DimUrbanCenter)",-1,03_transform
+FactLandCover,Fact,"one grid cell x one land-cover class, 2020 snapshot",121817,EmirateKey,INTEGER,FK > DimEmirate,No,Emirate of the cell or series (DimEmirate),1,03_transform
+FactLandCover,Fact,"one grid cell x one land-cover class, 2020 snapshot",121817,LandCoverKey,INTEGER,"PK, FK > DimLandCover",No,WorldCover class (DimLandCover),6,03_transform
+FactLandCover,Fact,"one grid cell x one land-cover class, 2020 snapshot",121817,DateKey,INTEGER,"PK, FK > DimDate",No,Month or baseline key (DimDate),202000,03_transform
+FactLandCover,Fact,"one grid cell x one land-cover class, 2020 snapshot",121817,LandCoverFraction,REAL,,No,"Share of the cell in the class, 0-1; semi-additive (sums to 1 within a cell)",1,03_transform
+FactLandCover,Fact,"one grid cell x one land-cover class, 2020 snapshot",121817,LandAreaKm2,REAL,,No,LandCoverFraction x 1 km²; additive; basis of coverage KPIs,1,03_transform
+FactCentreLSTForecast,Analytics fact,"one urban centre x one month (2025 backtest, 2026 forecast)",360,DateKey,INTEGER,"PK, FK > DimDate",No,Month or baseline key (DimDate),202601,07_forecast_lst
+FactCentreLSTForecast,Analytics fact,"one urban centre x one month (2025 backtest, 2026 forecast)",360,UrbanCenterKey,INTEGER,"PK, FK > DimUrbanCenter",No,"Containing urban centre, or -1 (DimUrbanCenter)",9,07_forecast_lst
+FactCentreLSTForecast,Analytics fact,"one urban centre x one month (2025 backtest, 2026 forecast)",360,ForecastType,TEXT,,No,"Backtest (2025, from 2020-2024) or Forecast (2026, from 2020-2025)",Forecast,07_forecast_lst
+FactCentreLSTForecast,Analytics fact,"one urban centre x one month (2025 backtest, 2026 forecast)",360,Model,TEXT,,No,Selected forecasting model,Seasonal means + trend,07_forecast_lst
+FactCentreLSTForecast,Analytics fact,"one urban centre x one month (2025 backtest, 2026 forecast)",360,ObservedLST_Celsius,REAL,,Yes,Observed monthly mean LST (°C); NULL for 2026,39.33,07_forecast_lst
+FactCentreLSTForecast,Analytics fact,"one urban centre x one month (2025 backtest, 2026 forecast)",360,ForecastLST_Celsius,REAL,,No,Forecast monthly mean LST (°C),24.36,07_forecast_lst
+FactCentreLSTForecast,Analytics fact,"one urban centre x one month (2025 backtest, 2026 forecast)",360,Lower95_Celsius,REAL,,No,Lower 95% bound: forecast - 1.96 x backtest RMSE (°C),21.21,07_forecast_lst
+FactCentreLSTForecast,Analytics fact,"one urban centre x one month (2025 backtest, 2026 forecast)",360,Upper95_Celsius,REAL,,No,Upper 95% bound: forecast + 1.96 x backtest RMSE (°C),27.51,07_forecast_lst
+FactCentreLSTForecast,Analytics fact,"one urban centre x one month (2025 backtest, 2026 forecast)",360,HotMonthFlag,INTEGER,,No,1 when the forecast exceeds DimDate.HotMonthThreshold_Celsius,0,07_forecast_lst
+FactEmirateLSTForecast,Analytics fact,"one emirate x area scope x one month (2025 backtest, 2026 forecast)",312,DateKey,INTEGER,"PK, FK > DimDate",No,Month or baseline key (DimDate),202601,07_forecast_lst
+FactEmirateLSTForecast,Analytics fact,"one emirate x area scope x one month (2025 backtest, 2026 forecast)",312,EmirateKey,INTEGER,"PK, FK > DimEmirate",No,Emirate of the cell or series (DimEmirate),4,07_forecast_lst
+FactEmirateLSTForecast,Analytics fact,"one emirate x area scope x one month (2025 backtest, 2026 forecast)",312,AreaScope,TEXT,PK,No,All land or Urban,All land,07_forecast_lst
+FactEmirateLSTForecast,Analytics fact,"one emirate x area scope x one month (2025 backtest, 2026 forecast)",312,ForecastType,TEXT,,No,"Backtest (2025, from 2020-2024) or Forecast (2026, from 2020-2025)",Forecast,07_forecast_lst
+FactEmirateLSTForecast,Analytics fact,"one emirate x area scope x one month (2025 backtest, 2026 forecast)",312,Model,TEXT,,No,Selected forecasting model,Seasonal means + trend,07_forecast_lst
+FactEmirateLSTForecast,Analytics fact,"one emirate x area scope x one month (2025 backtest, 2026 forecast)",312,ObservedLST_Celsius,REAL,,Yes,Observed monthly mean LST (°C); NULL for 2026,38.81,07_forecast_lst
+FactEmirateLSTForecast,Analytics fact,"one emirate x area scope x one month (2025 backtest, 2026 forecast)",312,ForecastLST_Celsius,REAL,,No,Forecast monthly mean LST (°C),22.67,07_forecast_lst
+FactEmirateLSTForecast,Analytics fact,"one emirate x area scope x one month (2025 backtest, 2026 forecast)",312,Lower95_Celsius,REAL,,No,Lower 95% bound: forecast - 1.96 x backtest RMSE (°C),18.06,07_forecast_lst
+FactEmirateLSTForecast,Analytics fact,"one emirate x area scope x one month (2025 backtest, 2026 forecast)",312,Upper95_Celsius,REAL,,No,Upper 95% bound: forecast + 1.96 x backtest RMSE (°C),27.28,07_forecast_lst
+FactEmirateLSTForecast,Analytics fact,"one emirate x area scope x one month (2025 backtest, 2026 forecast)",312,HotMonthFlag,INTEGER,,No,1 when the forecast exceeds DimDate.HotMonthThreshold_Celsius,0,07_forecast_lst
+FactGreeningPlan,Analytics fact,"one profiled urban cell, 2020 baseline (recommended greening plan)",1436,GridCellKey,INTEGER,"PK, FK > DimGridCell",No,1 km cell (DimGridCell),6687,08_prescriptive_greening
+FactGreeningPlan,Analytics fact,"one profiled urban cell, 2020 baseline (recommended greening plan)",1436,UrbanCenterKey,INTEGER,FK > DimUrbanCenter,No,"Containing urban centre, or -1 (DimUrbanCenter)",8,08_prescriptive_greening
+FactGreeningPlan,Analytics fact,"one profiled urban cell, 2020 baseline (recommended greening plan)",1436,EmirateKey,INTEGER,FK > DimEmirate,No,Emirate of the cell or series (DimEmirate),3,08_prescriptive_greening
+FactGreeningPlan,Analytics fact,"one profiled urban cell, 2020 baseline (recommended greening plan)",1436,DateKey,INTEGER,FK > DimDate,No,Month or baseline key (DimDate),202000,08_prescriptive_greening
+FactGreeningPlan,Analytics fact,"one profiled urban cell, 2020 baseline (recommended greening plan)",1436,VegetationAddedPP,REAL,,No,"New vegetation the plan gives the cell, % of cell area (0 = not in the plan)",0,08_prescriptive_greening
+FactGreeningPlan,Analytics fact,"one profiled urban cell, 2020 baseline (recommended greening plan)",1436,ObservedLST_2020,REAL,,No,Observed 2020 average LST (°C),41.39,08_prescriptive_greening
+FactGreeningPlan,Analytics fact,"one profiled urban cell, 2020 baseline (recommended greening plan)",1436,PredictedChange_Celsius,REAL,,No,"Model(with plan) - model(2020), °C; never positive",0,08_prescriptive_greening
+FactGreeningPlan,Analytics fact,"one profiled urban cell, 2020 baseline (recommended greening plan)",1436,PlannedLST_2020,REAL,,No,ObservedLST_2020 + PredictedChange_Celsius (°C),41.39,08_prescriptive_greening
+FactGreeningPlan,Analytics fact,"one profiled urban cell, 2020 baseline (recommended greening plan)",1436,Population_2020,REAL,,No,GHSL 2020 population of the cell,"1,067",08_prescriptive_greening
+FactGreeningPlan,Analytics fact,"one profiled urban cell, 2020 baseline (recommended greening plan)",1436,HighTemperatureFlag,INTEGER,,No,1 when PlannedLST_2020 >= 42.85 °C; same rule as FactPopulationExposure,0,08_prescriptive_greening
+FactGreeningPlan,Analytics fact,"one profiled urban cell, 2020 baseline (recommended greening plan)",1436,PopulationInHotCell,REAL,,No,"Population_2020 if still hot after the plan, else 0 (KPI 15)",0,08_prescriptive_greening
+FactGreeningPlan,Analytics fact,"one profiled urban cell, 2020 baseline (recommended greening plan)",1436,PersonDegreesCooled,REAL,,No,Population_2020 x LST reduction; additive (KPI 16),0,08_prescriptive_greening

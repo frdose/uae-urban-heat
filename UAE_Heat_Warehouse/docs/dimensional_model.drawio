@@ -1,0 +1,643 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="model" name="Dimensional model">
+    <mxGraphModel dx="1698" dy="1486" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1340" pageHeight="1520" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t_FactCellHeatMonthly" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fontSize=12;fillColor=#1F4E79;fontColor=#FFFFFF;strokeColor=#1F4E79;swimlaneFillColor=#EEF3F8;" value="FactCellHeatMonthly (5,061,618)" vertex="1">
+          <mxGeometry height="150" width="260" x="530" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactCellHeatMonthly_0" parent="t_FactCellHeatMonthly" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#1F4E79&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;PK FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;DateKey&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactCellHeatMonthly_1" parent="t_FactCellHeatMonthly" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#1F4E79&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;PK FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;GridCellKey&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactCellHeatMonthly_2" parent="t_FactCellHeatMonthly" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#1F4E79&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;UrbanCenterKey&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactCellHeatMonthly_3" parent="t_FactCellHeatMonthly" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#1F4E79&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;EmirateKey&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactCellHeatMonthly_4" parent="t_FactCellHeatMonthly" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;LST_Sum&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactCellHeatMonthly_5" parent="t_FactCellHeatMonthly" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;ValidObs&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactPopulationExposure" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fontSize=12;fillColor=#1F4E79;fontColor=#FFFFFF;strokeColor=#1F4E79;swimlaneFillColor=#EEF3F8;" value="FactPopulationExposure (71,164)" vertex="1">
+          <mxGeometry height="210" width="260" x="530" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactPopulationExposure_0" parent="t_FactPopulationExposure" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#1F4E79&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;PK FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;GridCellKey&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactPopulationExposure_1" parent="t_FactPopulationExposure" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#1F4E79&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;UrbanCenterKey&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactPopulationExposure_2" parent="t_FactPopulationExposure" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#1F4E79&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;EmirateKey&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactPopulationExposure_3" parent="t_FactPopulationExposure" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#1F4E79&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;PK FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;DateKey&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactPopulationExposure_4" parent="t_FactPopulationExposure" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;Population_2020&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactPopulationExposure_5" parent="t_FactPopulationExposure" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;MeanLST_2020&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactPopulationExposure_6" parent="t_FactPopulationExposure" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;ValidComposites_2020&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactPopulationExposure_7" parent="t_FactPopulationExposure" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;HighTemperatureFlag&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactPopulationExposure_8" parent="t_FactPopulationExposure" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;PopulationInHotCell&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactLandCover" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fontSize=12;fillColor=#1F4E79;fontColor=#FFFFFF;strokeColor=#1F4E79;swimlaneFillColor=#EEF3F8;" value="FactLandCover (121,817)" vertex="1">
+          <mxGeometry height="170" width="260" x="530" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactLandCover_0" parent="t_FactLandCover" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#1F4E79&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;PK FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;GridCellKey&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactLandCover_1" parent="t_FactLandCover" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#1F4E79&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;UrbanCenterKey&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactLandCover_2" parent="t_FactLandCover" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#1F4E79&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;EmirateKey&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactLandCover_3" parent="t_FactLandCover" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#1F4E79&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;PK FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;LandCoverKey&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactLandCover_4" parent="t_FactLandCover" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#1F4E79&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;PK FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;DateKey&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactLandCover_5" parent="t_FactLandCover" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;LandCoverFraction&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactLandCover_6" parent="t_FactLandCover" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;LandAreaKm2&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactGreeningPlan" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fontSize=12;fillColor=#C55A11;fontColor=#FFFFFF;strokeColor=#C55A11;swimlaneFillColor=#FBF0E8;" value="FactGreeningPlan (1,436)" vertex="1">
+          <mxGeometry height="270" width="260" x="530" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactGreeningPlan_0" parent="t_FactGreeningPlan" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#C55A11&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;PK FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;GridCellKey&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactGreeningPlan_1" parent="t_FactGreeningPlan" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#C55A11&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;UrbanCenterKey&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactGreeningPlan_2" parent="t_FactGreeningPlan" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#C55A11&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;EmirateKey&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactGreeningPlan_3" parent="t_FactGreeningPlan" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#C55A11&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;DateKey&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactGreeningPlan_4" parent="t_FactGreeningPlan" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;VegetationAddedPP&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactGreeningPlan_5" parent="t_FactGreeningPlan" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;ObservedLST_2020&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactGreeningPlan_6" parent="t_FactGreeningPlan" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;PredictedChange_Celsius&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactGreeningPlan_7" parent="t_FactGreeningPlan" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;PlannedLST_2020&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactGreeningPlan_8" parent="t_FactGreeningPlan" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;Population_2020&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactGreeningPlan_9" parent="t_FactGreeningPlan" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;HighTemperatureFlag&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactGreeningPlan_10" parent="t_FactGreeningPlan" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;PopulationInHotCell&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactGreeningPlan_11" parent="t_FactGreeningPlan" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;PersonDegreesCooled&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactCentreLSTForecast" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fontSize=12;fillColor=#C55A11;fontColor=#FFFFFF;strokeColor=#C55A11;swimlaneFillColor=#FBF0E8;" value="FactCentreLSTForecast (360)" vertex="1">
+          <mxGeometry height="210" width="260" x="530" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactCentreLSTForecast_0" parent="t_FactCentreLSTForecast" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#C55A11&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;PK FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;DateKey&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactCentreLSTForecast_1" parent="t_FactCentreLSTForecast" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#C55A11&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;PK FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;UrbanCenterKey&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactCentreLSTForecast_2" parent="t_FactCentreLSTForecast" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;ForecastType&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactCentreLSTForecast_3" parent="t_FactCentreLSTForecast" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;Model&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactCentreLSTForecast_4" parent="t_FactCentreLSTForecast" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;ObservedLST_Celsius&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactCentreLSTForecast_5" parent="t_FactCentreLSTForecast" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;ForecastLST_Celsius&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactCentreLSTForecast_6" parent="t_FactCentreLSTForecast" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;Lower95_Celsius&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactCentreLSTForecast_7" parent="t_FactCentreLSTForecast" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;Upper95_Celsius&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactCentreLSTForecast_8" parent="t_FactCentreLSTForecast" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;HotMonthFlag&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactEmirateLSTForecast" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fontSize=12;fillColor=#C55A11;fontColor=#FFFFFF;strokeColor=#C55A11;swimlaneFillColor=#FBF0E8;" value="FactEmirateLSTForecast (312)" vertex="1">
+          <mxGeometry height="230" width="260" x="530" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactEmirateLSTForecast_0" parent="t_FactEmirateLSTForecast" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#C55A11&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;PK FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;DateKey&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactEmirateLSTForecast_1" parent="t_FactEmirateLSTForecast" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#C55A11&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;PK FK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;EmirateKey&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactEmirateLSTForecast_2" parent="t_FactEmirateLSTForecast" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#C55A11&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;AreaScope&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactEmirateLSTForecast_3" parent="t_FactEmirateLSTForecast" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;ForecastType&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactEmirateLSTForecast_4" parent="t_FactEmirateLSTForecast" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;Model&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactEmirateLSTForecast_5" parent="t_FactEmirateLSTForecast" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;ObservedLST_Celsius&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactEmirateLSTForecast_6" parent="t_FactEmirateLSTForecast" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;ForecastLST_Celsius&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactEmirateLSTForecast_7" parent="t_FactEmirateLSTForecast" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;Lower95_Celsius&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactEmirateLSTForecast_8" parent="t_FactEmirateLSTForecast" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;Upper95_Celsius&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="t_FactEmirateLSTForecast_9" parent="t_FactEmirateLSTForecast" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;HotMonthFlag&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimDate" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fontSize=12;fillColor=#2E7D6B;fontColor=#FFFFFF;strokeColor=#2E7D6B;swimlaneFillColor=#EEF6F3;" value="DimDate (85)" vertex="1">
+          <mxGeometry height="270" width="260" x="40" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimDate_0" parent="t_DimDate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#2E7D6B&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;DateKey&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimDate_1" parent="t_DimDate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;MonthStartDate&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimDate_2" parent="t_DimDate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;Year&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimDate_3" parent="t_DimDate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;MonthNumber&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimDate_4" parent="t_DimDate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;MonthName&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimDate_5" parent="t_DimDate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;Quarter&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimDate_6" parent="t_DimDate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;Season&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimDate_7" parent="t_DimDate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;YearMonth&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimDate_8" parent="t_DimDate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;IsCompleteYear&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimDate_9" parent="t_DimDate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;IsAnnualBaseline&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimDate_10" parent="t_DimDate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;&lt;i&gt;&lt;font color=&quot;#C55A11&quot;&gt;IsForecast *&lt;/font&gt;&lt;/i&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimDate_11" parent="t_DimDate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;HotMonthThreshold_Celsius&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimGridCell" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fontSize=12;fillColor=#2E7D6B;fontColor=#FFFFFF;strokeColor=#2E7D6B;swimlaneFillColor=#EEF6F3;" value="DimGridCell (71,164)" vertex="1">
+          <mxGeometry height="310" width="260" x="40" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimGridCell_0" parent="t_DimGridCell" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#2E7D6B&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;GridCellKey&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimGridCell_1" parent="t_DimGridCell" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;GridID&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimGridCell_2" parent="t_DimGridCell" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;RowIndex&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimGridCell_3" parent="t_DimGridCell" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;ColIndex&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimGridCell_4" parent="t_DimGridCell" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;X_Mollweide&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimGridCell_5" parent="t_DimGridCell" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;Y_Mollweide&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimGridCell_6" parent="t_DimGridCell" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;Latitude&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimGridCell_7" parent="t_DimGridCell" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;Longitude&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimGridCell_8" parent="t_DimGridCell" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;AreaKm2&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimGridCell_9" parent="t_DimGridCell" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;IsUrban&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimGridCell_10" parent="t_DimGridCell" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;WaterFraction&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimGridCell_11" parent="t_DimGridCell" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;IsWaterCell&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimGridCell_12" parent="t_DimGridCell" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;&lt;i&gt;&lt;font color=&quot;#C55A11&quot;&gt;HeatProfileCode *&lt;/font&gt;&lt;/i&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimGridCell_13" parent="t_DimGridCell" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;&lt;i&gt;&lt;font color=&quot;#C55A11&quot;&gt;HeatProfile *&lt;/font&gt;&lt;/i&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimLandCover" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fontSize=12;fillColor=#2E7D6B;fontColor=#FFFFFF;strokeColor=#2E7D6B;swimlaneFillColor=#EEF6F3;" value="DimLandCover (11)" vertex="1">
+          <mxGeometry height="170" width="260" x="40" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimLandCover_0" parent="t_DimLandCover" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#2E7D6B&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;LandCoverKey&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimLandCover_1" parent="t_DimLandCover" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;ClassCode&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimLandCover_2" parent="t_DimLandCover" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;ClassName&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimLandCover_3" parent="t_DimLandCover" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;ClassCategory&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimLandCover_4" parent="t_DimLandCover" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;IsVegetation&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimLandCover_5" parent="t_DimLandCover" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;IsTree&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimLandCover_6" parent="t_DimLandCover" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;IsBuiltUp&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimUrbanCenter" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fontSize=12;fillColor=#2E7D6B;fontColor=#FFFFFF;strokeColor=#2E7D6B;swimlaneFillColor=#EEF6F3;" value="DimUrbanCenter (17)" vertex="1">
+          <mxGeometry height="270" width="260" x="1020" y="522" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimUrbanCenter_0" parent="t_DimUrbanCenter" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#2E7D6B&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;UrbanCenterKey&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimUrbanCenter_1" parent="t_DimUrbanCenter" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;UrbanCenterID&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimUrbanCenter_2" parent="t_DimUrbanCenter" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;UrbanCenterName&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimUrbanCenter_3" parent="t_DimUrbanCenter" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;ContainedLocalities&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimUrbanCenter_4" parent="t_DimUrbanCenter" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;UCDBCountry&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimUrbanCenter_5" parent="t_DimUrbanCenter" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;UrbanAreaKm2&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimUrbanCenter_6" parent="t_DimUrbanCenter" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;GridAreaKm2&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimUrbanCenter_7" parent="t_DimUrbanCenter" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;Population2020_GHSL&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimUrbanCenter_8" parent="t_DimUrbanCenter" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;PopulationSizeBand&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimUrbanCenter_9" parent="t_DimUrbanCenter" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;DensityBand&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimUrbanCenter_10" parent="t_DimUrbanCenter" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;MainEmirateName&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimUrbanCenter_11" parent="t_DimUrbanCenter" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;EmiratesCovered&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimEmirate" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fontSize=12;fillColor=#2E7D6B;fontColor=#FFFFFF;strokeColor=#2E7D6B;swimlaneFillColor=#EEF6F3;" value="DimEmirate (7)" vertex="1">
+          <mxGeometry height="230" width="260" x="1020" y="822" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimEmirate_0" parent="t_DimEmirate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;font color=&quot;#2E7D6B&quot; style=&quot;font-size:9px&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;EmirateKey&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimEmirate_1" parent="t_DimEmirate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;EmirateName&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimEmirate_2" parent="t_DimEmirate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;ISOCode&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimEmirate_3" parent="t_DimEmirate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;PolygonAreaKm2&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimEmirate_4" parent="t_DimEmirate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;GridAreaKm2&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimEmirate_5" parent="t_DimEmirate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;LandGridAreaKm2&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimEmirate_6" parent="t_DimEmirate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;UrbanGridAreaKm2&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimEmirate_7" parent="t_DimEmirate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;Population2020_GHSL&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;REAL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimEmirate_8" parent="t_DimEmirate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;UrbanCentreCount&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="t_DimEmirate_9" parent="t_DimEmirate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="&lt;table style=&quot;width:100%;font-size:11px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:38px&quot;&gt;&lt;/td&gt;&lt;td&gt;HasUrbanCentre&lt;/td&gt;&lt;td style=&quot;text-align:right;color:#777777&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="20" width="260" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="t_FactCellHeatMonthly_0" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#257de0;strokeWidth=1.5;" target="t_DimDate_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e0n" connectable="0" parent="e0" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#257de0;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e0one" connectable="0" parent="e0" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#257de0;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="t_FactCellHeatMonthly_1" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#257de0;strokeWidth=1.5;" target="t_DimGridCell_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1n" connectable="0" parent="e1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#257de0;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1one" connectable="0" parent="e1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#257de0;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="t_FactCellHeatMonthly_2" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#257de0;strokeWidth=1.5;" target="t_DimUrbanCenter_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2n" connectable="0" parent="e2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#257de0;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2one" connectable="0" parent="e2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#257de0;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="t_FactCellHeatMonthly_3" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#257de0;strokeWidth=1.5;" target="t_DimEmirate_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3n" connectable="0" parent="e3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#257de0;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3one" connectable="0" parent="e3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#257de0;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="t_FactPopulationExposure_0" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#6a4ce2;strokeWidth=1.5;" target="t_DimGridCell_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4n" connectable="0" parent="e4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#6a4ce2;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4one" connectable="0" parent="e4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#6a4ce2;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="t_FactPopulationExposure_1" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#6a4ce2;strokeWidth=1.5;" target="t_DimUrbanCenter_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5n" connectable="0" parent="e5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#6a4ce2;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5one" connectable="0" parent="e5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#6a4ce2;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="t_FactPopulationExposure_2" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#6a4ce2;strokeWidth=1.5;" target="t_DimEmirate_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6n" connectable="0" parent="e6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#6a4ce2;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6one" connectable="0" parent="e6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#6a4ce2;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="t_FactPopulationExposure_3" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#6a4ce2;strokeWidth=1.5;" target="t_DimDate_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7n" connectable="0" parent="e7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#6a4ce2;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7one" connectable="0" parent="e7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#6a4ce2;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="t_FactLandCover_0" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#008a17;strokeWidth=1.5;" target="t_DimGridCell_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8n" connectable="0" parent="e8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#008a17;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8one" connectable="0" parent="e8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#008a17;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="t_FactLandCover_1" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#008a17;strokeWidth=1.5;" target="t_DimUrbanCenter_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9n" connectable="0" parent="e9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#008a17;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9one" connectable="0" parent="e9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#008a17;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="t_FactLandCover_2" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#008a17;strokeWidth=1.5;" target="t_DimEmirate_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10n" connectable="0" parent="e10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#008a17;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10one" connectable="0" parent="e10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#008a17;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="t_FactLandCover_3" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#008a17;strokeWidth=1.5;" target="t_DimLandCover_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11n" connectable="0" parent="e11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#008a17;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11one" connectable="0" parent="e11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#008a17;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="t_FactLandCover_4" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#008a17;strokeWidth=1.5;" target="t_DimDate_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12n" connectable="0" parent="e12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#008a17;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12one" connectable="0" parent="e12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#008a17;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="t_FactGreeningPlan_0" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#e24d8b;strokeWidth=1.5;" target="t_DimGridCell_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13n" connectable="0" parent="e13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#e24d8b;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13one" connectable="0" parent="e13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#e24d8b;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="t_FactGreeningPlan_1" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#e24d8b;strokeWidth=1.5;" target="t_DimUrbanCenter_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14n" connectable="0" parent="e14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#e24d8b;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14one" connectable="0" parent="e14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#e24d8b;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="t_FactGreeningPlan_2" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#e24d8b;strokeWidth=1.5;" target="t_DimEmirate_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15n" connectable="0" parent="e15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#e24d8b;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15one" connectable="0" parent="e15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#e24d8b;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="t_FactGreeningPlan_3" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#e24d8b;strokeWidth=1.5;" target="t_DimDate_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16n" connectable="0" parent="e16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#e24d8b;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16one" connectable="0" parent="e16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#e24d8b;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="t_FactCentreLSTForecast_0" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#f47230;strokeWidth=1.5;" target="t_DimDate_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17n" connectable="0" parent="e17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#f47230;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17one" connectable="0" parent="e17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#f47230;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="t_FactCentreLSTForecast_1" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#f47230;strokeWidth=1.5;" target="t_DimUrbanCenter_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18n" connectable="0" parent="e18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#f47230;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18one" connectable="0" parent="e18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#f47230;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="t_FactEmirateLSTForecast_0" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#d28e05;strokeWidth=1.5;" target="t_DimDate_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19n" connectable="0" parent="e19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#d28e05;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e19one" connectable="0" parent="e19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#d28e05;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="t_FactEmirateLSTForecast_1" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=block;endSize=6;startArrow=none;endFill=1;strokeColor=#d28e05;strokeWidth=1.5;" target="t_DimEmirate_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20n" connectable="0" parent="e20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#d28e05;" value="N" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e20one" connectable="0" parent="e20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#d28e05;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=13;" value="&lt;b&gt;UAE Urban Heat warehouse: dimensional model&lt;/b&gt;&lt;br&gt;Pure star: 6 facts (middle; blue = core, orange = analytics) and 5 dimensions (sides). Each arrow runs from a foreign key to the primary key it references; cardinality N:1. * = column added for the analytics." vertex="1">
+          <mxGeometry height="50" width="1200" x="40" y="5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

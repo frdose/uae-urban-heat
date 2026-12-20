@@ -1,0 +1,22 @@
+Check,Status,Detail
+DimGridCell = study-area cells,PASSED,"71,164 vs 71,164"
+DimDate = 72 observed + 12 forecast months + baseline,PASSED,85
+No observed facts in forecast months,PASSED,0 expected
+Fact 2 rows = one per cell,PASSED,71164
+Fact 1 ValidObs = valid non-water LST values,PASSED,"19,308,658 vs 19,308,658"
+View LST (Dubai 2020) = direct raster mean,PASSED,39.6199 vs 39.6199
+No water cell in Fact 1,PASSED,0 expected
+Every month has a hot-month threshold,PASSED,0 missing
+Population total matches raster,PASSED,"9,135,631 vs 9,135,632"
+Emirate populations sum to total,PASSED,"9,135,631"
+Water cells have no MeanLST_2020,PASSED,0 expected
+Class fractions sum to 1 (+/- 0.01) per cell,PASSED,0 cells off
+Every cell has land cover,PASSED,71164
+No orphan foreign keys,PASSED,0
+Pure star: no foreign keys in dimensions,PASSED,0
+Centre view hot population = Fact 2 sum,PASSED,max diff 0.000000
+"Centre view: 16 centres, 15 scored",PASSED,"16 rows, 15 scored"
+Emirate view: 7 All land + 6 Urban rows,PASSED,13
+vw_CentreProfile2020 score within 0-100,PASSED,12.0 to 84.4
+vw_EmirateProfile2020 score within 0-100,PASSED,0.6 to 87.0
+Centre monthly view: 15 centres x 72 months,PASSED,1080
